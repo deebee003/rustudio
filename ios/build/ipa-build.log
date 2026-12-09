@@ -2,5 +2,372 @@
 ⚙️  Generating project...
 ⚙️  Writing project...
 Created project at /Users/runner/work/rustudio/rustudio/ios/Rustudio.xcodeproj
-2026-12-09 04:02:52.491 xcodebuild[1548:8115] Writing error result bundle to /var/folders/q2/p1t6rgxj5fj32g1dc7dmd49r0000gn/T/ResultBundle_2026-09-12_04-02-0052.xcresult
-xcodebuild: error: The flag -scheme, -testProductsPath, or -xctestrun is required when specifying -derivedDataPath.
+Command line invocation:
+    /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/xcodebuild -project Rustudio.xcodeproj -target Rustudio -configuration Release -sdk iphoneos -arch arm64 ONLY_ACTIVE_ARCH=NO CONFIGURATION_BUILD_DIR=/Users/runner/work/rustudio/rustudio/target/ios/Build/Products/Release-iphoneos CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY= MARKETING_VERSION=0.10.2 build
+
+Build settings from command line:
+    ARCHS = arm64
+    CODE_SIGN_IDENTITY = 
+    CODE_SIGNING_ALLOWED = NO
+    CODE_SIGNING_REQUIRED = NO
+    CONFIGURATION_BUILD_DIR = /Users/runner/work/rustudio/rustudio/target/ios/Build/Products/Release-iphoneos
+    MARKETING_VERSION = 0.10.2
+    ONLY_ACTIVE_ARCH = NO
+    SDKROOT = iphoneos26.5
+
+note: Using codesigning identity override: 
+ComputePackagePrebuildTargetDependencyGraph
+
+Prepare packages
+
+CreateBuildRequest
+
+SendProjectDescription
+
+CreateBuildOperation
+
+ComputeTargetDependencyGraph
+note: Building targets in dependency order
+note: Target dependency graph (1 target)
+    Target 'Rustudio' in project 'Rustudio' (no dependencies)
+
+GatherProvisioningInputs
+
+CreateBuildDescription
+
+ExecuteExternalTool /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/actool --print-asset-tag-combinations --output-format xml1 /Users/runner/work/rustudio/rustudio/ios/Resources/Assets.xcassets
+
+ExecuteExternalTool /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -v -E -dM -isysroot /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.5.sdk -x c -c /dev/null
+
+ExecuteExternalTool /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/actool --version --output-format xml1
+
+ExecuteExternalTool /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc --version
+
+ExecuteExternalTool /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld -version_details
+
+Build description signature: 956e4f97d561f700db9407c82cc5d8c9
+Build description path: /Users/runner/work/rustudio/rustudio/ios/build/XCBuildData/956e4f97d561f700db9407c82cc5d8c9.xcbuilddata
+CreateBuildDirectory /Users/runner/work/rustudio/rustudio/ios/build
+    cd /Users/runner/work/rustudio/rustudio/ios/Rustudio.xcodeproj
+    builtin-create-build-directory /Users/runner/work/rustudio/rustudio/ios/build
+
+CreateBuildDirectory /Users/runner/work/rustudio/rustudio/target/ios/Build/Products/Release-iphoneos
+    cd /Users/runner/work/rustudio/rustudio/ios/Rustudio.xcodeproj
+    builtin-create-build-directory /Users/runner/work/rustudio/rustudio/target/ios/Build/Products/Release-iphoneos
+
+ClangStatCache /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.5.sdk /var/folders/q2/p1t6rgxj5fj32g1dc7dmd49r0000gn/C/com.apple.DeveloperTools/26.6-17F113/Xcode/SDKStatCaches.noindex/iphoneos26.5-23F81a-688ef53f1462e2c8f657fdc38a81448fee66e23052a0157c865c76b268046726.sdkstatcache
+    cd /Users/runner/work/rustudio/rustudio/ios/Rustudio.xcodeproj
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.5.sdk -o /var/folders/q2/p1t6rgxj5fj32g1dc7dmd49r0000gn/C/com.apple.DeveloperTools/26.6-17F113/Xcode/SDKStatCaches.noindex/iphoneos26.5-23F81a-688ef53f1462e2c8f657fdc38a81448fee66e23052a0157c865c76b268046726.sdkstatcache
+
+WriteAuxiliaryFile /Users/runner/work/rustudio/rustudio/ios/build/Rustudio.build/Release-iphoneos/Rustudio-66b50bf5c1549092b45bd13b6e15632f-VFS-iphoneos/all-product-headers.yaml
+    cd /Users/runner/work/rustudio/rustudio/ios/Rustudio.xcodeproj
+    write-file /Users/runner/work/rustudio/rustudio/ios/build/Rustudio.build/Release-iphoneos/Rustudio-66b50bf5c1549092b45bd13b6e15632f-VFS-iphoneos/all-product-headers.yaml
+
+CreateBuildDirectory /Users/runner/work/rustudio/rustudio/ios/build/SwiftExplicitPrecompiledModules
+    cd /Users/runner/work/rustudio/rustudio/ios/Rustudio.xcodeproj
+    builtin-create-build-directory /Users/runner/work/rustudio/rustudio/ios/build/SwiftExplicitPrecompiledModules
+
+CreateBuildDirectory /Users/runner/work/rustudio/rustudio/ios/build/ExplicitPrecompiledModules
+    cd /Users/runner/work/rustudio/rustudio/ios/Rustudio.xcodeproj
+    builtin-create-build-directory /Users/runner/work/rustudio/rustudio/ios/build/ExplicitPrecompiledModules
+
+CreateBuildDirectory /Users/runner/work/rustudio/rustudio/ios/build/EagerLinkingTBDs/Release-iphoneos
+    cd /Users/runner/work/rustudio/rustudio/ios/Rustudio.xcodeproj
+    builtin-create-build-directory /Users/runner/work/rustudio/rustudio/ios/build/EagerLinkingTBDs/Release-iphoneos
+
+WriteAuxiliaryFile /Users/runner/work/rustudio/rustudio/ios/build/Rustudio.build/Release-iphoneos/Rustudio.build/Rustudio.hmap (in target 'Rustudio' from project 'Rustudio')
+    cd /Users/runner/work/rustudio/rustudio/ios
+    write-file /Users/runner/work/rustudio/rustudio/ios/build/Rustudio.build/Release-iphoneos/Rustudio.build/Rustudio.hmap
+
+WriteAuxiliaryFile /Users/runner/work/rustudio/rustudio/ios/build/Rustudio.build/Release-iphoneos/Rustudio.build/Rustudio.DependencyStaticMetadataFileList (in target 'Rustudio' from project 'Rustudio')
+    cd /Users/runner/work/rustudio/rustudio/ios
+    write-file /Users/runner/work/rustudio/rustudio/ios/build/Rustudio.build/Release-iphoneos/Rustudio.build/Rustudio.DependencyStaticMetadataFileList
+
+WriteAuxiliaryFile /Users/runner/work/rustudio/rustudio/ios/build/Rustudio.build/Release-iphoneos/Rustudio.build/Rustudio.DependencyMetadataFileList (in target 'Rustudio' from project 'Rustudio')
+    cd /Users/runner/work/rustudio/rustudio/ios
+    write-file /Users/runner/work/rustudio/rustudio/ios/build/Rustudio.build/Release-iphoneos/Rustudio.build/Rustudio.DependencyMetadataFileList
+
+WriteAuxiliaryFile /Users/runner/work/rustudio/rustudio/ios/build/Rustudio.build/Release-iphoneos/Rustudio.build/Rustudio-project-headers.hmap (in target 'Rustudio' from project 'Rustudio')
+    cd /Users/runner/work/rustudio/rustudio/ios
+    write-file /Users/runner/work/rustudio/rustudio/ios/build/Rustudio.build/Release-iphoneos/Rustudio.build/Rustudio-project-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/rustudio/rustudio/ios/build/Rustudio.build/Release-iphoneos/Rustudio.build/Rustudio-own-target-headers.hmap (in target 'Rustudio' from project 'Rustudio')
+    cd /Users/runner/work/rustudio/rustudio/ios
+    write-file /Users/runner/work/rustudio/rustudio/ios/build/Rustudio.build/Release-iphoneos/Rustudio.build/Rustudio-own-target-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/rustudio/rustudio/ios/build/Rustudio.build/Release-iphoneos/Rustudio.build/Rustudio-generated-files.hmap (in target 'Rustudio' from project 'Rustudio')
+    cd /Users/runner/work/rustudio/rustudio/ios
+    write-file /Users/runner/work/rustudio/rustudio/ios/build/Rustudio.build/Release-iphoneos/Rustudio.build/Rustudio-generated-files.hmap
+
+WriteAuxiliaryFile /Users/runner/work/rustudio/rustudio/ios/build/Rustudio.build/Release-iphoneos/Rustudio.build/Rustudio-all-target-headers.hmap (in target 'Rustudio' from project 'Rustudio')
+    cd /Users/runner/work/rustudio/rustudio/ios
+    write-file /Users/runner/work/rustudio/rustudio/ios/build/Rustudio.build/Release-iphoneos/Rustudio.build/Rustudio-all-target-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/rustudio/rustudio/ios/build/Rustudio.build/Release-iphoneos/Rustudio.build/Rustudio-all-non-framework-target-headers.hmap (in target 'Rustudio' from project 'Rustudio')
+    cd /Users/runner/work/rustudio/rustudio/ios
+    write-file /Users/runner/work/rustudio/rustudio/ios/build/Rustudio.build/Release-iphoneos/Rustudio.build/Rustudio-all-non-framework-target-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/rustudio/rustudio/ios/build/Rustudio.build/Release-iphoneos/Rustudio.build/Objects-normal/arm64/Rustudio_const_extract_protocols.json (in target 'Rustudio' from project 'Rustudio')
+    cd /Users/runner/work/rustudio/rustudio/ios
+    write-file /Users/runner/work/rustudio/rustudio/ios/build/Rustudio.build/Release-iphoneos/Rustudio.build/Objects-normal/arm64/Rustudio_const_extract_protocols.json
+
+WriteAuxiliaryFile /Users/runner/work/rustudio/rustudio/ios/build/Rustudio.build/Release-iphoneos/Rustudio.build/Objects-normal/arm64/Rustudio.SwiftFileList (in target 'Rustudio' from project 'Rustudio')
+    cd /Users/runner/work/rustudio/rustudio/ios
+    write-file /Users/runner/work/rustudio/rustudio/ios/build/Rustudio.build/Release-iphoneos/Rustudio.build/Objects-normal/arm64/Rustudio.SwiftFileList
+
+WriteAuxiliaryFile /Users/runner/work/rustudio/rustudio/ios/build/Rustudio.build/Release-iphoneos/Rustudio.build/Objects-normal/arm64/Rustudio.SwiftConstValuesFileList (in target 'Rustudio' from project 'Rustudio')
+    cd /Users/runner/work/rustudio/rustudio/ios
+    write-file /Users/runner/work/rustudio/rustudio/ios/build/Rustudio.build/Release-iphoneos/Rustudio.build/Objects-normal/arm64/Rustudio.SwiftConstValuesFileList
+
+WriteAuxiliaryFile /Users/runner/work/rustudio/rustudio/ios/build/Rustudio.build/Release-iphoneos/Rustudio.build/Objects-normal/arm64/Rustudio.LinkFileList (in target 'Rustudio' from project 'Rustudio')
+    cd /Users/runner/work/rustudio/rustudio/ios
+    write-file /Users/runner/work/rustudio/rustudio/ios/build/Rustudio.build/Release-iphoneos/Rustudio.build/Objects-normal/arm64/Rustudio.LinkFileList
+
+WriteAuxiliaryFile /Users/runner/work/rustudio/rustudio/ios/build/Rustudio.build/Release-iphoneos/Rustudio.build/Objects-normal/arm64/Rustudio-OutputFileMap.json (in target 'Rustudio' from project 'Rustudio')
+    cd /Users/runner/work/rustudio/rustudio/ios
+    write-file /Users/runner/work/rustudio/rustudio/ios/build/Rustudio.build/Release-iphoneos/Rustudio.build/Objects-normal/arm64/Rustudio-OutputFileMap.json
+
+MkDir /Users/runner/work/rustudio/rustudio/target/ios/Build/Products/Release-iphoneos/Rustudio.app (in target 'Rustudio' from project 'Rustudio')
+    cd /Users/runner/work/rustudio/rustudio/ios
+    /bin/mkdir -p /Users/runner/work/rustudio/rustudio/target/ios/Build/Products/Release-iphoneos/Rustudio.app
+
+MkDir /Users/runner/work/rustudio/rustudio/ios/build/Rustudio.build/Release-iphoneos/Rustudio.build/assetcatalog_output/unthinned (in target 'Rustudio' from project 'Rustudio')
+    cd /Users/runner/work/rustudio/rustudio/ios
+    /bin/mkdir -p /Users/runner/work/rustudio/rustudio/ios/build/Rustudio.build/Release-iphoneos/Rustudio.build/assetcatalog_output/unthinned
+
+MkDir /Users/runner/work/rustudio/rustudio/ios/build/Rustudio.build/Release-iphoneos/Rustudio.build/assetcatalog_output/thinned (in target 'Rustudio' from project 'Rustudio')
+    cd /Users/runner/work/rustudio/rustudio/ios
+    /bin/mkdir -p /Users/runner/work/rustudio/rustudio/ios/build/Rustudio.build/Release-iphoneos/Rustudio.build/assetcatalog_output/thinned
+
+GenerateAssetSymbols /Users/runner/work/rustudio/rustudio/ios/Resources/Assets.xcassets (in target 'Rustudio' from project 'Rustudio')
+    cd /Users/runner/work/rustudio/rustudio/ios
+    /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/actool /Users/runner/work/rustudio/rustudio/ios/Resources/Assets.xcassets --compile /Users/runner/work/rustudio/rustudio/target/ios/Build/Products/Release-iphoneos/Rustudio.app --output-format human-readable-text --notices --warnings --export-dependency-info /Users/runner/work/rustudio/rustudio/ios/build/Rustudio.build/Release-iphoneos/Rustudio.build/assetcatalog_dependencies --output-partial-info-plist /Users/runner/work/rustudio/rustudio/ios/build/Rustudio.build/Release-iphoneos/Rustudio.build/assetcatalog_generated_info.plist --app-icon AppIcon --compress-pngs --enable-on-demand-resources YES --development-region en --target-device iphone --target-device ipad --minimum-deployment-target 16.0 --platform iphoneos --bundle-identifier org.rustudio.web --generate-swift-asset-symbol-extensions NO --generate-swift-asset-symbols /Users/runner/work/rustudio/rustudio/ios/build/Rustudio.build/Release-iphoneos/Rustudio.build/DerivedSources/GeneratedAssetSymbols.swift --generate-objc-asset-symbols /Users/runner/work/rustudio/rustudio/ios/build/Rustudio.build/Release-iphoneos/Rustudio.build/DerivedSources/GeneratedAssetSymbols.h --generate-asset-symbol-index /Users/runner/work/rustudio/rustudio/ios/build/Rustudio.build/Release-iphoneos/Rustudio.build/DerivedSources/GeneratedAssetSymbols-Index.plist
+/* com.apple.actool.compilation-results */
+/Users/runner/work/rustudio/rustudio/ios/build/Rustudio.build/Release-iphoneos/Rustudio.build/DerivedSources/GeneratedAssetSymbols-Index.plist
+/Users/runner/work/rustudio/rustudio/ios/build/Rustudio.build/Release-iphoneos/Rustudio.build/DerivedSources/GeneratedAssetSymbols.h
+/Users/runner/work/rustudio/rustudio/ios/build/Rustudio.build/Release-iphoneos/Rustudio.build/DerivedSources/GeneratedAssetSymbols.swift
+
+
+CpResource /Users/runner/work/rustudio/rustudio/target/ios/Build/Products/Release-iphoneos/Rustudio.app/web /Users/runner/work/rustudio/rustudio/ios/Resources/web (in target 'Rustudio' from project 'Rustudio')
+    cd /Users/runner/work/rustudio/rustudio/ios
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks /Users/runner/work/rustudio/rustudio/ios/Resources/web /Users/runner/work/rustudio/rustudio/target/ios/Build/Products/Release-iphoneos/Rustudio.app
+
+CompileAssetCatalogVariant thinned /Users/runner/work/rustudio/rustudio/target/ios/Build/Products/Release-iphoneos/Rustudio.app /Users/runner/work/rustudio/rustudio/ios/Resources/Assets.xcassets (in target 'Rustudio' from project 'Rustudio')
+    cd /Users/runner/work/rustudio/rustudio/ios
+    /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/actool /Users/runner/work/rustudio/rustudio/ios/Resources/Assets.xcassets --compile /Users/runner/work/rustudio/rustudio/ios/build/Rustudio.build/Release-iphoneos/Rustudio.build/assetcatalog_output/thinned --output-format human-readable-text --notices --warnings --export-dependency-info /Users/runner/work/rustudio/rustudio/ios/build/Rustudio.build/Release-iphoneos/Rustudio.build/assetcatalog_dependencies_thinned --output-partial-info-plist /Users/runner/work/rustudio/rustudio/ios/build/Rustudio.build/Release-iphoneos/Rustudio.build/assetcatalog_generated_info.plist_thinned --app-icon AppIcon --compress-pngs --enable-on-demand-resources YES --development-region en --target-device iphone --target-device ipad --minimum-deployment-target 16.0 --platform iphoneos
+/* com.apple.actool.compilation-results */
+/Users/runner/work/rustudio/rustudio/ios/build/Rustudio.build/Release-iphoneos/Rustudio.build/assetcatalog_generated_info.plist_thinned
+/Users/runner/work/rustudio/rustudio/ios/build/Rustudio.build/Release-iphoneos/Rustudio.build/assetcatalog_output/thinned/AppIcon60x60@2x.png
+/Users/runner/work/rustudio/rustudio/ios/build/Rustudio.build/Release-iphoneos/Rustudio.build/assetcatalog_output/thinned/AppIcon76x76@2x~ipad.png
+/Users/runner/work/rustudio/rustudio/ios/build/Rustudio.build/Release-iphoneos/Rustudio.build/assetcatalog_output/thinned/Assets.car
+
+
+SwiftDriver Rustudio normal arm64 com.apple.xcode.tools.swift.compiler (in target 'Rustudio' from project 'Rustudio')
+    cd /Users/runner/work/rustudio/rustudio/ios
+    builtin-SwiftDriver -- /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name Rustudio -O -whole-module-optimization @/Users/runner/work/rustudio/rustudio/ios/build/Rustudio.build/Release-iphoneos/Rustudio.build/Objects-normal/arm64/Rustudio.SwiftFileList -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.5.sdk -target arm64-apple-ios16.0 -g -Xfrontend -serialize-debugging-options -swift-version 5 -I /Users/runner/work/rustudio/rustudio/target/ios/Build/Products/Release-iphoneos -F /Users/runner/work/rustudio/rustudio/target/ios/Build/Products/Release-iphoneos -c -num-threads 3 -Xcc -ivfsstatcache -Xcc /var/folders/q2/p1t6rgxj5fj32g1dc7dmd49r0000gn/C/com.apple.DeveloperTools/26.6-17F113/Xcode/SDKStatCaches.noindex/iphoneos26.5-23F81a-688ef53f1462e2c8f657fdc38a81448fee66e23052a0157c865c76b268046726.sdkstatcache -output-file-map /Users/runner/work/rustudio/rustudio/ios/build/Rustudio.build/Release-iphoneos/Rustudio.build/Objects-normal/arm64/Rustudio-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/runner/work/rustudio/rustudio/ios/build/SwiftExplicitPrecompiledModules -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/rustudio/rustudio/ios/build/Rustudio.build/Release-iphoneos/Rustudio.build/Objects-normal/arm64/Rustudio.swiftmodule -validate-clang-modules-once -clang-build-session-file /var/folders/q2/p1t6rgxj5fj32g1dc7dmd49r0000gn/C/org.llvm.clang/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/rustudio/rustudio/ios/build/Rustudio.build/Release-iphoneos/Rustudio.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/rustudio/rustudio/ios/build/Rustudio.build/Release-iphoneos/Rustudio.build/Objects-normal/arm64/Rustudio_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/rustudio/rustudio/ios/build/Rustudio.build/Release-iphoneos/Rustudio.build/Rustudio-generated-files.hmap -Xcc -I/Users/runner/work/rustudio/rustudio/ios/build/Rustudio.build/Release-iphoneos/Rustudio.build/Rustudio-own-target-headers.hmap -Xcc -I/Users/runner/work/rustudio/rustudio/ios/build/Rustudio.build/Release-iphoneos/Rustudio.build/Rustudio-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/work/rustudio/rustudio/ios/build/Rustudio.build/Release-iphoneos/Rustudio.build/Rustudio-project-headers.hmap -Xcc -I/Users/runner/work/rustudio/rustudio/target/ios/Build/Products/Release-iphoneos/include -Xcc -I/Users/runner/work/rustudio/rustudio/ios/build/Rustudio.build/Release-iphoneos/Rustudio.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/rustudio/rustudio/ios/build/Rustudio.build/Release-iphoneos/Rustudio.build/DerivedSources/arm64 -Xcc -I/Users/runner/work/rustudio/rustudio/ios/build/Rustudio.build/Release-iphoneos/Rustudio.build/DerivedSources -emit-objc-header -emit-objc-header-path /Users/runner/work/rustudio/rustudio/ios/build/Rustudio.build/Release-iphoneos/Rustudio.build/Objects-normal/arm64/Rustudio-Swift.h -working-directory /Users/runner/work/rustudio/rustudio/ios -no-emit-module-separately-wmo
+
+SwiftDriver\ Compilation Rustudio normal arm64 com.apple.xcode.tools.swift.compiler (in target 'Rustudio' from project 'Rustudio')
+    cd /Users/runner/work/rustudio/rustudio/ios
+    builtin-Swift-Compilation -- /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name Rustudio -O -whole-module-optimization @/Users/runner/work/rustudio/rustudio/ios/build/Rustudio.build/Release-iphoneos/Rustudio.build/Objects-normal/arm64/Rustudio.SwiftFileList -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.5.sdk -target arm64-apple-ios16.0 -g -Xfrontend -serialize-debugging-options -swift-version 5 -I /Users/runner/work/rustudio/rustudio/target/ios/Build/Products/Release-iphoneos -F /Users/runner/work/rustudio/rustudio/target/ios/Build/Products/Release-iphoneos -c -num-threads 3 -Xcc -ivfsstatcache -Xcc /var/folders/q2/p1t6rgxj5fj32g1dc7dmd49r0000gn/C/com.apple.DeveloperTools/26.6-17F113/Xcode/SDKStatCaches.noindex/iphoneos26.5-23F81a-688ef53f1462e2c8f657fdc38a81448fee66e23052a0157c865c76b268046726.sdkstatcache -output-file-map /Users/runner/work/rustudio/rustudio/ios/build/Rustudio.build/Release-iphoneos/Rustudio.build/Objects-normal/arm64/Rustudio-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/runner/work/rustudio/rustudio/ios/build/SwiftExplicitPrecompiledModules -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/rustudio/rustudio/ios/build/Rustudio.build/Release-iphoneos/Rustudio.build/Objects-normal/arm64/Rustudio.swiftmodule -validate-clang-modules-once -clang-build-session-file /var/folders/q2/p1t6rgxj5fj32g1dc7dmd49r0000gn/C/org.llvm.clang/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/rustudio/rustudio/ios/build/Rustudio.build/Release-iphoneos/Rustudio.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/rustudio/rustudio/ios/build/Rustudio.build/Release-iphoneos/Rustudio.build/Objects-normal/arm64/Rustudio_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/rustudio/rustudio/ios/build/Rustudio.build/Release-iphoneos/Rustudio.build/Rustudio-generated-files.hmap -Xcc -I/Users/runner/work/rustudio/rustudio/ios/build/Rustudio.build/Release-iphoneos/Rustudio.build/Rustudio-own-target-headers.hmap -Xcc -I/Users/runner/work/rustudio/rustudio/ios/build/Rustudio.build/Release-iphoneos/Rustudio.build/Rustudio-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/work/rustudio/rustudio/ios/build/Rustudio.build/Release-iphoneos/Rustudio.build/Rustudio-project-headers.hmap -Xcc -I/Users/runner/work/rustudio/rustudio/target/ios/Build/Products/Release-iphoneos/include -Xcc -I/Users/runner/work/rustudio/rustudio/ios/build/Rustudio.build/Release-iphoneos/Rustudio.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/rustudio/rustudio/ios/build/Rustudio.build/Release-iphoneos/Rustudio.build/DerivedSources/arm64 -Xcc -I/Users/runner/work/rustudio/rustudio/ios/build/Rustudio.build/Release-iphoneos/Rustudio.build/DerivedSources -emit-objc-header -emit-objc-header-path /Users/runner/work/rustudio/rustudio/ios/build/Rustudio.build/Release-iphoneos/Rustudio.build/Objects-normal/arm64/Rustudio-Swift.h -working-directory /Users/runner/work/rustudio/rustudio/ios -no-emit-module-separately-wmo
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rustudio/rustudio/ios/build/SwiftExplicitPrecompiledModules/ptrauth-B4OUZBRLATPMMY31K010JRMHG.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rustudio/rustudio/ios/build/SwiftExplicitPrecompiledModules/_Builtin_stddef-5O0VC5S892KMCCFC2XDQCZYID.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rustudio/rustudio/ios/build/SwiftExplicitPrecompiledModules/_AvailabilityInternal-1JZNE39UGCKY64SX2G4ZVEH8M.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rustudio/rustudio/ios/build/SwiftExplicitPrecompiledModules/_Builtin_float-5OX4F426SEL81HE6GR55WOCSQ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rustudio/rustudio/ios/build/SwiftExplicitPrecompiledModules/_SwiftConcurrencyShims-8BWT4TEUDUVS51XICQXD97E50.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rustudio/rustudio/ios/build/SwiftExplicitPrecompiledModules/SwiftShims-3TFMG77FRGZ43WQ7531GBEC7X.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rustudio/rustudio/ios/build/SwiftExplicitPrecompiledModules/ptrcheck-AEYWFCGW01U8TI5QNUMSAC0H1.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rustudio/rustudio/ios/build/SwiftExplicitPrecompiledModules/_Builtin_stdbool-520L6M1S1LDJE889KHRFUL8XH.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rustudio/rustudio/ios/build/SwiftExplicitPrecompiledModules/_Builtin_stdarg-3C0VGIJIMGETTYJG55NM54IPD.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rustudio/rustudio/ios/build/SwiftExplicitPrecompiledModules/_DarwinFoundation1-44DB4U1HG16NMF23MBLQTR5YY.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rustudio/rustudio/ios/build/SwiftExplicitPrecompiledModules/DeveloperToolsSupport-63QB61AF9G4PZQ5J7I9JOQZMO.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rustudio/rustudio/ios/build/SwiftExplicitPrecompiledModules/_Builtin_limits-EN1TYRJNXYSH4RAMIPK74AQEB.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rustudio/rustudio/ios/build/SwiftExplicitPrecompiledModules/_DarwinFoundation2-EZ2H1PIAM1UOAUZVFEQX566ES.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rustudio/rustudio/ios/build/SwiftExplicitPrecompiledModules/_Builtin_tgmath-9U6CR58Z6QDRXGNQBY5DP13R7.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rustudio/rustudio/ios/build/SwiftExplicitPrecompiledModules/sys_types-DG97GX7B7FO9ZNPOIDNPDX6PW.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rustudio/rustudio/ios/build/SwiftExplicitPrecompiledModules/_Builtin_stdint-ESLUXN9GG2S56K68JBDR1NVL5.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rustudio/rustudio/ios/build/SwiftExplicitPrecompiledModules/_Builtin_intrinsics-29RS7HM4JAOIOY1CWLYXWDGJL.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rustudio/rustudio/ios/build/SwiftExplicitPrecompiledModules/_DarwinFoundation3-7WGBU7XKNIQIZEX739F2TFX0O.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rustudio/rustudio/ios/build/SwiftExplicitPrecompiledModules/_Builtin_stdatomic-94YA4XGDSTDC38SD1P43472C6.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rustudio/rustudio/ios/build/SwiftExplicitPrecompiledModules/_Builtin_inttypes-7KKOQ3LIY2TY377SGRGY9MZ37.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rustudio/rustudio/ios/build/SwiftExplicitPrecompiledModules/Darwin-ACB7WTRLHD0A342ESTY60GMIX.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rustudio/rustudio/ios/build/SwiftExplicitPrecompiledModules/simd-6XOD4BCFRQCU91E9L67OIHTUP.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rustudio/rustudio/ios/build/SwiftExplicitPrecompiledModules/MachO-6KC0PYIDAFDDJJSR6OM2RJJW7.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rustudio/rustudio/ios/build/SwiftExplicitPrecompiledModules/ObjectiveC-DJOFBVREB1HIQR2Q7A79HRUGA.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rustudio/rustudio/ios/build/SwiftExplicitPrecompiledModules/Spatial-5IZAFJGCZW7UFWG1VIPCLZR6Z.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rustudio/rustudio/ios/build/SwiftExplicitPrecompiledModules/os_object-3QHUH4SU3G6KLRCX5UFRDQTR4.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rustudio/rustudio/ios/build/SwiftExplicitPrecompiledModules/os_workgroup-DVS9HAFJXFA9J0Q33Z7BYB692.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rustudio/rustudio/ios/build/SwiftExplicitPrecompiledModules/Dispatch-81B6C0YXHWOYM6M3XDK95AWKN.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rustudio/rustudio/ios/build/SwiftExplicitPrecompiledModules/XPC-D6DNTTWZTCF4EUU9LD0UYNOY0.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rustudio/rustudio/ios/build/SwiftExplicitPrecompiledModules/CoreFoundation-DXAJOJPX0ISEKDCF203WKQ8IA.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rustudio/rustudio/ios/build/SwiftExplicitPrecompiledModules/dnssd-7MFPSVCIA9MU7L6DKBTZEVNW9.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rustudio/rustudio/ios/build/SwiftExplicitPrecompiledModules/os-1B8FWZWVK3ZEO976EPIP8LC1S.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rustudio/rustudio/ios/build/SwiftExplicitPrecompiledModules/Security-EO6AW0YNHJ9HKGHGHOK13PGRN.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rustudio/rustudio/ios/build/SwiftExplicitPrecompiledModules/CoreGraphics-TCKIYA7JDROE0J9GKAS4RSGT.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rustudio/rustudio/ios/build/SwiftExplicitPrecompiledModules/CFNetwork-4DN6PDR9C78MP79HU55MS4SPC.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rustudio/rustudio/ios/build/SwiftExplicitPrecompiledModules/Foundation-5IGWKRGSB9ZKTCWBG5TDD9VEY.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rustudio/rustudio/ios/build/SwiftExplicitPrecompiledModules/CoreText-22PXSBML1YDFUD0WLVR5Z3DFI.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rustudio/rustudio/ios/build/SwiftExplicitPrecompiledModules/ImageIO-53GNAPNGDZNWVPMM38RSPHOJO.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rustudio/rustudio/ios/build/SwiftExplicitPrecompiledModules/Accessibility-EGGUE38SVABVGBDJM0WNP6FZC.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rustudio/rustudio/ios/build/SwiftExplicitPrecompiledModules/DataDetection-947SJ5AD9UY21WDMK4ZX6958O.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rustudio/rustudio/ios/build/SwiftExplicitPrecompiledModules/IOSurface-A1RD5DTF9RL8Z2LV86VCP5KNX.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rustudio/rustudio/ios/build/SwiftExplicitPrecompiledModules/UIUtilities-D1NKDRHESTBPUW4D6GZOM8AEV.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rustudio/rustudio/ios/build/SwiftExplicitPrecompiledModules/UserNotifications-9T8A2TJ5UPQCAHXAQOM7B9D5N.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rustudio/rustudio/ios/build/SwiftExplicitPrecompiledModules/Metal-5JOXOO0WJ9WFQZ6676JII9OSE.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rustudio/rustudio/ios/build/SwiftExplicitPrecompiledModules/FileProvider-100GEYPYGMSMO67GU818N7216.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rustudio/rustudio/ios/build/SwiftExplicitPrecompiledModules/UniformTypeIdentifiers-BEN05NW1VE904GFG1KHXKK4C5.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rustudio/rustudio/ios/build/SwiftExplicitPrecompiledModules/OSLog-9OS4124QAYZMZ5PK7TRHLS8XM.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rustudio/rustudio/ios/build/SwiftExplicitPrecompiledModules/Network-2TZ0OOIHQ3GT8SRLNYZF3O8ZI.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rustudio/rustudio/ios/build/SwiftExplicitPrecompiledModules/Symbols-83BLV20FVZIWGB0EWO6RJ6XCO.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rustudio/rustudio/ios/build/SwiftExplicitPrecompiledModules/OpenGLES-BCWH820M5IQWKPBMHU1RB0V6G.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rustudio/rustudio/ios/build/SwiftExplicitPrecompiledModules/CoreTransferable-CPZF06SY4LOJA4Y6FHJDA4J4O.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rustudio/rustudio/ios/build/SwiftExplicitPrecompiledModules/CoreData-9E7QF7088EOD7UO72NO9LFGV8.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rustudio/rustudio/ios/build/SwiftExplicitPrecompiledModules/CoreVideo-7E2CEPF4YVGBVA24V2RT1NXHF.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rustudio/rustudio/ios/build/SwiftExplicitPrecompiledModules/QuartzCore-9KC210NXFAVI4IY0U1LLH8QBK.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rustudio/rustudio/ios/build/SwiftExplicitPrecompiledModules/CoreImage-6OGYSCHQ1YALWJ64XQ4UXC4HM.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rustudio/rustudio/ios/build/SwiftExplicitPrecompiledModules/SwiftUICore-8ZFENOO8KF1L2BASQZQ1IKTG8.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rustudio/rustudio/ios/build/SwiftExplicitPrecompiledModules/UIKit-MH2ZA11W78QRXGW2P61L357N.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rustudio/rustudio/ios/build/SwiftExplicitPrecompiledModules/SwiftUI-7ITNVU25VOKHC6CWVZN2CVMYC.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rustudio/rustudio/ios/build/SwiftExplicitPrecompiledModules/WebKit-BICMPSHE213MA0CJR216NU5SZ.pcm
+
+SwiftCompile normal arm64 Compiling\ AppDelegate.swift,\ LocalWebServer.swift,\ RustudioViewController.swift,\ GeneratedAssetSymbols.swift /Users/runner/work/rustudio/rustudio/ios/Sources/AppDelegate.swift /Users/runner/work/rustudio/rustudio/ios/Sources/LocalWebServer.swift /Users/runner/work/rustudio/rustudio/ios/Sources/RustudioViewController.swift /Users/runner/work/rustudio/rustudio/ios/build/Rustudio.build/Release-iphoneos/Rustudio.build/DerivedSources/GeneratedAssetSymbols.swift /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/CoreFoundation.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/UniformTypeIdentifiers.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/_DarwinFoundation3.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/CoreData.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/DataDetection.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/os.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Observation.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Metal.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/OSLog.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Combine.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Network.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Foundation.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/simd.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Spatial.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/_DarwinFoundation1.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Dispatch.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Symbols.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/FileProvider.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/_Builtin_float.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Swift.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/CoreGraphics.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/CoreText.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/QuartzCore.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/_DarwinFoundation2.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/ObjectiveC.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/System.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/CoreTransferable.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/CoreVideo.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/CoreImage.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/_StringProcessing.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/XPC.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Accessibility.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/UIKit.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/SwiftUI.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Darwin.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/SwiftUICore.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Distributed.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/DeveloperToolsSupport.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/_Concurrency.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/WebKit.swiftmodule/arm64e-apple-ios.swiftmodule /Users/runner/work/rustudio/rustudio/ios/build/SwiftExplicitPrecompiledModules/QuartzCore-9KC210NXFAVI4IY0U1LLH8QBK.pcm /Users/runner/work/rustudio/rustudio/ios/build/SwiftExplicitPrecompiledModules/sys_types-DG97GX7B7FO9ZNPOIDNPDX6PW.pcm /Users/runner/work/rustudio/rustudio/ios/build/SwiftExplicitPrecompiledModules/_DarwinFoundation3-7WGBU7XKNIQIZEX739F2TFX0O.pcm /Users/runner/work/rustudio/rustudio/ios/build/SwiftExplicitPrecompiledModules/CoreGraphics-TCKIYA7JDROE0J9GKAS4RSGT.pcm /Users/runner/work/rustudio/rustudio/ios/build/SwiftExplicitPrecompiledModules/simd-6XOD4BCFRQCU91E9L67OIHTUP.pcm /Users/runner/work/rustudio/rustudio/ios/build/SwiftExplicitPrecompiledModules/CFNetwork-4DN6PDR9C78MP79HU55MS4SPC.pcm /Users/runner/work/rustudio/rustudio/ios/build/SwiftExplicitPrecompiledModules/_Builtin_inttypes-7KKOQ3LIY2TY377SGRGY9MZ37.pcm /Users/runner/work/rustudio/rustudio/ios/build/SwiftExplicitPrecompiledModules/ptrcheck-AEYWFCGW01U8TI5QNUMSAC0H1.pcm /Users/runner/work/rustudio/rustudio/ios/build/SwiftExplicitPrecompiledModules/UserNotifications-9T8A2TJ5UPQCAHXAQOM7B9D5N.pcm /Users/runner/work/rustudio/rustudio/ios/build/SwiftExplicitPrecompiledModules/_Builtin_intrinsics-29RS7HM4JAOIOY1CWLYXWDGJL.pcm /Users/runner/work/rustudio/rustudio/ios/build/SwiftExplicitPrecompiledModules/UniformTypeIdentifiers-BEN05NW1VE904GFG1KHXKK4C5.pcm /Users/runner/work/rustudio/rustudio/ios/build/SwiftExplicitPrecompiledModules/_AvailabilityInternal-1JZNE39UGCKY64SX2G4ZVEH8M.pcm /Users/runner/work/rustudio/rustudio/ios/build/SwiftExplicitPrecompiledModules/os_workgroup-DVS9HAFJXFA9J0Q33Z7BYB692.pcm /Users/runner/work/rustudio/rustudio/ios/build/SwiftExplicitPrecompiledModules/dnssd-7MFPSVCIA9MU7L6DKBTZEVNW9.pcm /Users/runner/work/rustudio/rustudio/ios/build/SwiftExplicitPrecompiledModules/UIUtilities-D1NKDRHESTBPUW4D6GZOM8AEV.pcm /Users/runner/work/rustudio/rustudio/ios/build/SwiftExplicitPrecompiledModules/CoreFoundation-DXAJOJPX0ISEKDCF203WKQ8IA.pcm /Users/runner/work/rustudio/rustudio/ios/build/SwiftExplicitPrecompiledModules/CoreImage-6OGYSCHQ1YALWJ64XQ4UXC4HM.pcm /Users/runner/work/rustudio/rustudio/ios/build/SwiftExplicitPrecompiledModules/SwiftShims-3TFMG77FRGZ43WQ7531GBEC7X.pcm /Users/runner/work/rustudio/rustudio/ios/build/SwiftExplicitPrecompiledModules/ptrauth-B4OUZBRLATPMMY31K010JRMHG.pcm /Users/runner/work/rustudio/rustudio/ios/build/SwiftExplicitPrecompiledModules/_DarwinFoundation2-EZ2H1PIAM1UOAUZVFEQX566ES.pcm /Users/runner/work/rustudio/rustudio/ios/build/SwiftExplicitPrecompiledModules/ImageIO-53GNAPNGDZNWVPMM38RSPHOJO.pcm /Users/runner/work/rustudio/rustudio/ios/build/SwiftExplicitPrecompiledModules/DataDetection-947SJ5AD9UY21WDMK4ZX6958O.pcm /Users/runner/work/rustudio/rustudio/ios/build/SwiftExplicitPrecompiledModules/Symbols-83BLV20FVZIWGB0EWO6RJ6XCO.pcm /Users/runner/work/rustudio/rustudio/ios/build/SwiftExplicitPrecompiledModules/_SwiftConcurrencyShims-8BWT4TEUDUVS51XICQXD97E50.pcm /Users/runner/work/rustudio/rustudio/ios/build/SwiftExplicitPrecompiledModules/_Builtin_stdarg-3C0VGIJIMGETTYJG55NM54IPD.pcm /Users/runner/work/rustudio/rustudio/ios/build/SwiftExplicitPrecompiledModules/Security-EO6AW0YNHJ9HKGHGHOK13PGRN.pcm /Users/runner/work/rustudio/rustudio/ios/build/SwiftExplicitPrecompiledModules/Accessibility-EGGUE38SVABVGBDJM0WNP6FZC.pcm /Users/runner/work/rustudio/rustudio/ios/build/SwiftExplicitPrecompiledModules/CoreText-22PXSBML1YDFUD0WLVR5Z3DFI.pcm /Users/runner/work/rustudio/rustudio/ios/build/SwiftExplicitPrecompiledModules/os-1B8FWZWVK3ZEO976EPIP8LC1S.pcm /Users/runner/work/rustudio/rustudio/ios/build/SwiftExplicitPrecompiledModules/CoreVideo-7E2CEPF4YVGBVA24V2RT1NXHF.pcm /Users/runner/work/rustudio/rustudio/ios/build/SwiftExplicitPrecompiledModules/_Builtin_limits-EN1TYRJNXYSH4RAMIPK74AQEB.pcm /Users/runner/work/rustudio/rustudio/ios/build/SwiftExplicitPrecompiledModules/XPC-D6DNTTWZTCF4EUU9LD0UYNOY0.pcm /Users/runner/work/rustudio/rustudio/ios/build/SwiftExplicitPrecompiledModules/Spatial-5IZAFJGCZW7UFWG1VIPCLZR6Z.pcm /Users/runner/work/rustudio/rustudio/ios/build/SwiftExplicitPrecompiledModules/Dispatch-81B6C0YXHWOYM6M3XDK95AWKN.pcm /Users/runner/work/rustudio/rustudio/ios/build/SwiftExplicitPrecompiledModules/CoreTransferable-CPZF06SY4LOJA4Y6FHJDA4J4O.pcm /Users/runner/work/rustudio/rustudio/ios/build/SwiftExplicitPrecompiledModules/SwiftUI-7ITNVU25VOKHC6CWVZN2CVMYC.pcm /Users/runner/work/rustudio/rustudio/ios/build/SwiftExplicitPrecompiledModules/OSLog-9OS4124QAYZMZ5PK7TRHLS8XM.pcm /Users/runner/work/rustudio/rustudio/ios/build/SwiftExplicitPrecompiledModules/_Builtin_float-5OX4F426SEL81HE6GR55WOCSQ.pcm /Users/runner/work/rustudio/rustudio/ios/build/SwiftExplicitPrecompiledModules/MachO-6KC0PYIDAFDDJJSR6OM2RJJW7.pcm /Users/runner/work/rustudio/rustudio/ios/build/SwiftExplicitPrecompiledModules/Foundation-5IGWKRGSB9ZKTCWBG5TDD9VEY.pcm /Users/runner/work/rustudio/rustudio/ios/build/SwiftExplicitPrecompiledModules/DeveloperToolsSupport-63QB61AF9G4PZQ5J7I9JOQZMO.pcm /Users/runner/work/rustudio/rustudio/ios/build/SwiftExplicitPrecompiledModules/os_object-3QHUH4SU3G6KLRCX5UFRDQTR4.pcm /Users/runner/work/rustudio/rustudio/ios/build/SwiftExplicitPrecompiledModules/_DarwinFoundation1-44DB4U1HG16NMF23MBLQTR5YY.pcm /Users/runner/work/rustudio/rustudio/ios/build/SwiftExplicitPrecompiledModules/CoreData-9E7QF7088EOD7UO72NO9LFGV8.pcm /Users/runner/work/rustudio/rustudio/ios/build/SwiftExplicitPrecompiledModules/SwiftUICore-8ZFENOO8KF1L2BASQZQ1IKTG8.pcm /Users/runner/work/rustudio/rustudio/ios/build/SwiftExplicitPrecompiledModules/_Builtin_stdbool-520L6M1S1LDJE889KHRFUL8XH.pcm /Users/runner/work/rustudio/rustudio/ios/build/SwiftExplicitPrecompiledModules/ObjectiveC-DJOFBVREB1HIQR2Q7A79HRUGA.pcm /Users/runner/work/rustudio/rustudio/ios/build/SwiftExplicitPrecompiledModules/_Builtin_stddef-5O0VC5S892KMCCFC2XDQCZYID.pcm /Users/runner/work/rustudio/rustudio/ios/build/SwiftExplicitPrecompiledModules/IOSurface-A1RD5DTF9RL8Z2LV86VCP5KNX.pcm /Users/runner/work/rustudio/rustudio/ios/build/SwiftExplicitPrecompiledModules/Darwin-ACB7WTRLHD0A342ESTY60GMIX.pcm /Users/runner/work/rustudio/rustudio/ios/build/SwiftExplicitPrecompiledModules/Metal-5JOXOO0WJ9WFQZ6676JII9OSE.pcm /Users/runner/work/rustudio/rustudio/ios/build/SwiftExplicitPrecompiledModules/_Builtin_tgmath-9U6CR58Z6QDRXGNQBY5DP13R7.pcm /Users/runner/work/rustudio/rustudio/ios/build/SwiftExplicitPrecompiledModules/OpenGLES-BCWH820M5IQWKPBMHU1RB0V6G.pcm /Users/runner/work/rustudio/rustudio/ios/build/SwiftExplicitPrecompiledModules/_Builtin_stdatomic-94YA4XGDSTDC38SD1P43472C6.pcm /Users/runner/work/rustudio/rustudio/ios/build/SwiftExplicitPrecompiledModules/Network-2TZ0OOIHQ3GT8SRLNYZF3O8ZI.pcm /Users/runner/work/rustudio/rustudio/ios/build/SwiftExplicitPrecompiledModules/_Builtin_stdint-ESLUXN9GG2S56K68JBDR1NVL5.pcm /Users/runner/work/rustudio/rustudio/ios/build/SwiftExplicitPrecompiledModules/UIKit-MH2ZA11W78QRXGW2P61L357N.pcm /Users/runner/work/rustudio/rustudio/ios/build/SwiftExplicitPrecompiledModules/WebKit-BICMPSHE213MA0CJR216NU5SZ.pcm /Users/runner/work/rustudio/rustudio/ios/build/SwiftExplicitPrecompiledModules/FileProvider-100GEYPYGMSMO67GU818N7216.pcm /Users/runner/work/rustudio/rustudio/ios/build/Rustudio.build/Release-iphoneos/Rustudio.build/Objects-normal/arm64/Rustudio-dependencies-1.json (in target 'Rustudio' from project 'Rustudio')
+CompileSwift normal arm64 (in target 'Rustudio' from project 'Rustudio')
+    cd /Users/runner/work/rustudio/rustudio/ios
+    
+
+LinkAssetCatalog /Users/runner/work/rustudio/rustudio/ios/Resources/Assets.xcassets (in target 'Rustudio' from project 'Rustudio')
+    cd /Users/runner/work/rustudio/rustudio/ios
+    builtin-linkAssetCatalog --thinned /Users/runner/work/rustudio/rustudio/ios/build/Rustudio.build/Release-iphoneos/Rustudio.build/assetcatalog_output/thinned --thinned-dependencies /Users/runner/work/rustudio/rustudio/ios/build/Rustudio.build/Release-iphoneos/Rustudio.build/assetcatalog_dependencies_thinned --thinned-info-plist-content /Users/runner/work/rustudio/rustudio/ios/build/Rustudio.build/Release-iphoneos/Rustudio.build/assetcatalog_generated_info.plist_thinned --unthinned /Users/runner/work/rustudio/rustudio/ios/build/Rustudio.build/Release-iphoneos/Rustudio.build/assetcatalog_output/unthinned --unthinned-dependencies /Users/runner/work/rustudio/rustudio/ios/build/Rustudio.build/Release-iphoneos/Rustudio.build/assetcatalog_dependencies_unthinned --unthinned-info-plist-content /Users/runner/work/rustudio/rustudio/ios/build/Rustudio.build/Release-iphoneos/Rustudio.build/assetcatalog_generated_info.plist_unthinned --output /Users/runner/work/rustudio/rustudio/target/ios/Build/Products/Release-iphoneos/Rustudio.app --plist-output /Users/runner/work/rustudio/rustudio/ios/build/Rustudio.build/Release-iphoneos/Rustudio.build/assetcatalog_generated_info.plist
+note: Emplaced /Users/runner/work/rustudio/rustudio/target/ios/Build/Products/Release-iphoneos/Rustudio.app/AppIcon60x60@2x.png (in target 'Rustudio' from project 'Rustudio')
+note: Emplaced /Users/runner/work/rustudio/rustudio/target/ios/Build/Products/Release-iphoneos/Rustudio.app/Assets.car (in target 'Rustudio' from project 'Rustudio')
+note: Emplaced /Users/runner/work/rustudio/rustudio/target/ios/Build/Products/Release-iphoneos/Rustudio.app/AppIcon76x76@2x~ipad.png (in target 'Rustudio' from project 'Rustudio')
+
+ProcessInfoPlistFile /Users/runner/work/rustudio/rustudio/target/ios/Build/Products/Release-iphoneos/Rustudio.app/Info.plist /Users/runner/work/rustudio/rustudio/ios/Info.plist (in target 'Rustudio' from project 'Rustudio')
+    cd /Users/runner/work/rustudio/rustudio/ios
+    builtin-infoPlistUtility /Users/runner/work/rustudio/rustudio/ios/Info.plist -producttype com.apple.product-type.application -genpkginfo /Users/runner/work/rustudio/rustudio/target/ios/Build/Products/Release-iphoneos/Rustudio.app/PkgInfo -expandbuildsettings -format binary -platform iphoneos -additionalcontentfile /Users/runner/work/rustudio/rustudio/ios/build/Rustudio.build/Release-iphoneos/Rustudio.build/assetcatalog_generated_info.plist -requiredArchitecture arm64 -o /Users/runner/work/rustudio/rustudio/target/ios/Build/Products/Release-iphoneos/Rustudio.app/Info.plist
+
+SwiftDriverJobDiscovery normal arm64 Compiling AppDelegate.swift, LocalWebServer.swift, RustudioViewController.swift, GeneratedAssetSymbols.swift (in target 'Rustudio' from project 'Rustudio')
+
+SwiftDriver\ Compilation\ Requirements Rustudio normal arm64 com.apple.xcode.tools.swift.compiler (in target 'Rustudio' from project 'Rustudio')
+    cd /Users/runner/work/rustudio/rustudio/ios
+    builtin-Swift-Compilation-Requirements -- /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name Rustudio -O -whole-module-optimization @/Users/runner/work/rustudio/rustudio/ios/build/Rustudio.build/Release-iphoneos/Rustudio.build/Objects-normal/arm64/Rustudio.SwiftFileList -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.5.sdk -target arm64-apple-ios16.0 -g -Xfrontend -serialize-debugging-options -swift-version 5 -I /Users/runner/work/rustudio/rustudio/target/ios/Build/Products/Release-iphoneos -F /Users/runner/work/rustudio/rustudio/target/ios/Build/Products/Release-iphoneos -c -num-threads 3 -Xcc -ivfsstatcache -Xcc /var/folders/q2/p1t6rgxj5fj32g1dc7dmd49r0000gn/C/com.apple.DeveloperTools/26.6-17F113/Xcode/SDKStatCaches.noindex/iphoneos26.5-23F81a-688ef53f1462e2c8f657fdc38a81448fee66e23052a0157c865c76b268046726.sdkstatcache -output-file-map /Users/runner/work/rustudio/rustudio/ios/build/Rustudio.build/Release-iphoneos/Rustudio.build/Objects-normal/arm64/Rustudio-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/runner/work/rustudio/rustudio/ios/build/SwiftExplicitPrecompiledModules -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/rustudio/rustudio/ios/build/Rustudio.build/Release-iphoneos/Rustudio.build/Objects-normal/arm64/Rustudio.swiftmodule -validate-clang-modules-once -clang-build-session-file /var/folders/q2/p1t6rgxj5fj32g1dc7dmd49r0000gn/C/org.llvm.clang/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/rustudio/rustudio/ios/build/Rustudio.build/Release-iphoneos/Rustudio.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/rustudio/rustudio/ios/build/Rustudio.build/Release-iphoneos/Rustudio.build/Objects-normal/arm64/Rustudio_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/rustudio/rustudio/ios/build/Rustudio.build/Release-iphoneos/Rustudio.build/Rustudio-generated-files.hmap -Xcc -I/Users/runner/work/rustudio/rustudio/ios/build/Rustudio.build/Release-iphoneos/Rustudio.build/Rustudio-own-target-headers.hmap -Xcc -I/Users/runner/work/rustudio/rustudio/ios/build/Rustudio.build/Release-iphoneos/Rustudio.build/Rustudio-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/work/rustudio/rustudio/ios/build/Rustudio.build/Release-iphoneos/Rustudio.build/Rustudio-project-headers.hmap -Xcc -I/Users/runner/work/rustudio/rustudio/target/ios/Build/Products/Release-iphoneos/include -Xcc -I/Users/runner/work/rustudio/rustudio/ios/build/Rustudio.build/Release-iphoneos/Rustudio.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/rustudio/rustudio/ios/build/Rustudio.build/Release-iphoneos/Rustudio.build/DerivedSources/arm64 -Xcc -I/Users/runner/work/rustudio/rustudio/ios/build/Rustudio.build/Release-iphoneos/Rustudio.build/DerivedSources -emit-objc-header -emit-objc-header-path /Users/runner/work/rustudio/rustudio/ios/build/Rustudio.build/Release-iphoneos/Rustudio.build/Objects-normal/arm64/Rustudio-Swift.h -working-directory /Users/runner/work/rustudio/rustudio/ios -no-emit-module-separately-wmo
+
+SwiftMergeGeneratedHeaders /Users/runner/work/rustudio/rustudio/ios/build/Rustudio.build/Release-iphoneos/Rustudio.build/DerivedSources/Rustudio-Swift.h /Users/runner/work/rustudio/rustudio/ios/build/Rustudio.build/Release-iphoneos/Rustudio.build/Objects-normal/arm64/Rustudio-Swift.h (in target 'Rustudio' from project 'Rustudio')
+    cd /Users/runner/work/rustudio/rustudio/ios
+    builtin-swiftHeaderTool -arch arm64 /Users/runner/work/rustudio/rustudio/ios/build/Rustudio.build/Release-iphoneos/Rustudio.build/Objects-normal/arm64/Rustudio-Swift.h -o /Users/runner/work/rustudio/rustudio/ios/build/Rustudio.build/Release-iphoneos/Rustudio.build/DerivedSources/Rustudio-Swift.h
+
+Copy /Users/runner/work/rustudio/rustudio/target/ios/Build/Products/Release-iphoneos/Rustudio.swiftmodule/arm64-apple-ios.swiftmodule /Users/runner/work/rustudio/rustudio/ios/build/Rustudio.build/Release-iphoneos/Rustudio.build/Objects-normal/arm64/Rustudio.swiftmodule (in target 'Rustudio' from project 'Rustudio')
+    cd /Users/runner/work/rustudio/rustudio/ios
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/rustudio/rustudio/ios/build/Rustudio.build/Release-iphoneos/Rustudio.build/Objects-normal/arm64/Rustudio.swiftmodule /Users/runner/work/rustudio/rustudio/target/ios/Build/Products/Release-iphoneos/Rustudio.swiftmodule/arm64-apple-ios.swiftmodule
+
+Copy /Users/runner/work/rustudio/rustudio/target/ios/Build/Products/Release-iphoneos/Rustudio.swiftmodule/arm64-apple-ios.swiftdoc /Users/runner/work/rustudio/rustudio/ios/build/Rustudio.build/Release-iphoneos/Rustudio.build/Objects-normal/arm64/Rustudio.swiftdoc (in target 'Rustudio' from project 'Rustudio')
+    cd /Users/runner/work/rustudio/rustudio/ios
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/rustudio/rustudio/ios/build/Rustudio.build/Release-iphoneos/Rustudio.build/Objects-normal/arm64/Rustudio.swiftdoc /Users/runner/work/rustudio/rustudio/target/ios/Build/Products/Release-iphoneos/Rustudio.swiftmodule/arm64-apple-ios.swiftdoc
+
+Copy /Users/runner/work/rustudio/rustudio/target/ios/Build/Products/Release-iphoneos/Rustudio.swiftmodule/arm64-apple-ios.abi.json /Users/runner/work/rustudio/rustudio/ios/build/Rustudio.build/Release-iphoneos/Rustudio.build/Objects-normal/arm64/Rustudio.abi.json (in target 'Rustudio' from project 'Rustudio')
+    cd /Users/runner/work/rustudio/rustudio/ios
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/rustudio/rustudio/ios/build/Rustudio.build/Release-iphoneos/Rustudio.build/Objects-normal/arm64/Rustudio.abi.json /Users/runner/work/rustudio/rustudio/target/ios/Build/Products/Release-iphoneos/Rustudio.swiftmodule/arm64-apple-ios.abi.json
+
+Copy /Users/runner/work/rustudio/rustudio/target/ios/Build/Products/Release-iphoneos/Rustudio.swiftmodule/Project/arm64-apple-ios.swiftsourceinfo /Users/runner/work/rustudio/rustudio/ios/build/Rustudio.build/Release-iphoneos/Rustudio.build/Objects-normal/arm64/Rustudio.swiftsourceinfo (in target 'Rustudio' from project 'Rustudio')
+    cd /Users/runner/work/rustudio/rustudio/ios
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/rustudio/rustudio/ios/build/Rustudio.build/Release-iphoneos/Rustudio.build/Objects-normal/arm64/Rustudio.swiftsourceinfo /Users/runner/work/rustudio/rustudio/target/ios/Build/Products/Release-iphoneos/Rustudio.swiftmodule/Project/arm64-apple-ios.swiftsourceinfo
+
+Ld /Users/runner/work/rustudio/rustudio/target/ios/Build/Products/Release-iphoneos/Rustudio.app/Rustudio normal (in target 'Rustudio' from project 'Rustudio')
+    cd /Users/runner/work/rustudio/rustudio/ios
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target arm64-apple-ios16.0 -isysroot /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.5.sdk -Os -L/Users/runner/work/rustudio/rustudio/ios/build/EagerLinkingTBDs/Release-iphoneos -L/Users/runner/work/rustudio/rustudio/target/ios/Build/Products/Release-iphoneos -F/Users/runner/work/rustudio/rustudio/ios/build/EagerLinkingTBDs/Release-iphoneos -F/Users/runner/work/rustudio/rustudio/target/ios/Build/Products/Release-iphoneos -filelist /Users/runner/work/rustudio/rustudio/ios/build/Rustudio.build/Release-iphoneos/Rustudio.build/Objects-normal/arm64/Rustudio.LinkFileList -Xlinker -rpath -Xlinker /usr/lib/swift -Xlinker -rpath -Xlinker @executable_path/Frameworks -Xlinker -dead_strip -Xlinker -object_path_lto -Xlinker /Users/runner/work/rustudio/rustudio/ios/build/Rustudio.build/Release-iphoneos/Rustudio.build/Objects-normal/arm64/Rustudio_lto.o -Xlinker -dependency_info -Xlinker /Users/runner/work/rustudio/rustudio/ios/build/Rustudio.build/Release-iphoneos/Rustudio.build/Objects-normal/arm64/Rustudio_dependency_info.dat -fobjc-link-runtime -L/Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos -L/usr/lib/swift -Xlinker -add_ast_path -Xlinker /Users/runner/work/rustudio/rustudio/ios/build/Rustudio.build/Release-iphoneos/Rustudio.build/Objects-normal/arm64/Rustudio.swiftmodule @/Users/runner/work/rustudio/rustudio/ios/build/Rustudio.build/Release-iphoneos/Rustudio.build/Objects-normal/arm64/Rustudio-linker-args.resp -o /Users/runner/work/rustudio/rustudio/target/ios/Build/Products/Release-iphoneos/Rustudio.app/Rustudio
+
+GenerateDSYMFile /Users/runner/work/rustudio/rustudio/target/ios/Build/Products/Release-iphoneos/Rustudio.app.dSYM /Users/runner/work/rustudio/rustudio/target/ios/Build/Products/Release-iphoneos/Rustudio.app/Rustudio (in target 'Rustudio' from project 'Rustudio')
+    cd /Users/runner/work/rustudio/rustudio/ios
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/dsymutil /Users/runner/work/rustudio/rustudio/target/ios/Build/Products/Release-iphoneos/Rustudio.app/Rustudio -o /Users/runner/work/rustudio/rustudio/target/ios/Build/Products/Release-iphoneos/Rustudio.app.dSYM
+
+ExtractAppIntentsMetadata (in target 'Rustudio' from project 'Rustudio')
+    cd /Users/runner/work/rustudio/rustudio/ios
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsmetadataprocessor --toolchain-dir /var/run/com.apple.security.cryptexd/mnt/com.apple.MobileAsset.MetalToolchain-v17.6.109.0.xRCsjG/Metal.xctoolchain --module-name Rustudio --sdk-root /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.5.sdk --xcode-version 17F113 --platform-family iOS --deployment-target 16.0 --bundle-identifier org.rustudio.web --output /Users/runner/work/rustudio/rustudio/target/ios/Build/Products/Release-iphoneos/Rustudio.app --target-triple arm64-apple-ios16.0 --binary-file /Users/runner/work/rustudio/rustudio/target/ios/Build/Products/Release-iphoneos/Rustudio.app/Rustudio --dependency-file /Users/runner/work/rustudio/rustudio/ios/build/Rustudio.build/Release-iphoneos/Rustudio.build/Objects-normal/arm64/Rustudio_dependency_info.dat --stringsdata-file /Users/runner/work/rustudio/rustudio/ios/build/Rustudio.build/Release-iphoneos/Rustudio.build/Objects-normal/arm64/ExtractedAppShortcutsMetadata.stringsdata --source-file-list /Users/runner/work/rustudio/rustudio/ios/build/Rustudio.build/Release-iphoneos/Rustudio.build/Objects-normal/arm64/Rustudio.SwiftFileList --metadata-file-list /Users/runner/work/rustudio/rustudio/ios/build/Rustudio.build/Release-iphoneos/Rustudio.build/Rustudio.DependencyMetadataFileList --static-metadata-file-list /Users/runner/work/rustudio/rustudio/ios/build/Rustudio.build/Release-iphoneos/Rustudio.build/Rustudio.DependencyStaticMetadataFileList --swift-const-vals-list /Users/runner/work/rustudio/rustudio/ios/build/Rustudio.build/Release-iphoneos/Rustudio.build/Objects-normal/arm64/Rustudio.SwiftConstValuesFileList --compile-time-extraction --deployment-aware-processing --validate-assistant-intents --no-app-shortcuts-localization
+2026-12-09 04:16:59.265 appintentsmetadataprocessor[1984:10005] Starting appintentsmetadataprocessor export
+2026-12-09 04:16:59.280 appintentsmetadataprocessor[1984:10005] warning: Metadata extraction skipped. No AppIntents.framework dependency found.
+
+CopySwiftLibs /Users/runner/work/rustudio/rustudio/target/ios/Build/Products/Release-iphoneos/Rustudio.app (in target 'Rustudio' from project 'Rustudio')
+    cd /Users/runner/work/rustudio/rustudio/ios
+    builtin-swiftStdLibTool --copy --verbose --scan-executable /Users/runner/work/rustudio/rustudio/target/ios/Build/Products/Release-iphoneos/Rustudio.app/Rustudio --scan-folder /Users/runner/work/rustudio/rustudio/target/ios/Build/Products/Release-iphoneos/Rustudio.app/Frameworks --scan-folder /Users/runner/work/rustudio/rustudio/target/ios/Build/Products/Release-iphoneos/Rustudio.app/PlugIns --scan-folder /Users/runner/work/rustudio/rustudio/target/ios/Build/Products/Release-iphoneos/Rustudio.app/SystemExtensions --scan-folder /Users/runner/work/rustudio/rustudio/target/ios/Build/Products/Release-iphoneos/Rustudio.app/Extensions --platform iphoneos --toolchain /var/run/com.apple.security.cryptexd/mnt/com.apple.MobileAsset.MetalToolchain-v17.6.109.0.xRCsjG/Metal.xctoolchain --toolchain /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain --destination /Users/runner/work/rustudio/rustudio/target/ios/Build/Products/Release-iphoneos/Rustudio.app/Frameworks --strip-bitcode --strip-bitcode-tool /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/bitcode_strip --emit-dependency-info /Users/runner/work/rustudio/rustudio/ios/build/Rustudio.build/Release-iphoneos/Rustudio.build/SwiftStdLibToolInputDependencies.dep --filter-for-swift-os --back-deploy-swift-span
+Ignoring --strip-bitcode because --sign was not passed
+
+AppIntentsSSUTraining (in target 'Rustudio' from project 'Rustudio')
+    cd /Users/runner/work/rustudio/rustudio/ios
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsnltrainingprocessor --infoplist-path /Users/runner/work/rustudio/rustudio/target/ios/Build/Products/Release-iphoneos/Rustudio.app/Info.plist --temp-dir-path /Users/runner/work/rustudio/rustudio/ios/build/Rustudio.build/Release-iphoneos/Rustudio.build/ssu --bundle-id org.rustudio.web --product-path /Users/runner/work/rustudio/rustudio/target/ios/Build/Products/Release-iphoneos/Rustudio.app --extracted-metadata-path /Users/runner/work/rustudio/rustudio/target/ios/Build/Products/Release-iphoneos/Rustudio.app/Metadata.appintents --metadata-file-list /Users/runner/work/rustudio/rustudio/ios/build/Rustudio.build/Release-iphoneos/Rustudio.build/Rustudio.DependencyMetadataFileList --source-file /Users/runner/work/rustudio/rustudio/target/ios/Build/Products/Release-iphoneos/Rustudio.app/Info.plist --archive-ssu-assets
+2026-12-09 04:16:59.352 appintentsnltrainingprocessor[1985:10012] Parsing options for appintentsnltrainingprocessor
+2026-12-09 04:16:59.352 appintentsnltrainingprocessor[1985:10012] Starting AppIntents SSU YAML Generation
+2026-12-09 04:16:59.362 appintentsnltrainingprocessor[1985:10012] No AppShortcuts found - Skipping.
+
+RegisterExecutionPolicyException /Users/runner/work/rustudio/rustudio/target/ios/Build/Products/Release-iphoneos/Rustudio.app (in target 'Rustudio' from project 'Rustudio')
+    cd /Users/runner/work/rustudio/rustudio/ios
+    builtin-RegisterExecutionPolicyException /Users/runner/work/rustudio/rustudio/target/ios/Build/Products/Release-iphoneos/Rustudio.app
+
+Validate /Users/runner/work/rustudio/rustudio/target/ios/Build/Products/Release-iphoneos/Rustudio.app (in target 'Rustudio' from project 'Rustudio')
+    cd /Users/runner/work/rustudio/rustudio/ios
+    builtin-validationUtility /Users/runner/work/rustudio/rustudio/target/ios/Build/Products/Release-iphoneos/Rustudio.app -shallow-bundle -infoplist-subpath Info.plist
+
+Touch /Users/runner/work/rustudio/rustudio/target/ios/Build/Products/Release-iphoneos/Rustudio.app (in target 'Rustudio' from project 'Rustudio')
+    cd /Users/runner/work/rustudio/rustudio/ios
+    /usr/bin/touch -c /Users/runner/work/rustudio/rustudio/target/ios/Build/Products/Release-iphoneos/Rustudio.app
+
+** BUILD SUCCEEDED **
+
+unsigned IPA: /Users/runner/work/rustudio/rustudio/target/ios/rustudio-web-0.10.2-ios.ipa
