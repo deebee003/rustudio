@@ -109,4 +109,7 @@ TASK 5 (2026-12-09): keep Studio assets and accounts on the iPad.
 - First launch after this change uses the new fixed origin: one asset
   download and one sign-in are expected. After that, both persist.
 - Run 48301760206: web bundle built, but the macOS IPA job was cancelled
-  while queued (15 min, no steps ran). Retrying with run 2.
+  while queued (15 min, no steps ran).
+- Run 48307793265 (retry): same 15-minute queue cancellation. GitHub's
+  arm64 macOS pool has a capacity shortage. The IPA job now uses
+  macos-15-intel; it builds the same arm64 iOS target.
