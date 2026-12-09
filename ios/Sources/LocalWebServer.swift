@@ -86,12 +86,12 @@ final class LocalWebServer {
     func start() throws -> UInt16 {
         if isRunning { return port }
         prepareStaging()
-        return try listen(on: preferredPort ?? 0)
+        return try bindAndListen(on: preferredPort ?? 0)
     }
 
     /// Binds and listens. Requesting 0 lets the system pick a port; the app
     /// passes `stablePort` so the page origin does not change.
-    private func listen(on requestedPort: UInt16) throws -> UInt16 {
+    private func bindAndListen(on requestedPort: UInt16) throws -> UInt16 {
         let fd = socket(AF_INET, SOCK_STREAM, 0)
         guard fd >= 0 else { throw ServerError.socket(errno) }
 

@@ -113,3 +113,8 @@ TASK 5 (2026-12-09): keep Studio assets and accounts on the iPad.
 - Run 48307793265 (retry): same 15-minute queue cancellation. GitHub's
   arm64 macOS pool has a capacity shortage. The IPA job now uses
   macos-15-intel; it builds the same arm64 iOS target.
+- Run 48313064065: Intel runner started, but the server test failed to compile:
+  the new private `listen(on:)` shadowed Darwin's global `listen(2)`.
+  Renamed it to `bindAndListen(on:)`.
+- Run 48316394496: same compile error (the log is now kept on the branch as
+  ios/build/server-test.log). Fixed and retrying.
