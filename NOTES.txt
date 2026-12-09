@@ -68,3 +68,29 @@ TASK 3 (2026-12-09): app must not load web.rustudio.org.
   zero requests to web.rustudio.org; Studio zips came from setup.rbxcdn.com.
   The wasm has one sign-in hint string mentioning the site (not a request).
 - The workflow no longer runs on branch pushes; use dispatch or a v* tag.
+
+TASK 4 (2026-12-09): save/open through Files + in-app Roblox proxy.
+- Save: wasm download_bytes calls window.__rswSaveBytes (when the iOS
+  message handler exists) -> POST /__ios/stage -> rustudioSave message ->
+  UIDocumentPickerViewController(forExporting:asCopy:).
+- Open: open_dialog calls window.__rswNativePickOpen -> rustudioOpen message ->
+  UIDocumentPickerViewController(forOpeningContentTypes:) -> JS
+  __rswOpenFileBase64 -> window.__rswPendingOpenFile -> Rust poll -> open_bytes.
+- Info.plist: CFBundleDocumentTypes + UTExportedTypeDeclarations for
+  rbxl/rbxlx (org.rustudio.place) and rbxm/rbxmx (org.rustudio.model);
+  LSSupportsOpeningDocumentsInPlace; AppDelegate application(_:open:).
+- Proxy: RobloxProxy.swift relays /__rbx/<host>/<path> over URLSession
+  (ephemeral, no cookie storage). x-rbx-cookie -> Cookie, CSRF and
+  roblox-object-* headers pass through, x-rbx-set-cookie extracted from
+  Set-Cookie. /__rbx_health returns ok, so auth mode becomes 2 (Quick
+  Sign-in available). /__rbx_ws returns 501 (Team Create still off).
+- Run 48292337964 passed: Ubuntu web build, macOS server test (static files,
+  health, OPTIONS, bad host 403, ws 501, staged file, live Roblox fetch through
+  the proxy), BUILD SUCCEEDED.
+- IPA ios/build/rustudio-web-0.10.2-ios.ipa (20.8 MB, commit 4004c7c).
+  Checked: app plist has both document types and open-in-place; web/index.html
+  has __rswSaveBytes/__rswOpenFileBase64/__rswNativePickOpen/__ios/stage/
+  __rbx_health; wasm has the three __rsw bridge strings; app binary has no
+  web.rustudio.org and has the proxy response-header string.
+- NOT device-tested: no iPhone here. The Files pickers, WKWebView message
+  handlers and sign-in/publish flows are unverified on a real device.
