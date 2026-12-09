@@ -1,0 +1,16 @@
+/Users/runner/work/rustudio/rustudio/ios/Sources/LocalWebServer.swift:123:15: error: use of 'listen' refers to instance method rather than global function 'listen' in module 'Darwin'
+121 |         }
+122 | 
+123 |         guard listen(fd, 16) == 0 else {
+    |               |- error: use of 'listen' refers to instance method rather than global function 'listen' in module 'Darwin'
+    |               `- note: use 'Darwin.' to reference the global function in module 'Darwin'
+124 |             let code = errno
+125 |             close(fd)
+
+/Applications/Xcode_16.4.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.5.sdk/usr/include/sys/socket.h:717:9: note: 'listen' declared here
+715 | __DARWIN_ALIAS(getsockname);
+716 | int     getsockopt(int, int, int, void * __restrict, socklen_t * __restrict);
+717 | int     listen(int, int) __DARWIN_ALIAS(listen);
+    |         `- note: 'listen' declared here
+718 | ssize_t recv(int, void *, size_t, int) __DARWIN_ALIAS_C(recv);
+719 | ssize_t recvfrom(int, void *, size_t, int, struct sockaddr * __restrict,
