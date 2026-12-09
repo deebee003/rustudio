@@ -72,7 +72,11 @@ final class LocalWebServer {
         self.root = standardized
         self.rootPath = standardized.path
         self.stagingRoot = (stagingRoot ?? Self.defaultStagingRoot()).standardizedFileURL
-        self.preferredPort = (preferredPort ?? 0) > 0 ? preferredPort : nil
+        if let preferredPort, preferredPort > 0 {
+            self.preferredPort = preferredPort
+        } else {
+            self.preferredPort = nil
+        }
     }
 
     deinit {

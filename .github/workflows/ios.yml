@@ -71,7 +71,14 @@ jobs:
       - name: Test local web server
         env:
           RUSTUDIO_TEST_PROXY: "1"
-        run: ./ios/test-local-server.sh
+        run: |
+          set -o pipefail
+          ./ios/test-local-server.sh 2>&1 | tee /tmp/server-test.log
+      - name: Keep server test log
+        if: always()
+        run: |
+          mkdir -p ios/build
+          cp /tmp/server-test.log ios/build/server-test.log 2>/dev/null || true
       - name: Build unsigned IPA
         run: |
           set -o pipefail
@@ -92,6 +99,7 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git checkout -B "$GITHUB_REF_NAME"
           git add -f ios/build/ipa-build.log
+          git add -f ios/build/server-test.log 2>/dev/null || true
           git add -f ios/build/*.ipa 2>/dev/null || true
           if git diff --cached --quiet; then
             echo "nothing to publish"

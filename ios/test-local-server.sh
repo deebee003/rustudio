@@ -22,14 +22,17 @@ printf 'secret\n' > "$TMP/secret.txt"
 
 # Find a free port. The server must bind the port it is given, because the app
 # uses a fixed port to keep WebKit storage (assets, accounts) on one origin.
-PREFERRED_PORT="$(python3 - <<'PY'
-import socket
-s = socket.socket()
-s.bind(("127.0.0.1", 0))
-print(s.getsockname()[1])
-s.close()
-PY
-)"
+# Perl is always present on macOS; Python 3 is not guaranteed.
+PREFERRED_PORT="$(perl -MIO::Socket::INET -e '
+my $s = IO::Socket::INET->new(
+  LocalAddr => "127.0.0.1",
+  LocalPort => 0,
+  Listen => 1,
+  ReuseAddr => 1,
+) or die "no free port: $!";
+print $s->sockport;
+close $s;
+')"
 test -n "$PREFERRED_PORT"
 
 cat > "$TMP/main.swift" <<'SWIFT'
@@ -37,7 +40,8 @@ import Foundation
 
 let root = URL(fileURLWithPath: CommandLine.arguments[1], isDirectory: true)
 let staging = URL(fileURLWithPath: CommandLine.arguments[2], isDirectory: true)
-let preferredPort = CommandLine.arguments.count > 3 ? UInt16(CommandLine.arguments[3]) : nil
+let preferredPort: UInt16? = CommandLine.arguments.count > 3 ? UInt16(CommandLine.arguments[3]) : nil
+precondition(LocalWebServer.stablePort == 8088, "stablePort must be 8088")
 let server = LocalWebServer(root: root, stagingRoot: staging, preferredPort: preferredPort)
 let port = try server.start()
 FileHandle.standardOutput.write(Data("PORT \(port)\n".utf8))
