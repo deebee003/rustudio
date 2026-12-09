@@ -1,0 +1,12 @@
+{
+  "/Users/runner/work/rustudio/rustudio/ios/Sources/AppDelegate.swift" : {
+    "abi-baseline-json" : "/Users/runner/work/rustudio/rustudio/ios/build/Rustudio.build/Release-iphoneos/Rustudio.build/Objects-normal/arm64/Rustudio.abi.json",
+    "const-values" : "/Users/runner/work/rustudio/rustudio/ios/build/Rustudio.build/Release-iphoneos/Rustudio.build/Objects-normal/arm64/Rustudio-primary.swiftconstvalues",
+    "dependencies" : "/Users/runner/work/rustudio/rustudio/ios/build/Rustudio.build/Release-iphoneos/Rustudio.build/Objects-normal/arm64/Rustudio-primary.d",
+    "diagnostics" : "/Users/runner/work/rustudio/rustudio/ios/build/Rustudio.build/Release-iphoneos/Rustudio.build/Objects-normal/arm64/Rustudio-primary.dia",
+    "objc-header" : "/Users/runner/work/rustudio/rustudio/ios/build/Rustudio.build/Release-iphoneos/Rustudio.build/Objects-normal/arm64/Rustudio-Swift.h",
+    "swiftdoc" : "/Users/runner/work/rustudio/rustudio/ios/build/Rustudio.build/Release-iphoneos/Rustudio.build/Objects-normal/arm64/Rustudio.swiftdoc",
+    "swiftmodule" : "/Users/runner/work/rustudio/rustudio/ios/build/Rustudio.build/Release-iphoneos/Rustudio.build/Objects-normal/arm64/Rustudio.swiftmodule",
+    "swiftsourceinfo" : "/Users/runner/work/rustudio/rustudio/ios/build/Rustudio.build/Release-iphoneos/Rustudio.build/Objects-normal/arm64/Rustudio.swiftsourceinfo"
+  }
+}
