@@ -116,5 +116,17 @@ TASK 5 (2026-12-09): keep Studio assets and accounts on the iPad.
 - Run 48313064065: Intel runner started, but the server test failed to compile:
   the new private `listen(on:)` shadowed Darwin's global `listen(2)`.
   Renamed it to `bindAndListen(on:)`.
-- Run 48316394496: same compile error (the log is now kept on the branch as
-  ios/build/server-test.log). Fixed and retrying.
+- Run 48316394496: same compile error; the test log was published to the
+  branch and showed the shadowing. Fixed.
+- Run 48320059215: PASSED. The server test bound the requested port
+  (127.0.0.1:49172 in the test), the live proxy check passed, and
+  BUILD SUCCEEDED.
+  IPA ios/build/rustudio-web-0.10.2-ios.ipa, 20,763,324 bytes.
+  Checked: app plist has Roblox Place/Model content types and open-in-place;
+  web/index.html has the bridge strings; app binary has 0 web.rustudio.org;
+  the busy-port fatal string is present.
+- The IPA job now runs on macos-15-intel because the arm64 pool cancelled two
+  queued jobs after 15 minutes.
+- NOT device-tested: no iPad here. Persistence across launches, sign-in and
+  asset reuse remain unverified on device.
+- Temporary freebuff/** push trigger removed again.
