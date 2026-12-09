@@ -147,5 +147,19 @@ TASK 6 (2026-12-09): external keyboard, mouse and trackpad on iPad.
   are prevented in the app so Studio's New/Close/New Tab shortcuts reach egui.
 - Pointer Lock: if it is unavailable or fails, the system pointer stays
   visible so a mouse can still reach menus.
-- Checks: inline script parses with node; git diff --check clean. No Rust
-  toolchain here, so CI is the compile check. Not device-tested.
+- Checks: inline script parses with node; the input-mode detection test
+  passes (iPad mouse/keyboard flips, iPhone keeps touch UI, desktop stays
+  desktop); git diff --check clean. No Rust toolchain here, so CI is the
+  compile check.
+- Run 48405954220: PASSED. The web job built the site (cargo/trunk), the
+  macOS server test passed (127.0.0.1:49173), and BUILD SUCCEEDED.
+  IPA ios/build/rustudio-web-0.10.2-ios.ipa, 20,767,339 bytes,
+  sha256 ae7c47b4f7a916d36cfd7b5a83b308c7e90e72ec130e631c25d90c29aa13b0f2.
+  Checked: web/index.html has __rswIndirectInput, __rswIsTouchPrimary,
+  __rswFocusCanvas and tabindex; the app binary has __rswNativeApp and
+  __rswFocusCanvas and 0 web.rustudio.org; Info.plist has
+  UIApplicationSupportsIndirectInputEvents true and both document types.
+- Temporary freebuff/** push trigger removed again.
+- NOT device-tested: no iPad here. Hardware keyboard focus, mouse hover,
+  right-click, wheel/trackpad scroll and Pointer Lock fallback remain
+  unverified on a real device.
