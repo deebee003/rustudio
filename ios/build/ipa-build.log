@@ -1,0 +1,2046 @@
+[1m[92m    Updating[0m crates.io index
+[1m[92m Downloading[0m crates ...
+[1m[92m  Downloaded[0m cursor-icon v1.2.0
+[1m[92m  Downloaded[0m adler2 v2.0.1
+[1m[92m  Downloaded[0m block-buffer v0.10.4
+[1m[92m  Downloaded[0m cfg_aliases v0.2.2
+[1m[92m  Downloaded[0m crypto-common v0.2.2
+[1m[92m  Downloaded[0m apple-native-keyring-store v1.0.2
+[1m[92m  Downloaded[0m as-raw-xcb-connection v1.0.1
+[1m[92m  Downloaded[0m bit-vec v0.9.1
+[1m[92m  Downloaded[0m dlib v0.5.3
+[1m[92m  Downloaded[0m percent-encoding v2.3.2
+[1m[92m  Downloaded[0m approx v0.5.1
+[1m[92m  Downloaded[0m block-buffer v0.12.1
+[1m[92m  Downloaded[0m core_detect v1.0.0
+[1m[92m  Downloaded[0m objc2-core-image v0.2.2
+[1m[92m  Downloaded[0m parking_lot v0.12.5
+[1m[92m  Downloaded[0m aead v0.5.2
+[1m[92m  Downloaded[0m arrayvec v0.7.8
+[1m[92m  Downloaded[0m autocfg v1.5.1
+[1m[92m  Downloaded[0m base16ct v0.2.0
+[1m[92m  Downloaded[0m base64 v0.23.1
+[1m[92m  Downloaded[0m block2 v0.6.2
+[1m[92m  Downloaded[0m bytemuck_derive v1.12.1
+[1m[92m  Downloaded[0m bytes v1.12.1
+[1m[92m  Downloaded[0m cookie_store v0.22.1
+[1m[92m  Downloaded[0m core-foundation-sys v0.8.7
+[1m[92m  Downloaded[0m crc32fast v1.5.3
+[1m[92m  Downloaded[0m dasp_sample v0.11.0
+[1m[92m  Downloaded[0m ecdsa v0.16.9
+[1m[92m  Downloaded[0m ed25519-dalek v2.2.0
+[1m[92m  Downloaded[0m egui_glow v0.36.2
+[1m[92m  Downloaded[0m emath v0.36.2
+[1m[92m  Downloaded[0m objc2-quartz-core v0.2.2
+[1m[92m  Downloaded[0m profiling v1.0.18
+[1m[92m  Downloaded[0m rfc6979 v0.4.0
+[1m[92m  Downloaded[0m accesskit v0.24.1
+[1m[92m  Downloaded[0m aes-gcm v0.10.3
+[1m[92m  Downloaded[0m ahash v0.8.12
+[1m[92m  Downloaded[0m allocator-api2 v0.2.21
+[1m[92m  Downloaded[0m chrono v0.4.45
+[1m[92m  Downloaded[0m const-oid v0.10.2
+[1m[92m  Downloaded[0m raw-window-handle v0.6.2
+[1m[92m  Downloaded[0m web-time v1.1.0
+[1m[92m  Downloaded[0m num-bigint v0.4.8
+[1m[92m  Downloaded[0m rbx_xml v3.0.1
+[1m[92m  Downloaded[0m dispatch v0.2.0
+[1m[92m  Downloaded[0m ena v0.14.4
+[1m[92m  Downloaded[0m num-conv v0.2.2
+[1m[92m  Downloaded[0m num-integer v0.1.47
+[1m[92m  Downloaded[0m num-traits v0.2.19
+[1m[92m  Downloaded[0m objc-sys v0.3.5
+[1m[92m  Downloaded[0m base64 v0.13.1
+[1m[92m  Downloaded[0m errno v0.3.14
+[1m[92m  Downloaded[0m cipher v0.4.4
+[1m[92m  Downloaded[0m codespan-reporting v0.13.1
+[1m[92m  Downloaded[0m num-iter v0.1.46
+[1m[92m  Downloaded[0m glamx v0.3.1
+[1m[92m  Downloaded[0m aes v0.8.4
+[1m[92m  Downloaded[0m bit-set v0.10.0
+[1m[92m  Downloaded[0m blake2 v0.10.6
+[1m[92m  Downloaded[0m cgl v0.3.2
+[1m[92m  Downloaded[0m objc2-core-audio v0.3.2
+[1m[92m  Downloaded[0m objc2-core-location v0.2.2
+[1m[92m  Downloaded[0m objc2-uniform-type-identifiers v0.2.2
+[1m[92m  Downloaded[0m objc2-user-notifications v0.2.2
+[1m[92m  Downloaded[0m rand_core v0.6.4
+[1m[92m  Downloaded[0m block2 v0.5.1
+[1m[92m  Downloaded[0m cfg-if v1.0.5
+[1m[92m  Downloaded[0m chacha20poly1305 v0.10.1
+[1m[92m  Downloaded[0m ctr v0.9.2
+[1m[92m  Downloaded[0m num-complex v0.4.6
+[1m[92m  Downloaded[0m objc2-contacts v0.2.2
+[1m[92m  Downloaded[0m objc2-encode v4.1.0
+[1m[92m  Downloaded[0m objc2-io-surface v0.3.2
+[1m[92m  Downloaded[0m objc2-metal v0.2.2
+[1m[92m  Downloaded[0m pkg-config v0.3.34
+[1m[92m  Downloaded[0m gilrs-core v0.6.8
+[1m[92m  Downloaded[0m glow v0.17.0
+[1m[92m  Downloaded[0m gpu-allocator v0.28.0
+[1m[92m  Downloaded[0m ash v0.38.0+1.3.281
+[1m[92m  Downloaded[0m bytemuck v1.25.2
+[1m[92m  Downloaded[0m chacha20 v0.9.1
+[1m[92m  Downloaded[0m cmov v0.5.4
+[1m[92m  Downloaded[0m num-bigint-dig v0.8.6
+[1m[92m  Downloaded[0m vello_cpu v0.1.0
+[1m[92m  Downloaded[0m crossbeam-utils v0.8.23
+[1m[92m  Downloaded[0m glam v0.32.1
+[1m[92m  Downloaded[0m winnow v0.7.15
+[1m[92m  Downloaded[0m icu_properties_data v2.4.0
+[1m[92m  Downloaded[0m dispatch2 v0.3.1
+[1m[92m  Downloaded[0m digest v0.10.7
+[1m[92m  Downloaded[0m ctutils v0.4.7
+[1m[92m  Downloaded[0m core-graphics-types v0.1.3
+[1m[92m  Downloaded[0m serde_spanned v1.1.2
+[1m[92m  Downloaded[0m displaydoc v0.2.7
+[1m[92m  Downloaded[0m curve25519-dalek-derive v0.1.1
+[1m[92m  Downloaded[0m der v0.7.10
+[1m[92m  Downloaded[0m dirs v6.0.0
+[1m[92m  Downloaded[0m duplicate v2.0.1
+[1m[92m  Downloaded[0m either v1.19.0
+[1m[92m  Downloaded[0m objc2-link-presentation v0.2.2
+[1m[92m  Downloaded[0m thiserror-impl v1.0.69
+[1m[92m  Downloaded[0m arboard v3.7.0
+[1m[92m  Downloaded[0m bitflags v1.3.2
+[1m[92m  Downloaded[0m bstr v1.13.1
+[1m[92m  Downloaded[0m byteorder-lite v0.1.0
+[1m[92m  Downloaded[0m chacha20 v0.10.2
+[1m[92m  Downloaded[0m crypto-bigint v0.5.5
+[1m[92m  Downloaded[0m tracing v0.1.44
+[1m[92m  Downloaded[0m constant_time_eq v0.4.2
+[1m[92m  Downloaded[0m find-msvc-tools v0.1.15
+[1m[92m  Downloaded[0m foldhash v0.2.0
+[1m[92m  Downloaded[0m base64ct v1.8.3
+[1m[92m  Downloaded[0m coreaudio-rs v0.14.2
+[1m[92m  Downloaded[0m crypto-common v0.1.7
+[1m[92m  Downloaded[0m document-features v0.2.12
+[1m[92m  Downloaded[0m dpi v0.1.2
+[1m[92m  Downloaded[0m eframe v0.36.2
+[1m[92m  Downloaded[0m hash32 v0.3.1
+[1m[92m  Downloaded[0m tokio-macros v2.7.2
+[1m[92m  Downloaded[0m version_check v0.9.5
+[1m[92m  Downloaded[0m idna_adapter v1.2.2
+[1m[92m  Downloaded[0m kqueue v1.2.1
+[1m[92m  Downloaded[0m rodio v0.23.0
+[1m[92m  Downloaded[0m cpal v0.18.2
+[1m[92m  Downloaded[0m curve25519-dalek v4.1.3
+[1m[92m  Downloaded[0m draco-core v2.3.3
+[1m[92m  Downloaded[0m num-derive v0.5.1
+[1m[92m  Downloaded[0m openssl-probe v0.2.2
+[1m[92m  Downloaded[0m paste v1.0.15
+[1m[92m  Downloaded[0m pin-project-lite v0.2.17
+[1m[92m  Downloaded[0m pkcs8 v0.10.2
+[1m[92m  Downloaded[0m pollster v0.4.0
+[1m[92m  Downloaded[0m pollster v1.0.1
+[1m[92m  Downloaded[0m poly1305 v0.8.0
+[1m[92m  Downloaded[0m polyval v0.6.2
+[1m[92m  Downloaded[0m potential_utf v0.1.6
+[1m[92m  Downloaded[0m powerfmt v0.2.1
+[1m[92m  Downloaded[0m ppv-lite86 v0.2.21
+[1m[92m  Downloaded[0m primeorder v0.13.6
+[1m[92m  Downloaded[0m proc-macro2-diagnostics v0.10.1
+[1m[92m  Downloaded[0m profiling-procmacros v1.0.18
+[1m[92m  Downloaded[0m quick-error v2.0.1
+[1m[92m  Downloaded[0m rand_chacha v0.3.1
+[1m[92m  Downloaded[0m rand_pcg v0.10.2
+[1m[92m  Downloaded[0m rawpointer v0.2.1
+[1m[92m  Downloaded[0m rbx_reflection v7.0.0
+[1m[92m  Downloaded[0m renderdoc-sys v1.1.0
+[1m[92m  Downloaded[0m yoke v0.8.4
+[1m[92m  Downloaded[0m hashbrown v0.16.1
+[1m[92m  Downloaded[0m symphonia-utils-xiph v0.5.5
+[1m[92m  Downloaded[0m core-foundation v0.10.1
+[1m[92m  Downloaded[0m digest v0.11.3
+[1m[92m  Downloaded[0m ecolor v0.36.2
+[1m[92m  Downloaded[0m elliptic-curve v0.13.8
+[1m[92m  Downloaded[0m objc2-core-audio-types v0.3.2
+[1m[92m  Downloaded[0m objc2-core-data v0.2.2
+[1m[92m  Downloaded[0m objc2-quartz-core v0.3.2
+[1m[92m  Downloaded[0m option-ext v0.2.0
+[1m[92m  Downloaded[0m quote v1.0.47
+[1m[92m  Downloaded[0m wayland-sys v0.31.11
+[1m[92m  Downloaded[0m pkcs1 v0.7.5
+[1m[92m  Downloaded[0m rand_core v0.10.1
+[1m[92m  Downloaded[0m half v2.7.1
+[1m[92m  Downloaded[0m inout v0.1.4
+[1m[92m  Downloaded[0m jobserver v0.1.35
+[1m[92m  Downloaded[0m weezl v0.1.12
+[1m[92m  Downloaded[0m blake3 v1.8.7
+[1m[92m  Downloaded[0m data-encoding v2.11.1
+[1m[92m  Downloaded[0m objc2-symbols v0.2.2
+[1m[92m  Downloaded[0m opaque-debug v0.3.1
+[1m[92m  Downloaded[0m peniko v0.6.1
+[1m[92m  Downloaded[0m raw-window-metal v1.1.0
+[1m[92m  Downloaded[0m const-oid v0.9.6
+[1m[92m  Downloaded[0m num-rational v0.4.2
+[1m[92m  Downloaded[0m once_cell v1.21.4
+[1m[92m  Downloaded[0m ordered-float v5.5.1
+[1m[92m  Downloaded[0m pem-rfc7468 v0.7.0
+[1m[92m  Downloaded[0m polycool v0.4.0
+[1m[92m  Downloaded[0m quinn-udp v0.5.16
+[1m[92m  Downloaded[0m rstar v0.13.0
+[1m[92m  Downloaded[0m rustc_version v0.4.1
+[1m[92m  Downloaded[0m symphonia-metadata v0.5.5
+[1m[92m  Downloaded[0m toml v1.1.8+spec-1.1.0
+[1m[92m  Downloaded[0m extended v0.1.0
+[1m[92m  Downloaded[0m fax v0.2.7
+[1m[92m  Downloaded[0m itoa v1.0.18
+[1m[92m  Downloaded[0m ureq v3.5.0
+[1m[92m  Downloaded[0m utf8_iter v1.1.0
+[1m[92m  Downloaded[0m cookie v0.18.2
+[1m[92m  Downloaded[0m cpufeatures v0.3.1
+[1m[92m  Downloaded[0m objc2-cloud-kit v0.2.2
+[1m[92m  Downloaded[0m objc2-core-graphics v0.3.2
+[1m[92m  Downloaded[0m p256 v0.13.2
+[1m[92m  Downloaded[0m parking_lot_core v0.9.12
+[1m[92m  Downloaded[0m proc-macro2 v1.0.107
+[1m[92m  Downloaded[0m rand v0.8.8
+[1m[92m  Downloaded[0m rayon-core v1.13.0
+[1m[92m  Downloaded[0m rbx_types v3.1.0
+[1m[92m  Downloaded[0m rfd v0.15.4
+[1m[92m  Downloaded[0m webpki-roots v0.26.11
+[1m[92m  Downloaded[0m xml-rs v1.0.0
+[1m[92m  Downloaded[0m euclid v0.22.14
+[1m[92m  Downloaded[0m glifo v0.2.0
+[1m[92m  Downloaded[0m glob v0.3.4
+[1m[92m  Downloaded[0m glutin-winit v0.5.0
+[1m[92m  Downloaded[0m guillotiere v0.7.0
+[1m[92m  Downloaded[0m toml v0.9.12+spec-1.1.0
+[1m[92m  Downloaded[0m ureq-proto v0.6.5
+[1m[92m  Downloaded[0m url v2.5.8
+[1m[92m  Downloaded[0m zune-core v0.5.3
+[1m[92m  Downloaded[0m indexmap v2.14.2
+[1m[92m  Downloaded[0m keyring-core v1.0.1
+[1m[92m  Downloaded[0m sha2 v0.10.9
+[1m[92m  Downloaded[0m font-types v0.12.7
+[1m[92m  Downloaded[0m toml_parser v1.1.5+spec-1.1.0
+[1m[92m  Downloaded[0m hybrid-array v0.4.15
+[1m[92m  Downloaded[0m byteorder v1.5.0
+[1m[92m  Downloaded[0m cc v1.10.0
+[1m[92m  Downloaded[0m color v0.3.3
+[1m[92m  Downloaded[0m dirs-sys v0.5.0
+[1m[92m  Downloaded[0m ed25519 v2.2.3
+[1m[92m  Downloaded[0m objc2 v0.5.3
+[1m[92m  Downloaded[0m objc2-app-kit v0.2.2
+[1m[92m  Downloaded[0m objc2-avf-audio v0.3.2
+[1m[92m  Downloaded[0m presser v0.3.1
+[1m[92m  Downloaded[0m quinn v0.11.12
+[1m[92m  Downloaded[0m rand v0.10.3
+[1m[92m  Downloaded[0m rbx_reflection_database v3.0.1+roblox-741
+[1m[92m  Downloaded[0m vello_common v0.1.0
+[1m[92m  Downloaded[0m webbrowser v1.2.6
+[1m[92m  Downloaded[0m zerocopy-derive v0.8.63
+[1m[92m  Downloaded[0m epaint_default_fonts v0.36.2
+[1m[92m  Downloaded[0m rustc-hash v1.1.0
+[1m[92m  Downloaded[0m rustc-hash v2.1.3
+[1m[92m  Downloaded[0m rustls-native-certs v0.8.5
+[1m[92m  Downloaded[0m rustls-pki-types v1.15.1
+[1m[92m  Downloaded[0m rustls-webpki v0.103.16
+[1m[92m  Downloaded[0m zune-jpeg v0.5.15
+[1m[92m  Downloaded[0m idna v1.1.0
+[1m[92m  Downloaded[0m keyring v4.2.0
+[1m[92m  Downloaded[0m static_assertions v1.1.0
+[1m[92m  Downloaded[0m symphonia v0.5.5
+[1m[92m  Downloaded[0m wgpu-core-deps-apple v30.0.1
+[1m[92m  Downloaded[0m wgpu-naga-bridge v30.0.1
+[1m[92m  Downloaded[0m zerofrom v0.1.8
+[1m[92m  Downloaded[0m zerofrom-derive v0.1.8
+[1m[92m  Downloaded[0m foreign-types v0.5.0
+[1m[92m  Downloaded[0m foreign-types-macros v0.2.4
+[1m[92m  Downloaded[0m foreign-types-shared v0.3.1
+[1m[92m  Downloaded[0m form_urlencoded v1.2.2
+[1m[92m  Downloaded[0m gethostname v1.1.0
+[1m[92m  Downloaded[0m ghash v0.5.1
+[1m[92m  Downloaded[0m symphonia-codec-pcm v0.5.5
+[1m[92m  Downloaded[0m libloading v0.8.9
+[1m[92m  Downloaded[0m multiversion_no_op v1.0.0
+[1m[92m  Downloaded[0m naga-types v30.0.1
+[1m[92m  Downloaded[0m simba v0.10.2
+[1m[92m  Downloaded[0m bitflags v2.13.2
+[1m[92m  Downloaded[0m core-foundation v0.9.4
+[1m[92m  Downloaded[0m core-graphics v0.23.2
+[1m[92m  Downloaded[0m crossbeam-deque v0.8.8
+[1m[92m  Downloaded[0m crossbeam-epoch v0.9.21
+[1m[92m  Downloaded[0m deranged v0.5.9
+[1m[92m  Downloaded[0m downcast-rs v2.0.2
+[1m[92m  Downloaded[0m egui-winit v0.36.2
+[1m[92m  Downloaded[0m objc2 v0.6.5
+[1m[92m  Downloaded[0m objc2-audio-toolbox v0.3.2
+[1m[92m  Downloaded[0m objc2-core-foundation v0.3.2
+[1m[92m  Downloaded[0m objc2-core-services v0.3.2
+[1m[92m  Downloaded[0m objc2-foundation v0.2.2
+[1m[92m  Downloaded[0m png v0.18.1
+[1m[92m  Downloaded[0m rayon v1.12.0
+[1m[92m  Downloaded[0m yoke-derive v0.8.4
+[1m[92m  Downloaded[0m enumn v0.1.14
+[1m[92m  Downloaded[0m gilrs v0.11.2
+[1m[92m  Downloaded[0m glutin v0.32.3
+[1m[92m  Downloaded[0m winnow v1.0.4
+[1m[92m  Downloaded[0m icu_properties v2.4.0
+[1m[92m  Downloaded[0m icu_provider v2.4.0
+[1m[92m  Downloaded[0m itertools v0.15.0
+[1m[92m  Downloaded[0m toml_writer v1.1.3+spec-1.1.0
+[1m[92m  Downloaded[0m subtle v2.6.1
+[1m[92m  Downloaded[0m zeroize v1.9.1
+[1m[92m  Downloaded[0m zerovec v0.11.9
+[1m[92m  Downloaded[0m zerovec-derive v0.11.7
+[1m[92m  Downloaded[0m fdeflate v0.3.7
+[1m[92m  Downloaded[0m generic-array v0.14.7
+[1m[92m  Downloaded[0m getrandom v0.2.17
+[1m[92m  Downloaded[0m getrandom v0.3.4
+[1m[92m  Downloaded[0m getrandom v0.4.3
+[1m[92m  Downloaded[0m symphonia-codec-vorbis v0.5.5
+[1m[92m  Downloaded[0m tracing-core v0.1.36
+[1m[92m  Downloaded[0m objc2-metal v0.3.2
+[1m[92m  Downloaded[0m p384 v0.13.1
+[1m[92m  Downloaded[0m zstd-sys v2.1.2+zstd.1.5.7
+[1m[92m  Downloaded[0m sha1 v0.11.0
+[1m[92m  Downloaded[0m writeable v0.6.4
+[1m[92m  Downloaded[0m fnv v1.0.7
+[1m[92m  Downloaded[0m lazy_static v1.5.1
+[1m[92m  Downloaded[0m smol_str v0.2.2
+[1m[92m  Downloaded[0m stable_deref_trait v1.2.1
+[1m[92m  Downloaded[0m vec_map v0.8.2
+[1m[92m  Downloaded[0m xml v1.4.0
+[1m[92m  Downloaded[0m untrusted v0.9.0
+[1m[92m  Downloaded[0m utf8-zero v0.8.1
+[1m[92m  Downloaded[0m heapless v0.8.0
+[1m[92m  Downloaded[0m icu_collections v2.4.0
+[1m[92m  Downloaded[0m rustversion v1.0.23
+[1m[92m  Downloaded[0m same-file v1.0.6
+[1m[92m  Downloaded[0m scopeguard v1.2.0
+[1m[92m  Downloaded[0m sec1 v0.7.3
+[1m[92m  Downloaded[0m security-framework-sys v2.17.0
+[1m[92m  Downloaded[0m self_cell v1.3.0
+[1m[92m  Downloaded[0m nalgebra-macros v0.3.0
+[1m[92m  Downloaded[0m nohash-hasher v0.2.0
+[1m[92m  Downloaded[0m signature v2.2.0
+[1m[92m  Downloaded[0m simdutf8 v0.1.5
+[1m[92m  Downloaded[0m symphonia-format-ogg v0.5.5
+[1m[92m  Downloaded[0m symphonia-format-riff v0.5.5
+[1m[92m  Downloaded[0m synstructure v0.14.0
+[1m[92m  Downloaded[0m termcolor v1.4.1
+[1m[92m  Downloaded[0m thiserror v1.0.69
+[1m[92m  Downloaded[0m thiserror v2.0.21
+[1m[92m  Downloaded[0m thiserror-impl v2.0.21
+[1m[92m  Downloaded[0m time-core v0.1.9
+[1m[92m  Downloaded[0m cpufeatures v0.2.17
+[1m[92m  Downloaded[0m equivalent v1.0.3
+[1m[92m  Downloaded[0m group v0.13.0
+[1m[92m  Downloaded[0m wide v1.7.1
+[1m[92m  Downloaded[0m zmij v1.0.23
+[1m[92m  Downloaded[0m zstd v0.13.3
+[1m[92m  Downloaded[0m zstd-safe v7.3.0
+[1m[92m  Downloaded[0m sha1 v0.10.7
+[1m[92m  Downloaded[0m zeroize_derive v1.5.0
+[1m[92m  Downloaded[0m ff v0.13.1
+[1m[92m  Downloaded[0m kqueue-sys v1.1.2
+[1m[92m  Downloaded[0m slab v0.4.12
+[1m[92m  Downloaded[0m spki v0.7.3
+[1m[92m  Downloaded[0m walkdir v2.5.0
+[1m[92m  Downloaded[0m x25519-dalek v2.0.1
+[1m[92m  Downloaded[0m zerotrie v0.2.5
+[1m[92m  Downloaded[0m utf_types v1.0.0
+[1m[92m  Downloaded[0m toml_datetime v1.1.2+spec-1.1.0
+[1m[92m  Downloaded[0m icu_locale_core v2.4.0
+[1m[92m  Downloaded[0m rmp v0.8.15
+[1m[92m  Downloaded[0m rmp-serde v1.3.1
+[1m[92m  Downloaded[0m semver v1.0.28
+[1m[92m  Downloaded[0m shlex v2.0.1
+[1m[92m  Downloaded[0m simd-adler32 v0.3.10
+[1m[92m  Downloaded[0m symphonia-bundle-flac v0.5.5
+[1m[92m  Downloaded[0m symphonia-bundle-mp3 v0.5.5
+[1m[92m  Downloaded[0m md-5 v0.10.6
+[1m[92m  Downloaded[0m quinn-proto v0.11.19
+[1m[92m  Downloaded[0m tracing-attributes v0.1.31
+[1m[92m  Downloaded[0m khronos-egl v6.0.0
+[1m[92m  Downloaded[0m serde_core v1.0.229
+[1m[92m  Downloaded[0m smallvec v1.16.4
+[1m[92m  Downloaded[0m socket2 v0.6.5
+[1m[92m  Downloaded[0m spin v0.9.9
+[1m[92m  Downloaded[0m spirv v0.4.0+sdk-1.4.341.0
+[1m[92m  Downloaded[0m toml_datetime v0.7.5+spec-1.1.0
+[1m[92m  Downloaded[0m iana-time-zone v0.1.65
+[1m[92m  Downloaded[0m notify v8.2.1
+[1m[92m  Downloaded[0m notify-types v2.2.0
+[1m[92m  Downloaded[0m rsa v0.9.10
+[1m[92m  Downloaded[0m safe_arch v1.2.0
+[1m[92m  Downloaded[0m time-macros v0.2.32
+[1m[92m  Downloaded[0m type-map v0.5.1
+[1m[92m  Downloaded[0m universal-hash v0.5.1
+[1m[92m  Downloaded[0m heck v0.5.0
+[1m[92m  Downloaded[0m linebender_resource_handle v0.1.1
+[1m[92m  Downloaded[0m lru-slab v0.1.3
+[1m[92m  Downloaded[0m objc2-io-kit v0.3.2
+[1m[92m  Downloaded[0m serde_derive v1.0.229
+[1m[92m  Downloaded[0m uuid v1.29.0
+[1m[92m  Downloaded[0m icu_normalizer_data v2.4.0
+[1m[92m  Downloaded[0m ruzstd v0.9.1
+[1m[92m  Downloaded[0m security-framework v3.7.0
+[1m[92m  Downloaded[0m tinystr v0.8.5
+[1m[92m  Downloaded[0m unicode-general-category v1.1.0
+[1m[92m  Downloaded[0m unicode-ident v1.0.27
+[1m[92m  Downloaded[0m litrs v1.0.1
+[1m[92m  Downloaded[0m lock_api v0.4.14
+[1m[92m  Downloaded[0m lz4_flex v0.13.1
+[1m[92m  Downloaded[0m objc2-ui-kit v0.2.2
+[1m[92m  Downloaded[0m harfrust v0.12.0
+[1m[92m  Downloaded[0m wgpu-types v30.0.1
+[1m[92m  Downloaded[0m winresource v0.1.34
+[1m[92m  Downloaded[0m flate2 v1.1.10
+[1m[92m  Downloaded[0m serde v1.0.229
+[1m[92m  Downloaded[0m hashbrown v0.17.1
+[1m[92m  Downloaded[0m symphonia-core v0.5.5
+[1m[92m  Downloaded[0m tinyvec v1.13.3
+[1m[92m  Downloaded[0m twox-hash v2.1.5
+[1m[92m  Downloaded[0m hmac v0.12.1
+[1m[92m  Downloaded[0m httparse v1.10.1
+[1m[92m  Downloaded[0m litemap v0.8.3
+[1m[92m  Downloaded[0m log v0.4.35
+[1m[92m  Downloaded[0m mach2 v0.6.0
+[1m[92m  Downloaded[0m matrixmultiply v0.3.11
+[1m[92m  Downloaded[0m tungstenite v0.30.0
+[1m[92m  Downloaded[0m miniz_oxide v0.8.9
+[1m[92m  Downloaded[0m miniz_oxide v0.9.1
+[1m[92m  Downloaded[0m typenum v1.20.1
+[1m[92m  Downloaded[0m unicode-segmentation v1.13.3
+[1m[92m  Downloaded[0m http v1.5.0
+[1m[92m  Downloaded[0m memchr v2.8.3
+[1m[92m  Downloaded[0m mio v1.2.4
+[1m[92m  Downloaded[0m objc2-foundation v0.3.2
+[1m[92m  Downloaded[0m image v0.25.10
+[1m[92m  Downloaded[0m x11rb v0.13.2
+[1m[92m  Downloaded[0m tiff v0.11.3
+[1m[92m  Downloaded[0m serde_json v1.0.154
+[1m[92m  Downloaded[0m zlib-rs v0.6.8
+[1m[92m  Downloaded[0m kurbo v0.13.1
+[1m[92m  Downloaded[0m libm v0.2.16
+[1m[92m  Downloaded[0m hkdf v0.12.4
+[1m[92m  Downloaded[0m moxcms v0.8.1
+[1m[92m  Downloaded[0m fearless_simd v0.4.1
+[1m[92m  Downloaded[0m webpki-roots v1.0.11
+[1m[92m  Downloaded[0m unicode-width v0.2.3
+[1m[92m  Downloaded[0m glam v0.33.12
+[1m[92m  Downloaded[0m wgpu v30.0.1
+[1m[92m  Downloaded[0m wgpu-core v30.0.1
+[1m[92m  Downloaded[0m skrifa v0.44.0
+[1m[92m  Downloaded[0m time v0.3.55
+[1m[92m  Downloaded[0m syn v2.0.119
+[1m[92m  Downloaded[0m objc2-ui-kit v0.3.2
+[1m[92m  Downloaded[0m read-fonts v0.41.0
+[1m[92m  Downloaded[0m syn v3.0.9
+[1m[92m  Downloaded[0m objc2-app-kit v0.3.2
+[1m[92m  Downloaded[0m zerocopy v0.8.63
+[1m[92m  Downloaded[0m encoding_rs v0.8.44
+[1m[92m  Downloaded[0m ustr v1.1.0
+[1m[92m  Downloaded[0m libc v0.2.191
+[1m[92m  Downloaded[0m wgpu-hal v30.0.1
+[1m[92m  Downloaded[0m nalgebra v0.35.0
+[1m[92m  Downloaded[0m x11rb-protocol v0.13.2
+[1m[92m  Downloaded[0m rustix v1.1.6
+[1m[92m  Downloaded[0m icu_normalizer v2.4.0
+[1m[92m  Downloaded[0m robust v1.2.0
+[1m[92m  Downloaded[0m spade v2.15.1
+[1m[92m  Downloaded[0m pxfm v0.1.30
+[1m[92m  Downloaded[0m glam v0.30.10
+[1m[92m  Downloaded[0m glam v0.31.1
+[1m[92m  Downloaded[0m naga v30.0.1
+[1m[92m  Downloaded[0m tokio v1.54.1
+[1m[92m  Downloaded[0m ring v0.17.14
+[1m[92m   Compiling[0m proc-macro2 v1.0.107
+[1m[92m   Compiling[0m quote v1.0.47
+[1m[92m   Compiling[0m unicode-ident v1.0.27
+[1m[92m   Compiling[0m libc v0.2.191
+[1m[92m   Compiling[0m cfg-if v1.0.5
+[1m[92m   Compiling[0m version_check v0.9.5
+[1m[92m   Compiling[0m serde_core v1.0.229
+[1m[92m   Compiling[0m autocfg v1.5.1
+[1m[92m   Compiling[0m serde v1.0.229
+[1m[92m   Compiling[0m typenum v1.20.1
+[1m[92m   Compiling[0m syn v3.0.9
+[1m[92m   Compiling[0m syn v2.0.119
+[1m[92m   Compiling[0m getrandom v0.2.17
+[1m[92m   Compiling[0m libm v0.2.16
+[1m[92m   Compiling[0m log v0.4.35
+[1m[92m   Compiling[0m num-traits v0.2.19
+[1m[92m   Compiling[0m bitflags v2.13.2
+[1m[92m   Compiling[0m rand_core v0.6.4
+[1m[92m   Compiling[0m generic-array v0.14.7
+[1m[92m   Compiling[0m arrayvec v0.7.8
+[1m[92m   Compiling[0m subtle v2.6.1
+[1m[92m   Compiling[0m shlex v2.0.1
+[1m[92m   Compiling[0m find-msvc-tools v0.1.15
+[1m[92m   Compiling[0m once_cell v1.21.4
+[1m[92m   Compiling[0m scopeguard v1.2.0
+[1m[92m   Compiling[0m zerocopy v0.8.63
+[1m[92m   Compiling[0m objc2-encode v4.1.0
+[1m[92m   Compiling[0m jobserver v0.1.35
+[1m[92m   Compiling[0m zeroize_derive v1.5.0
+[1m[92m   Compiling[0m cc v1.10.0
+[1m[92m   Compiling[0m zerocopy-derive v0.8.63
+[1m[92m   Compiling[0m serde_derive v1.0.229
+[1m[92m   Compiling[0m zeroize v1.9.1
+[1m[92m   Compiling[0m bytemuck_derive v1.12.1
+[1m[92m   Compiling[0m bytemuck v1.25.2
+[1m[92m   Compiling[0m const-oid v0.9.6
+[1m[92m   Compiling[0m thiserror v2.0.21
+[1m[92m   Compiling[0m thiserror-impl v2.0.21
+[1m[92m   Compiling[0m crypto-common v0.1.7
+[1m[92m   Compiling[0m cfg_aliases v0.2.2
+[1m[92m   Compiling[0m foldhash v0.2.0
+[1m[92m   Compiling[0m objc2 v0.6.5
+[1m[92m   Compiling[0m hashbrown v0.17.1
+[1m[92m   Compiling[0m spin v0.9.9
+[1m[92m   Compiling[0m lazy_static v1.5.1
+[1m[92m   Compiling[0m block-buffer v0.10.4
+[1m[92m   Compiling[0m smallvec v1.16.4
+[1m[92m   Compiling[0m digest v0.10.7
+[1m[92m   Compiling[0m parking_lot_core v0.9.12
+[1m[92m   Compiling[0m lock_api v0.4.14
+[1m[92m   Compiling[0m bitflags v1.3.2
+[1m[92m   Compiling[0m parking_lot v0.12.5
+[1m[92m   Compiling[0m stable_deref_trait v1.2.1
+[1m[92m   Compiling[0m equivalent v1.0.3
+[1m[92m   Compiling[0m indexmap v2.14.2
+[1m[92m   Compiling[0m dispatch2 v0.3.1
+[1m[92m   Compiling[0m block2 v0.6.2
+[1m[92m   Compiling[0m profiling-procmacros v1.0.18
+[1m[92m   Compiling[0m getrandom v0.3.4
+[1m[92m   Compiling[0m profiling v1.0.18
+[1m[92m   Compiling[0m synstructure v0.14.0
+[1m[92m   Compiling[0m objc2-core-foundation v0.3.2
+[1m[92m   Compiling[0m ahash v0.8.12
+[1m[92m   Compiling[0m cpufeatures v0.2.17
+[1m[92m   Compiling[0m pkg-config v0.3.34
+[1m[92m   Compiling[0m simd-adler32 v0.3.10
+[1m[92m   Compiling[0m zerofrom-derive v0.1.8
+[1m[92m   Compiling[0m ring v0.17.14
+[1m[92m   Compiling[0m ppv-lite86 v0.2.21
+[1m[92m   Compiling[0m crc32fast v1.5.3
+[1m[92m   Compiling[0m adler2 v2.0.1
+[1m[92m   Compiling[0m rand_chacha v0.3.1
+[1m[92m   Compiling[0m zerofrom v0.1.8
+[1m[92m   Compiling[0m yoke-derive v0.8.4
+[1m[92m   Compiling[0m rustls-pki-types v1.15.1
+[1m[92m   Compiling[0m objc2-foundation v0.3.2
+[1m[92m   Compiling[0m byteorder v1.5.0
+[1m[92m   Compiling[0m rustversion v1.0.23
+[1m[92m   Compiling[0m yoke v0.8.4
+[1m[92m   Compiling[0m rand v0.8.8
+[1m[92m   Compiling[0m miniz_oxide v0.9.1
+[1m[92m   Compiling[0m blake3 v1.8.7
+[1m[92m   Compiling[0m untrusted v0.9.0
+[1m[92m   Compiling[0m percent-encoding v2.3.2
+[1m[92m   Compiling[0m thiserror v1.0.69
+[1m[92m   Compiling[0m rand_core v0.10.1
+[1m[92m   Compiling[0m flate2 v1.1.10
+[1m[92m   Compiling[0m zerovec-derive v0.11.7
+[1m[92m   Compiling[0m thiserror-impl v1.0.69
+[1m[92m   Compiling[0m num-integer v0.1.47
+[1m[92m   Compiling[0m core-foundation-sys v0.8.7
+[1m[92m   Compiling[0m either v1.19.0
+[1m[92m   Compiling[0m static_assertions v1.1.0
+[1m[92m   Compiling[0m constant_time_eq v0.4.2
+[1m[92m   Compiling[0m rustls v0.23.46 (/Users/runner/work/rustudio/rustudio/vendor/rustls)
+[1m[92m   Compiling[0m base64ct v1.8.3
+[1m[92m   Compiling[0m bytes v1.12.1
+[1m[92m   Compiling[0m getrandom v0.4.3
+[1m[92m   Compiling[0m pem-rfc7468 v0.7.0
+[1m[92m   Compiling[0m rustls-webpki v0.103.16
+[1m[92m   Compiling[0m zerovec v0.11.9
+[1m[92m   Compiling[0m encoding_rs v0.8.44
+[1m[92m   Compiling[0m zstd-sys v2.1.2+zstd.1.5.7
+[1m[92m   Compiling[0m displaydoc v0.2.7
+[1m[92m   Compiling[0m polycool v0.4.0
+[1m[92m   Compiling[0m hybrid-array v0.4.15
+[1m[92m   Compiling[0m rustc-hash v2.1.3
+[1m[92m   Compiling[0m raw-window-handle v0.6.2
+[1m[92m   Compiling[0m itoa v1.0.18
+[1m[92m   Compiling[0m option-ext v0.2.0
+[1m[92m   Compiling[0m pin-project-lite v0.2.17
+[1m[92m   Compiling[0m httparse v1.10.1
+[1m[92m   Compiling[0m base64 v0.13.1
+[1m[92m   Compiling[0m objc-sys v0.3.5
+[1m[92m   Compiling[0m rustc-hash v1.1.0
+[1m[92m   Compiling[0m naga-types v30.0.1
+[1m[92m   Compiling[0m rbx_types v3.1.0
+[1m[92m   Compiling[0m dirs-sys v0.5.0
+[1m[92m   Compiling[0m kurbo v0.13.1
+[1m[92m   Compiling[0m der v0.7.10
+[1m[92m   Compiling[0m chacha20 v0.10.2
+[1m[92m   Compiling[0m miniz_oxide v0.8.9
+[1m[92m   Compiling[0m fdeflate v0.3.7
+[1m[92m   Compiling[0m sha2 v0.10.9
+[1m[92m   Compiling[0m symphonia-core v0.5.5
+[1m[92m   Compiling[0m font-types v0.12.7
+[1m[92m   Compiling[0m naga v30.0.1
+[1m[92m   Compiling[0m color v0.3.3
+[1m[92m   Compiling[0m tracing-core v0.1.36
+[1m[92m   Compiling[0m euclid v0.22.14
+[1m[92m   Compiling[0m zune-core v0.5.3
+[1m[92m   Compiling[0m memchr v2.8.3
+[1m[92m   Compiling[0m pxfm v0.1.30
+[1m[92m   Compiling[0m bit-vec v0.9.1
+[1m[92m   Compiling[0m zmij v1.0.23
+[1m[92m   Compiling[0m multiversion_no_op v1.0.0
+[1m[92m   Compiling[0m simdutf8 v0.1.5
+[1m[92m   Compiling[0m unicode-width v0.2.3
+[1m[92m   Compiling[0m linebender_resource_handle v0.1.1
+[1m[92m   Compiling[0m peniko v0.6.1
+[1m[92m   Compiling[0m codespan-reporting v0.13.1
+[1m[92m   Compiling[0m bit-set v0.10.0
+[1m[92m   Compiling[0m zune-jpeg v0.5.15
+[1m[92m   Compiling[0m moxcms v0.8.1
+[1m[92m   Compiling[0m guillotiere v0.7.0
+[1m[92m   Compiling[0m tracing v0.1.44
+[1m[92m   Compiling[0m read-fonts v0.41.0
+[1m[92m   Compiling[0m png v0.18.1
+[1m[92m   Compiling[0m objc2-metal v0.3.2
+[1m[92m   Compiling[0m rand v0.10.3
+[1m[92m   Compiling[0m spki v0.7.3
+[1m[92m   Compiling[0m dirs v6.0.0
+[1m[92m   Compiling[0m block-buffer v0.12.1
+[1m[92m   Compiling[0m crypto-common v0.2.2
+[1m[92m   Compiling[0m http v1.5.0
+[1m[92m   Compiling[0m webpki-roots v1.0.11
+[1m[92m   Compiling[0m objc2-core-graphics v0.3.2
+[1m[92m   Compiling[0m half v2.7.1
+[1m[92m   Compiling[0m rmp v0.8.15
+[1m[92m   Compiling[0m crossbeam-utils v0.8.23
+[1m[92m   Compiling[0m const-oid v0.10.2
+[1m[92m   Compiling[0m serde_json v1.0.154
+[1m[92m   Compiling[0m fearless_simd v0.4.1
+[1m[92m   Compiling[0m zstd-safe v7.3.0
+[1m[92m   Compiling[0m byteorder-lite v0.1.0
+[1m[92m   Compiling[0m unicode-general-category v1.1.0
+[1m[92m   Compiling[0m vello_common v0.1.0
+[1m[92m   Compiling[0m image v0.25.10
+[1m[92m   Compiling[0m digest v0.11.3
+[1m[92m   Compiling[0m rmp-serde v1.3.1
+[1m[92m   Compiling[0m objc2-quartz-core v0.3.2
+[1m[92m   Compiling[0m objc2 v0.5.3
+[1m[92m   Compiling[0m pkcs8 v0.10.2
+[1m[92m   Compiling[0m symphonia-metadata v0.5.5
+[1m[92m   Compiling[0m rbx_reflection v7.0.0
+[1m[92m   Compiling[0m wgpu-types v30.0.1
+[1m[92m   Compiling[0m tinystr v0.8.5
+[1m[92m   Compiling[0m ustr v1.1.0
+[1m[92m   Compiling[0m emath v0.36.2
+[1m[92m   Compiling[0m wgpu-hal v30.0.1
+[1m[92m   Compiling[0m cpufeatures v0.3.1
+[1m[92m   Compiling[0m utf_types v1.0.0
+[1m[92m   Compiling[0m crossbeam-epoch v0.9.21
+[1m[92m   Compiling[0m twox-hash v2.1.5
+[1m[92m   Compiling[0m litemap v0.8.3
+[1m[92m   Compiling[0m base64 v0.23.1
+[1m[92m   Compiling[0m winnow v1.0.4
+[1m[92m   Compiling[0m writeable v0.6.4
+[1m[92m   Compiling[0m icu_locale_core v2.4.0
+[1m[92m   Compiling[0m toml_parser v1.1.5+spec-1.1.0
+[1m[92m   Compiling[0m ureq-proto v0.6.5
+[1m[92m   Compiling[0m wgpu-naga-bridge v30.0.1
+[1m[92m   Compiling[0m utf8_iter v1.1.0
+[1m[92m   Compiling[0m sha1 v0.11.0
+[1m[92m   Compiling[0m ecolor v0.36.2
+[1m[92m   Compiling[0m rbx_dom_weak v4.2.0 (/Users/runner/work/rustudio/rustudio/vendor/rbx_dom_weak)
+[1m[92m   Compiling[0m rbx_reflection_database v3.0.1+roblox-741
+[1m[92m   Compiling[0m block2 v0.5.1
+[1m[92m   Compiling[0m raw-window-metal v1.1.0
+[1m[92m   Compiling[0m vello_cpu v0.1.0
+[1m[92m   Compiling[0m webpki-roots v0.26.11
+[1m[92m   Compiling[0m harfrust v0.12.0
+[1m[92m   Compiling[0m skrifa v0.44.0
+[1m[92m   Compiling[0m zerotrie v0.2.5
+[1m[92m   Compiling[0m potential_utf v0.1.6
+[1m[92m   Compiling[0m num-bigint v0.4.8
+[1m[92m   Compiling[0m enumn v0.1.14
+[1m[92m   Compiling[0m approx v0.5.1
+[1m[92m   Compiling[0m serde_spanned v1.1.2
+[1m[92m   Compiling[0m toml_datetime v0.7.5+spec-1.1.0
+[1m[92m   Compiling[0m uuid v1.29.0
+[1m[92m   Compiling[0m matrixmultiply v0.3.11
+[1m[92m   Compiling[0m libloading v0.8.9
+[1m[92m   Compiling[0m icu_normalizer_data v2.4.0
+[1m[92m   Compiling[0m epaint_default_fonts v0.36.2
+[1m[92m   Compiling[0m xml v1.4.0
+[1m[92m   Compiling[0m self_cell v1.3.0
+[1m[92m   Compiling[0m icu_properties_data v2.4.0
+[1m[92m   Compiling[0m crossbeam-deque v0.8.8
+[1m[92m   Compiling[0m utf8-zero v0.8.1
+[1m[92m   Compiling[0m dispatch v0.2.0
+[1m[92m   Compiling[0m nohash-hasher v0.2.0
+[1m[92m   Compiling[0m toml_writer v1.1.3+spec-1.1.0
+[1m[92m   Compiling[0m winnow v0.7.15
+[1m[92m   Compiling[0m data-encoding v2.11.1
+[1m[92m   Compiling[0m unicode-segmentation v1.13.3
+[1m[92m   Compiling[0m toml v0.9.12+spec-1.1.0
+[1m[92m   Compiling[0m epaint v0.36.2 (/Users/runner/work/rustudio/rustudio/vendor/epaint)
+[1m[92m   Compiling[0m tungstenite v0.30.0
+[1m[92m   Compiling[0m objc2-foundation v0.2.2
+[1m[92m   Compiling[0m ureq v3.5.0
+[1m[92m   Compiling[0m xml-rs v1.0.0
+[1m[92m   Compiling[0m accesskit v0.24.1
+[1m[92m   Compiling[0m num-rational v0.4.2
+[1m[92m   Compiling[0m icu_collections v2.4.0
+[1m[92m   Compiling[0m icu_provider v2.4.0
+[1m[92m   Compiling[0m rustudio-core v0.10.2 (/Users/runner/work/rustudio/rustudio/crates/rustudio-core)
+[1m[92m   Compiling[0m zstd v0.13.3
+[1m[92m   Compiling[0m lz4_flex v0.13.1
+[1m[92m   Compiling[0m itertools v0.15.0
+[1m[92m   Compiling[0m iana-time-zone v0.1.65
+[1m[92m   Compiling[0m md-5 v0.10.6
+[1m[92m   Compiling[0m winit v0.30.13 (/Users/runner/work/rustudio/rustudio/vendor/winit)
+[1m[92m   Compiling[0m wgpu-core v30.0.1
+[1m[92m   Compiling[0m wide v1.7.1
+[1m[92m   Compiling[0m num-complex v0.4.6
+[1m[92m   Compiling[0m litrs v1.0.1
+[1m[92m   Compiling[0m heapless v0.8.0
+[1m[92m   Compiling[0m rayon-core v1.13.0
+[1m[92m   Compiling[0m slab v0.4.12
+[1m[92m   Compiling[0m web-time v1.1.0
+[1m[92m   Compiling[0m rawpointer v0.2.1
+[1m[92m   Compiling[0m document-features v0.2.12
+[1m[92m   Compiling[0m rbx_binary v3.0.1 (/Users/runner/work/rustudio/rustudio/vendor/rbx_binary)
+[1m[92m   Compiling[0m egui v0.36.2 (/Users/runner/work/rustudio/rustudio/vendor/egui)
+[1m[92m   Compiling[0m rustudio-account v0.10.2 (/Users/runner/work/rustudio/rustudio/crates/rustudio-account)
+[1m[33mwarning[0m[1m: unused import: `Error`[0m
+ [1m[94m--> [0mcrates/rustudio-account/src/store.rs:4:13
+  [1m[94m|[0m
+[1m[94m4[0m [1m[94m|[0m use crate::{Error, Result};
+  [1m[94m|[0m             [1m[33m^^^^^[0m
+  [1m[94m|[0m
+  [1m[94m= [0m[1mnote[0m: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+[1m[33mwarning[0m[1m: use of deprecated constant `std::f32::EPSILON`: replaced by the `EPSILON` associated constant on `f32`[0m
+  [1m[94m--> [0mvendor/egui/src/containers/scene.rs:79:42
+   [1m[94m|[0m
+[1m[94m79[0m [1m[94m|[0m             zoom_range: Rangef::new(f32::EPSILON, 1.0),
+   [1m[94m|[0m                                          [1m[33m^^^^^^^[0m
+   [1m[94m|[0m
+   [1m[94m= [0m[1mnote[0m: `#[warn(deprecated)]` on by default
+
+[1m[92m   Compiling[0m chrono v0.4.45
+[1m[92m   Compiling[0m simba v0.10.2
+[1m[92m   Compiling[0m wgpu-core-deps-apple v30.0.1
+[1m[92m   Compiling[0m objc2-ui-kit v0.2.2
+[1m[92m   Compiling[0m rbx_xml v3.0.1
+[1m[92m   Compiling[0m glam v0.33.12
+[1m[92m   Compiling[0m symphonia-utils-xiph v0.5.5
+[1m[92m   Compiling[0m core-foundation v0.9.4
+[1m[92m   Compiling[0m hash32 v0.3.1
+[1m[92m   Compiling[0m objc2-core-audio-types v0.3.2
+[1m[92m   Compiling[0m hmac v0.12.1
+[1m[92m   Compiling[0m wgpu v30.0.1
+[1m[92m   Compiling[0m glam v0.30.10
+[1m[92m   Compiling[0m draco-core v2.3.3
+[1m[92m   Compiling[0m nalgebra-macros v0.3.0
+[1m[92m   Compiling[0m smol_str v0.2.2
+[1m[92m   Compiling[0m cursor-icon v1.2.0
+[1m[92m   Compiling[0m dpi v0.1.2
+[1m[92m   Compiling[0m rustix v1.1.6
+[1m[92m   Compiling[0m nalgebra v0.35.0
+[1m[33mwarning[0m: `rustudio-account` (lib) generated 1 warning (run `cargo fix --lib -p rustudio-account` to apply 1 suggestion)
+[1m[92m   Compiling[0m objc2-core-audio v0.3.2
+[1m[92m   Compiling[0m icu_properties v2.4.0
+[1m[33mwarning[0m[1m: use of deprecated method `std::sync::atomic::Atomic::<usize>::fetch_update`: renamed to `try_update` for consistency[0m
+   [1m[94m--> [0mcrates/rustudio-core/src/studio_vfs.rs:200:24
+    [1m[94m|[0m
+[1m[94m200[0m [1m[94m|[0m     let _ = BG_LOADING.fetch_update(Ordering::AcqRel, Ordering::Acquire, |n| Some(n.saturating_sub(1)));
+    [1m[94m|[0m                        [1m[33m^^^^^^^^^^^^[0m
+    [1m[94m|[0m
+    [1m[94m= [0m[1mnote[0m: `#[warn(deprecated)]` on by default
+[1m[96mhelp[0m: replace the use of the deprecated method
+    [1m[94m|[0m
+[1m[94m200[0m [91m- [0m    let _ = BG_LOADING.[91mfetch_update[0m(Ordering::AcqRel, Ordering::Acquire, |n| Some(n.saturating_sub(1)));
+[1m[94m200[0m [92m+ [0m    let _ = BG_LOADING.[92mtry_update[0m(Ordering::AcqRel, Ordering::Acquire, |n| Some(n.saturating_sub(1)));
+    [1m[94m|[0m
+
+[1m[92m   Compiling[0m icu_normalizer v2.4.0
+[1m[92m   Compiling[0m signature v2.2.0
+[1m[92m   Compiling[0m inout v0.1.4
+[1m[92m   Compiling[0m luau0-src v0.23.0+luau745 (/Users/runner/work/rustudio/rustudio/vendor/luau0-src)
+[1m[92m   Compiling[0m ff v0.13.1
+[1m[92m   Compiling[0m errno v0.3.14
+[1m[92m   Compiling[0m proc-macro2-diagnostics v0.10.1
+[1m[33mwarning[0m[1m: constant `LOOSE_PIXELS_BYTES` is never used[0m
+    [1m[94m--> [0mcrates/rustudio-core/src/assets.rs:4089:7
+     [1m[94m|[0m
+[1m[94m4089[0m [1m[94m|[0m const LOOSE_PIXELS_BYTES: usize = 192 << 20;
+     [1m[94m|[0m       [1m[33m^^^^^^^^^^^^^^^^^^[0m
+     [1m[94m|[0m
+     [1m[94m= [0m[1mnote[0m: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+[1m[33mwarning[0m[1m: constant `MAX_INFLIGHT_DECODES` is never used[0m
+    [1m[94m--> [0mcrates/rustudio-core/src/assets.rs:4171:7
+     [1m[94m|[0m
+[1m[94m4171[0m [1m[94m|[0m const MAX_INFLIGHT_DECODES: usize = 32;
+     [1m[94m|[0m       [1m[33m^^^^^^^^^^^^^^^^^^^^[0m
+
+[1m[92m   Compiling[0m base16ct v0.2.0
+[1m[92m   Compiling[0m semver v1.0.28
+[1m[92m   Compiling[0m rustc_version v0.4.1
+[1m[92m   Compiling[0m sec1 v0.7.3
+[1m[33mwarning[0m: `egui` (lib) generated 1 warning
+[1m[92m   Compiling[0m group v0.13.0
+[1m[92m   Compiling[0m mlua-sys v0.13.0 (/Users/runner/work/rustudio/rustudio/vendor/mlua-sys)
+[1m[92m   Compiling[0m cipher v0.4.4
+[1m[92m   Compiling[0m rayon v1.12.0
+[1m[92m   Compiling[0m glamx v0.3.1
+[1m[92m   Compiling[0m idna_adapter v1.2.2
+[1m[92m   Compiling[0m rstar v0.13.0
+[1m[92m   Compiling[0m objc2-audio-toolbox v0.3.2
+[1m[92m   Compiling[0m hkdf v0.12.4
+[1m[92m   Compiling[0m type-map v0.5.1
+[1m[92m   Compiling[0m universal-hash v0.5.1
+[1m[92m   Compiling[0m crypto-bigint v0.5.5
+[1m[92m   Compiling[0m num-derive v0.5.1
+[1m[92m   Compiling[0m ordered-float v5.5.1
+[1m[92m   Compiling[0m ena v0.14.4
+[1m[92m   Compiling[0m downcast-rs v2.0.2
+[1m[92m   Compiling[0m cpal v0.18.2
+[1m[92m   Compiling[0m paste v1.0.15
+[1m[92m   Compiling[0m opaque-debug v0.3.1
+[1m[92m   Compiling[0m extended v0.1.0
+[1m[92m   Compiling[0m parry3d v0.31.1 (/Users/runner/work/rustudio/rustudio/vendor/parry3d)
+[1m[92m   Compiling[0m symphonia-format-riff v0.5.5
+[1m[92m   Compiling[0m elliptic-curve v0.13.8
+[1m[92m   Compiling[0m egui-wgpu v0.36.2 (/Users/runner/work/rustudio/rustudio/vendor/egui-wgpu)
+[1m[92m   Compiling[0m coreaudio-rs v0.14.2
+[1m[92m   Compiling[0m idna v1.1.0
+[1m[92m   Compiling[0m gethostname v1.1.0
+[1m[92m   Compiling[0m curve25519-dalek v4.1.3
+[1m[92m   Compiling[0m symphonia-format-ogg v0.5.5
+[1m[92m   Compiling[0m symphonia-bundle-flac v0.5.5
+[1m[92m   Compiling[0m symphonia-codec-vorbis v0.5.5
+[1m[92m   Compiling[0m symphonia-bundle-mp3 v0.5.5
+[1m[92m   Compiling[0m symphonia-codec-pcm v0.5.5
+[1m[92m   Compiling[0m objc2-avf-audio v0.3.2
+[1m[92m   Compiling[0m form_urlencoded v1.2.2
+[1m[92m   Compiling[0m heck v0.5.0
+[1m[92m   Compiling[0m dasp_sample v0.11.0
+[1m[92m   Compiling[0m mach2 v0.6.0
+[1m[92m   Compiling[0m x11rb-protocol v0.13.2
+[1m[92m   Compiling[0m duplicate v2.0.1
+[1m[92m   Compiling[0m url v2.5.8
+[1m[92m   Compiling[0m x11rb v0.13.2
+[1m[92m   Compiling[0m symphonia v0.5.5
+[1m[92m   Compiling[0m rapier3d v0.36.1 (/Users/runner/work/rustudio/rustudio/vendor/rapier3d)
+[1m[92m   Compiling[0m toml_datetime v1.1.2+spec-1.1.0
+[1m[92m   Compiling[0m rfc6979 v0.4.0
+[1m[92m   Compiling[0m bstr v1.13.1
+[1m[92m   Compiling[0m blake2 v0.10.6
+[1m[33mwarning[0m[1m: missing documentation for a method[0m
+   [1m[94m--> [0mvendor/rapier3d/src/geometry/contact_pair.rs:550:5
+    [1m[94m|[0m
+[1m[94m550[0m [1m[94m|[0m     pub fn has_any_active_contact(&self) -> bool {
+    [1m[94m|[0m     [1m[33m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+    [1m[94m|[0m
+[1m[92mnote[0m: the lint level is defined here
+   [1m[94m--> [0mvendor/rapier3d/src/lib.rs:15:9
+    [1m[94m|[0m
+[1m[94m 15[0m [1m[94m|[0m #![warn(missing_docs)]
+    [1m[94m|[0m         [1m[92m^^^^^^^^^^^^[0m
+
+[1m[92m   Compiling[0m quinn-udp v0.5.16
+[1m[92m   Compiling[0m mio v1.2.4
+[1m[92m   Compiling[0m socket2 v0.6.5
+[1m[92m   Compiling[0m rustudio-engine v0.10.2 (/Users/runner/work/rustudio/rustudio/crates/rustudio-engine)
+[1m[92m   Compiling[0m num-bigint-dig v0.8.6
+[1m[92m   Compiling[0m ecdsa v0.16.9
+[1m[92m   Compiling[0m rustudio-physics v0.10.2 (/Users/runner/work/rustudio/rustudio/crates/rustudio-physics)
+[1m[33mwarning[0m[1m: type `SjCache` is more private than the item `physics::Physics::sj_cache`[0m
+    [1m[94m--> [0mcrates/rustudio-physics/src/physics.rs:1704:5
+     [1m[94m|[0m
+[1m[94m1704[0m [1m[94m|[0m     pub(super) sj_cache: Option<joints::SjCache>,
+     [1m[94m|[0m     [1m[33m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m [1m[33mfield `physics::Physics::sj_cache` is reachable at visibility `pub(crate)`[0m
+     [1m[94m|[0m
+[1m[92mnote[0m: but type `SjCache` is only usable at visibility `pub(in crate::physics)`
+    [1m[94m--> [0mcrates/rustudio-physics/src/physics_joints.rs:602:1
+     [1m[94m|[0m
+[1m[94m 602[0m [1m[94m|[0m pub(super) struct SjCache {
+     [1m[94m|[0m [1m[92m^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+     [1m[94m= [0m[1mnote[0m: `#[warn(private_interfaces)]` on by default
+
+[1m[33mwarning[0m[1m: field `controller` is never read[0m
+    [1m[94m--> [0mcrates/rustudio-physics/src/physics.rs:1722:5
+     [1m[94m|[0m
+[1m[94m1645[0m [1m[94m|[0m pub struct Physics {
+     [1m[94m|[0m            [1m[94m-------[0m [1m[94mfield in this struct[0m
+[1m[94m...[0m
+[1m[94m1722[0m [1m[94m|[0m     controller: KinematicCharacterController,
+     [1m[94m|[0m     [1m[33m^^^^^^^^^^[0m
+     [1m[94m|[0m
+     [1m[94m= [0m[1mnote[0m: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+[1m[33mwarning[0m[1m: method `physics_mut` is never used[0m
+  [1m[94m--> [0mcrates/rustudio-physics/src/physics_client.rs:94:19
+   [1m[94m|[0m
+[1m[94m89[0m [1m[94m|[0m impl ClientSim {
+   [1m[94m|[0m [1m[94m--------------[0m [1m[94mmethod in this implementation[0m
+[1m[94m...[0m
+[1m[94m94[0m [1m[94m|[0m     pub(super) fn physics_mut(&mut self) -> Option<&mut Physics> {
+   [1m[94m|[0m                   [1m[33m^^^^^^^^^^^[0m
+
+[1m[33mwarning[0m[1m: calls to `std::mem::drop` with a value that implements `Copy` does nothing[0m
+    [1m[94m--> [0mcrates/rustudio-physics/src/physics.rs:5701:9
+     [1m[94m|[0m
+[1m[94m5701[0m [1m[94m|[0m         drop(touched);
+     [1m[94m|[0m         [1m[33m^^^^^[0m[1m[94m-------[0m[1m[33m^[0m
+     [1m[94m|[0m              [1m[94m|[0m
+     [1m[94m|[0m              [1m[94margument has type `{closure@crates/rustudio-physics/src/physics.rs:5675:23: 5675:31}`[0m
+     [1m[94m|[0m
+     [1m[94m= [0m[1mnote[0m: `#[warn(dropping_copy_types)]` on by default
+[1m[96mhelp[0m: use `let _ = ...` to ignore the expression or result
+     [1m[94m|[0m
+[1m[94m5701[0m [91m- [0m        [91mdrop([0mtouched[91m)[0m;
+[1m[94m5701[0m [92m+ [0m        [92mlet _ = [0mtouched;
+     [1m[94m|[0m
+
+[1m[92m   Compiling[0m mlua v0.12.2 (/Users/runner/work/rustudio/rustudio/vendor/mlua)
+[1m[92m   Compiling[0m toml v1.1.8+spec-1.1.0
+[1m[92m   Compiling[0m egui_dock v0.21.1 (/Users/runner/work/rustudio/rustudio/vendor/egui_dock)
+[1m[92m   Compiling[0m rodio v0.23.0
+[1m[33mwarning[0m: `rustudio-core` (lib) generated 3 warnings (run `cargo fix --lib -p rustudio-core` to apply 1 suggestion)
+[1m[92m   Compiling[0m arboard v3.7.0
+[1m[92m   Compiling[0m webbrowser v1.2.6
+[1m[92m   Compiling[0m rustudio-render v0.10.2 (/Users/runner/work/rustudio/rustudio/crates/rustudio-render)
+[1m[92m   Compiling[0m primeorder v0.13.6
+[1m[33mwarning[0m[1m: unused variable: `info`[0m
+  [1m[94m--> [0mcrates/rustudio-render/src/gpu_caps.rs:90:9
+   [1m[94m|[0m
+[1m[94m90[0m [1m[94m|[0m     let info = adapter.get_info();
+   [1m[94m|[0m         [1m[33m^^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_info`[0m
+   [1m[94m|[0m
+   [1m[94m= [0m[1mnote[0m: `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default
+
+[1m[92m   Compiling[0m polyval v0.6.2
+[1m[92m   Compiling[0m objc2-ui-kit v0.3.2
+[1m[33mwarning[0m[1m: fields `plain_spec` and `plain_src` are never read[0m
+    [1m[94m--> [0mcrates/rustudio-render/src/render.rs:2900:5
+     [1m[94m|[0m
+[1m[94m2872[0m [1m[94m|[0m struct ViewportPipelines {
+     [1m[94m|[0m        [1m[94m-----------------[0m [1m[94mfields in this struct[0m
+[1m[94m...[0m
+[1m[94m2900[0m [1m[94m|[0m     plain_spec: std::sync::Arc<std::sync::Mutex<HashMap<u32, Option<[wgpu::RenderPipeline; 2]>>>>,
+     [1m[94m|[0m     [1m[33m^^^^^^^^^^[0m
+[1m[94m2901[0m [1m[94m|[0m     plain_src: (std::sync::Arc<String>, wgpu::PipelineLayout, wgpu::MultisampleState),
+     [1m[94m|[0m     [1m[33m^^^^^^^^^[0m
+     [1m[94m|[0m
+     [1m[94m= [0m[1mnote[0m: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+[1m[33mwarning[0m[1m: function `ball_outline_points` is never used[0m
+     [1m[94m--> [0mcrates/rustudio-render/src/render.rs:11768:15
+      [1m[94m|[0m
+[1m[94m11768[0m [1m[94m|[0m pub(crate) fn ball_outline_points() -> impl Iterator<Item = Vec3> {
+      [1m[94m|[0m               [1m[33m^^^^^^^^^^^^^^^^^^^[0m
+
+[1m[33mwarning[0m[1m: function `is_apple_silicon` is never used[0m
+   [1m[94m--> [0mcrates/rustudio-render/src/gpu_caps.rs:365:4
+    [1m[94m|[0m
+[1m[94m365[0m [1m[94m|[0m fn is_apple_silicon(vendor: u32, backend: wgpu::Backend, name: &str) -> bool {
+    [1m[94m|[0m    [1m[33m^^^^^^^^^^^^^^^^[0m
+
+[1m[33mwarning[0m[1m: function `texture_vram_budget_for` is never used[0m
+   [1m[94m--> [0mcrates/rustudio-render/src/gpu_caps.rs:371:15
+    [1m[94m|[0m
+[1m[94m371[0m [1m[94m|[0m pub(crate) fn texture_vram_budget_for(
+    [1m[94m|[0m               [1m[33m^^^^^^^^^^^^^^^^^^^^^^^[0m
+
+[1m[33mwarning[0m[1m: function `gui_vram_budget_for` is never used[0m
+   [1m[94m--> [0mcrates/rustudio-render/src/gpu_caps.rs:407:15
+    [1m[94m|[0m
+[1m[94m407[0m [1m[94m|[0m pub(crate) fn gui_vram_budget_for(
+    [1m[94m|[0m               [1m[33m^^^^^^^^^^^^^^^^^^^[0m
+
+[1m[92m   Compiling[0m num-iter v0.1.46
+[1m[92m   Compiling[0m rand_pcg v0.10.2
+[1m[92m   Compiling[0m sha1 v0.10.7
+[1m[92m   Compiling[0m quinn v0.11.12
+[1m[92m   Compiling[0m aead v0.5.2
+[1m[92m   Compiling[0m tokio-macros v2.7.2
+[1m[92m   Compiling[0m lru-slab v0.1.3
+[1m[92m   Compiling[0m tinyvec v1.13.3
+[1m[92m   Compiling[0m quinn-proto v0.11.19
+[1m[33mwarning[0m: `rapier3d` (lib) generated 1 warning
+[1m[33mwarning[0m[1m: unused import: `CString`[0m
+ [1m[94m--> [0mcrates/rustudio-engine/src/bytecode_dump.rs:8:24
+  [1m[94m|[0m
+[1m[94m8[0m [1m[94m|[0m use std::ffi::{c_void, CString};
+  [1m[94m|[0m                        [1m[33m^^^^^^^[0m
+  [1m[94m|[0m
+  [1m[94m= [0m[1mnote[0m: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+[1m[33mwarning[0m[1m: unnecessary parentheses around block return value[0m
+    [1m[94m--> [0mcrates/rustudio-engine/src/runtime_ext.rs:2832:13
+     [1m[94m|[0m
+[1m[94m2832[0m [1m[94m|[0m             (if up { c.round() as i32 - 1 } else { c.round() as i32 })
+     [1m[94m|[0m             [1m[33m^[0m                                                        [1m[33m^[0m
+     [1m[94m|[0m
+     [1m[94m= [0m[1mnote[0m: `#[warn(unused_parens)]` (part of `#[warn(unused)]`) on by default
+[1m[96mhelp[0m: remove these parentheses
+     [1m[94m|[0m
+[1m[94m2832[0m [91m- [0m            [91m([0mif up { c.round() as i32 - 1 } else { c.round() as i32 }[91m)[0m
+[1m[94m2832[0m [92m+ [0m            if up { c.round() as i32 - 1 } else { c.round() as i32 }
+     [1m[94m|[0m
+
+[1m[33mwarning[0m[1m: unused import: `crate::ltypes::*`[0m
+  [1m[94m--> [0mcrates/rustudio-engine/src/domains/gui_input.rs:22:5
+   [1m[94m|[0m
+[1m[94m22[0m [1m[94m|[0m use crate::ltypes::*;
+   [1m[94m|[0m     [1m[33m^^^^^^^^^^^^^^^^[0m
+
+[1m[33mwarning[0m[1m: unused import: `crate::ltypes::*`[0m
+  [1m[94m--> [0mcrates/rustudio-engine/src/domains/gui_input_path2d.rs:22:5
+   [1m[94m|[0m
+[1m[94m22[0m [1m[94m|[0m use crate::ltypes::*;
+   [1m[94m|[0m     [1m[33m^^^^^^^^^^^^^^^^[0m
+
+[1m[33mwarning[0m[1m: unused import: `Session`[0m
+  [1m[94m--> [0mcrates/rustudio-engine/src/domains/assets_cloud_create.rs:11:68
+   [1m[94m|[0m
+[1m[94m11[0m [1m[94m|[0m use rustudio_account::{AccountConfig, Client, CloudApi, Endpoints, Session};
+   [1m[94m|[0m                                                                    [1m[33m^^^^^^^[0m
+
+[1m[33mwarning[0m[1m: unused import: `Mutex`[0m
+  [1m[94m--> [0mcrates/rustudio-engine/src/domains/assets_cloud_create.rs:16:5
+   [1m[94m|[0m
+[1m[94m16[0m [1m[94m|[0m     Mutex,
+   [1m[94m|[0m     [1m[33m^^^^^[0m
+
+[1m[33mwarning[0m[1m: use of deprecated type alias `mlua::String`: use `mlua::LuaString` instead[0m
+    [1m[94m--> [0mcrates/rustudio-engine/src/dtmeta.rs:2021:37
+     [1m[94m|[0m
+[1m[94m2021[0m [1m[94m|[0m         for pair in t.pairs::<mlua::String, Value>() {
+     [1m[94m|[0m                                     [1m[33m^^^^^^[0m
+     [1m[94m|[0m
+     [1m[94m= [0m[1mnote[0m: `#[warn(deprecated)]` on by default
+
+[1m[33mwarning[0m[1m: use of deprecated type alias `mlua::String`: use `mlua::LuaString` instead[0m
+    [1m[94m--> [0mcrates/rustudio-engine/src/runtime.rs:1596:27
+     [1m[94m|[0m
+[1m[94m1596[0m [1m[94m|[0m pub fn lua_text(s: &mlua::String) -> String {
+     [1m[94m|[0m                           [1m[33m^^^^^^[0m
+
+[1m[33mwarning[0m[1m: use of deprecated type alias `mlua::String`: use `mlua::LuaString` instead[0m
+   [1m[94m--> [0mcrates/rustudio-engine/src/domains/gui_input.rs:460:70
+    [1m[94m|[0m
+[1m[94m460[0m [1m[94m|[0m                 return Ok(Value::String(this.methods.raw_get::<mlua::String>("__class")?));
+    [1m[94m|[0m                                                                      [1m[33m^^^^^^[0m
+
+[1m[33mwarning[0m[1m: use of deprecated type alias `mlua::String`: use `mlua::LuaString` instead[0m
+   [1m[94m--> [0mcrates/rustudio-engine/src/domains/gui_style_match.rs:474:31
+    [1m[94m|[0m
+[1m[94m474[0m [1m[94m|[0m         let sel: Option<mlua::String> = rt.raw_get("sel").unwrap_or(None);
+    [1m[94m|[0m                               [1m[33m^^^^^^[0m
+
+[1m[33mwarning[0m[1m: use of deprecated type alias `mlua::String`: use `mlua::LuaString` instead[0m
+  [1m[94m--> [0mcrates/rustudio-engine/src/domains/assets_cloud_scene.rs:68:24
+   [1m[94m|[0m
+[1m[94m68[0m [1m[94m|[0m struct ScriptKey(mlua::String);
+   [1m[94m|[0m                        [1m[33m^^^^^^[0m
+
+[1m[92m   Compiling[0m tokio v1.54.1
+[1m[33mwarning[0m: `rustudio-physics` (lib) generated 4 warnings
+[1m[33mwarning[0m[1m: unused variable: `lua`[0m
+    [1m[94m--> [0mcrates/rustudio-engine/src/runtime_ext.rs:1261:15
+     [1m[94m|[0m
+[1m[94m1261[0m [1m[94m|[0m fn vec3_value(lua: &Lua, v: Vec3) -> mlua::Result<Value> {
+     [1m[94m|[0m               [1m[33m^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_lua`[0m
+     [1m[94m|[0m
+     [1m[94m= [0m[1mnote[0m: `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default
+
+[1m[33mwarning[0m[1m: unused variable: `l`[0m
+    [1m[94m--> [0mcrates/rustudio-engine/src/runtime_ext.rs:6844:65
+     [1m[94m|[0m
+[1m[94m6844[0m [1m[94m|[0m         ("Humanoid", "CameraOffset") => stored_or(lua, r, key, |l| {
+     [1m[94m|[0m                                                                 [1m[33m^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_l`[0m
+
+[1m[33mwarning[0m[1m: unused variable: `l`[0m
+    [1m[94m--> [0mcrates/rustudio-engine/src/runtime_ext.rs:6741:66
+     [1m[94m|[0m
+[1m[94m6741[0m [1m[94m|[0m         ("Humanoid", "MoveDirection") => stored_or(lua, r, key, |l| {
+     [1m[94m|[0m                                                                  [1m[33m^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_l`[0m
+
+[1m[33mwarning[0m[1m: unused variable: `l`[0m
+    [1m[94m--> [0mcrates/rustudio-engine/src/runtime_ext.rs:7182:40
+     [1m[94m|[0m
+[1m[94m7182[0m [1m[94m|[0m         return stored_or(lua, r, key, |l| {
+     [1m[94m|[0m                                        [1m[33m^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_l`[0m
+
+[1m[92m   Compiling[0m egui-winit v0.36.2
+[1m[33mwarning[0m[1m: variable does not need to be mutable[0m
+   [1m[94m--> [0mcrates/rustudio-engine/src/editable_mesh.rs:712:13
+    [1m[94m|[0m
+[1m[94m712[0m [1m[94m|[0m         let mut own = |m: &mut Mesh, i: usize| -> (u64, u64, u64, u64) {
+    [1m[94m|[0m             [1m[94m----[0m[1m[33m^^^[0m
+    [1m[94m|[0m             [1m[94m|[0m
+    [1m[94m|[0m             [1m[94mhelp: remove this `mut`[0m
+    [1m[94m|[0m
+    [1m[94m= [0m[1mnote[0m: `#[warn(unused_mut)]` (part of `#[warn(unused)]`) on by default
+
+[1m[33mwarning[0m[1m: unused variable: `lua`[0m
+   [1m[94m--> [0mcrates/rustudio-engine/src/editable_mesh.rs:896:8
+    [1m[94m|[0m
+[1m[94m896[0m [1m[94m|[0m fn v3v(lua: &Lua, v: Vec3) -> mlua::Result<Value> {
+    [1m[94m|[0m        [1m[33m^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_lua`[0m
+
+[1m[92m   Compiling[0m ghash v0.5.1
+[1m[92m   Compiling[0m winresource v0.1.34
+[1m[92m   Compiling[0m poly1305 v0.8.0
+[1m[92m   Compiling[0m aes v0.8.4
+[1m[92m   Compiling[0m ctr v0.9.2
+[1m[92m   Compiling[0m chacha20 v0.9.1
+[1m[92m   Compiling[0m ed25519 v2.2.3
+[1m[92m   Compiling[0m pkcs1 v0.7.5
+[1m[92m   Compiling[0m kqueue-sys v1.1.2
+[1m[92m   Compiling[0m pollster v1.0.1
+[1m[92m   Compiling[0m same-file v1.0.6
+[1m[92m   Compiling[0m pollster v0.4.0
+[1m[92m   Compiling[0m walkdir v2.5.0
+[1m[92m   Compiling[0m eframe v0.36.2
+[1m[92m   Compiling[0m kqueue v1.2.1
+[1m[33mwarning[0m[1m: variable does not need to be mutable[0m
+     [1m[94m--> [0mcrates/rustudio-engine/src/runtime.rs:13143:12
+      [1m[94m|[0m
+[1m[94m13143[0m [1m[94m|[0m     let Ok(mut w) = world(lua) else { return };
+      [1m[94m|[0m            [1m[94m----[0m[1m[33m^[0m
+      [1m[94m|[0m            [1m[94m|[0m
+      [1m[94m|[0m            [1m[94mhelp: remove this `mut`[0m
+
+[1m[33mwarning[0m[1m: method `ffi_code` is never used[0m
+   [1m[94m--> [0mcrates/rustudio-engine/src/bytecode_dump.rs:170:8
+    [1m[94m|[0m
+[1m[94m152[0m [1m[94m|[0m impl NativeTarget {
+    [1m[94m|[0m [1m[94m-----------------[0m [1m[94mmethod in this implementation[0m
+[1m[94m...[0m
+[1m[94m170[0m [1m[94m|[0m     fn ffi_code(self) -> c_int {
+    [1m[94m|[0m        [1m[33m^^^^^^^^[0m
+    [1m[94m|[0m
+    [1m[94m= [0m[1mnote[0m: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+[1m[33mwarning[0m[1m: field `ty` is never read[0m
+    [1m[94m--> [0mcrates/rustudio-engine/src/dtmeta.rs:1176:5
+     [1m[94m|[0m
+[1m[94m1174[0m [1m[94m|[0m struct NativeReg {
+     [1m[94m|[0m        [1m[94m---------[0m [1m[94mfield in this struct[0m
+[1m[94m1175[0m [1m[94m|[0m     lua: Lua,
+[1m[94m1176[0m [1m[94m|[0m     ty: &'static str,
+     [1m[94m|[0m     [1m[33m^^[0m
+
+[1m[33mwarning[0m[1m: function `rounded_path` is never used[0m
+    [1m[94m--> [0mcrates/rustudio-engine/src/gui.rs:1376:4
+     [1m[94m|[0m
+[1m[94m1376[0m [1m[94m|[0m fn rounded_path(rect: Rect, radius: f32) -> Vec<(Pos2, egui::Vec2)> {
+     [1m[94m|[0m    [1m[33m^^^^^^^^^^^^[0m
+
+[1m[33mwarning[0m[1m: function `fill_rounded_aa_mesh` is never used[0m
+    [1m[94m--> [0mcrates/rustudio-engine/src/gui.rs:1500:4
+     [1m[94m|[0m
+[1m[94m1500[0m [1m[94m|[0m fn fill_rounded_aa_mesh(
+     [1m[94m|[0m    [1m[33m^^^^^^^^^^^^^^^^^^^^[0m
+
+[1m[33mwarning[0m[1m: function `stroke_rounded_aa_mesh` is never used[0m
+    [1m[94m--> [0mcrates/rustudio-engine/src/gui.rs:1605:4
+     [1m[94m|[0m
+[1m[94m1605[0m [1m[94m|[0m fn stroke_rounded_aa_mesh(
+     [1m[94m|[0m    [1m[33m^^^^^^^^^^^^^^^^^^^^^^[0m
+
+[1m[33mwarning[0m[1m: function `stroke_band` is never used[0m
+    [1m[94m--> [0mcrates/rustudio-engine/src/gui.rs:1747:4
+     [1m[94m|[0m
+[1m[94m1747[0m [1m[94m|[0m fn stroke_band(
+     [1m[94m|[0m    [1m[33m^^^^^^^^^^^[0m
+
+[1m[33mwarning[0m[1m: function `rounded_quad_mesh` is never used[0m
+    [1m[94m--> [0mcrates/rustudio-engine/src/gui.rs:1896:4
+     [1m[94m|[0m
+[1m[94m1896[0m [1m[94m|[0m fn rounded_quad_mesh(
+     [1m[94m|[0m    [1m[33m^^^^^^^^^^^^^^^^^[0m
+
+[1m[33mwarning[0m[1m: method `content_size` is never used[0m
+    [1m[94m--> [0mcrates/rustudio-engine/src/gui_walk.rs:1999:8
+     [1m[94m|[0m
+[1m[94m 897[0m [1m[94m|[0m impl Walk<'_, '_> {
+     [1m[94m|[0m [1m[94m-----------------[0m [1m[94mmethod in this implementation[0m
+[1m[94m...[0m
+[1m[94m1999[0m [1m[94m|[0m     fn content_size(&mut self, r: Ref, size: egui::Vec2, scale: f32, auto: u32, depth: usize) -> egui::Vec2 {
+     [1m[94m|[0m        [1m[33m^^^^^^^^^^^^[0m
+
+[1m[33mwarning[0m[1m: method `content_size` is never used[0m
+    [1m[94m--> [0mcrates/rustudio-engine/src/gui_walk.rs:2053:19
+     [1m[94m|[0m
+[1m[94m2050[0m [1m[94m|[0m impl<M: AutoText> Sizer<'_, M> {
+     [1m[94m|[0m [1m[94m------------------------------[0m [1m[94mmethod in this implementation[0m
+[1m[94m...[0m
+[1m[94m2053[0m [1m[94m|[0m     pub(super) fn content_size(
+     [1m[94m|[0m                   [1m[33m^^^^^^^^^^^^[0m
+
+[1m[33mwarning[0m[1m: method `arrivals` is never used[0m
+   [1m[94m--> [0mcrates/rustudio-engine/src/replicate_streaming.rs:876:12
+    [1m[94m|[0m
+[1m[94m245[0m [1m[94m|[0m impl Streaming {
+    [1m[94m|[0m [1m[94m--------------[0m [1m[94mmethod in this implementation[0m
+[1m[94m...[0m
+[1m[94m876[0m [1m[94m|[0m     pub fn arrivals(&self, mapped: &rustudio_core::RefMap) -> Vec<Ref> {
+    [1m[94m|[0m            [1m[33m^^^^^^^^[0m
+
+[1m[33mwarning[0m[1m: method `len` is never used[0m
+    [1m[94m--> [0mcrates/rustudio-engine/src/runtime_ext.rs:2092:8
+     [1m[94m|[0m
+[1m[94m2080[0m [1m[94m|[0m impl FilterRefs {
+     [1m[94m|[0m [1m[94m---------------[0m [1m[94mmethod in this implementation[0m
+[1m[94m...[0m
+[1m[94m2092[0m [1m[94m|[0m     fn len(&self) -> usize {
+     [1m[94m|[0m        [1m[33m^^^[0m
+
+[1m[33mwarning[0m[1m: function `controls` is never used[0m
+   [1m[94m--> [0mcrates/rustudio-engine/src/domains/anim_ik.rs:627:8
+    [1m[94m|[0m
+[1m[94m627[0m [1m[94m|[0m pub fn controls(d: &Document) -> Vec<Ref> {
+    [1m[94m|[0m        [1m[33m^^^^^^^^[0m
+
+[1m[33mwarning[0m[1m: constant `LUA_METHODS` is never used[0m
+  [1m[94m--> [0mcrates/rustudio-engine/src/domains/assets_cloud_web.rs:11:11
+   [1m[94m|[0m
+[1m[94m11[0m [1m[94m|[0m pub const LUA_METHODS: &[(&str,&str)] = &[
+   [1m[94m|[0m           [1m[33m^^^^^^^^^^^[0m
+
+[1m[33mwarning[0m[1m: function `select_model_source` is never used[0m
+  [1m[94m--> [0mcrates/rustudio-engine/src/domains/assets_cloud_load.rs:25:8
+   [1m[94m|[0m
+[1m[94m25[0m [1m[94m|[0m pub fn select_model_source(
+   [1m[94m|[0m        [1m[33m^^^^^^^^^^^^^^^^^^^[0m
+
+[1m[33mwarning[0m[1m: calls to `std::mem::drop` with a reference instead of an owned value does nothing[0m
+    [1m[94m--> [0mcrates/rustudio-engine/src/runtime_ext.rs:6788:13
+     [1m[94m|[0m
+[1m[94m6788[0m [1m[94m|[0m             drop(d);
+     [1m[94m|[0m             [1m[33m^^^^^[0m[1m[94m-[0m[1m[33m^[0m
+     [1m[94m|[0m                  [1m[94m|[0m
+     [1m[94m|[0m                  [1m[94margument has type `&rustudio_core::doc::Document`[0m
+     [1m[94m|[0m
+     [1m[94m= [0m[1mnote[0m: `#[warn(dropping_references)]` on by default
+[1m[96mhelp[0m: use `let _ = ...` to ignore the expression or result
+     [1m[94m|[0m
+[1m[94m6788[0m [91m- [0m            [91mdrop([0md[91m)[0m;
+[1m[94m6788[0m [92m+ [0m            [92mlet _ = [0md;
+     [1m[94m|[0m
+
+[1m[92m   Compiling[0m rsa v0.9.10
+[1m[92m   Compiling[0m ed25519-dalek v2.2.0
+[1m[92m   Compiling[0m chacha20poly1305 v0.10.1
+[1m[92m   Compiling[0m aes-gcm v0.10.3
+[1m[92m   Compiling[0m rustudio v0.10.2 (/Users/runner/work/rustudio/rustudio)
+[1m[92m   Compiling[0m p384 v0.13.1
+[1m[92m   Compiling[0m p256 v0.13.2
+[1m[92m   Compiling[0m x25519-dalek v2.0.1
+[1m[92m   Compiling[0m ruzstd v0.9.1
+[1m[92m   Compiling[0m notify-types v2.2.0
+[1m[92m   Compiling[0m notify v8.2.1
+[1m[92m   Compiling[0m rustudio-net v0.10.2 (/Users/runner/work/rustudio/rustudio/crates/rustudio-net)
+[1m[33mwarning[0m[1m: use of deprecated method `std::sync::atomic::Atomic::<u64>::fetch_update`: renamed to `try_update` for consistency[0m
+   [1m[94m--> [0mcrates/rustudio-net/src/live.rs:316:14
+    [1m[94m|[0m
+[1m[94m316[0m [1m[94m|[0m             .fetch_update(Ordering::AcqRel, Ordering::Acquire, |id| {
+    [1m[94m|[0m              [1m[33m^^^^^^^^^^^^[0m
+    [1m[94m|[0m
+    [1m[94m= [0m[1mnote[0m: `#[warn(deprecated)]` on by default
+[1m[96mhelp[0m: replace the use of the deprecated method
+    [1m[94m|[0m
+[1m[94m316[0m [91m- [0m            .[91mfetch_update[0m(Ordering::AcqRel, Ordering::Acquire, |id| {
+[1m[94m316[0m [92m+ [0m            .[92mtry_update[0m(Ordering::AcqRel, Ordering::Acquire, |id| {
+    [1m[94m|[0m
+
+[1m[92m   Compiling[0m rustudio-profiler-ui v0.10.2 (/Users/runner/work/rustudio/rustudio/crates/rustudio-profiler-ui)
+[1m[33mwarning[0m: `rustudio-render` (lib) generated 6 warnings (run `cargo fix --lib -p rustudio-render` to apply 1 suggestion)
+[1m[92m   Compiling[0m rustudio-player v0.10.2 (/Users/runner/work/rustudio/rustudio/crates/rustudio-player)
+[1m[33mwarning[0m[1m: unused import: `Mat3`[0m
+ [1m[94m--> [0mcrates/rustudio-player/src/game_view.rs:4:12
+  [1m[94m|[0m
+[1m[94m4[0m [1m[94m|[0m use glam::{Mat3, Vec3};
+  [1m[94m|[0m            [1m[33m^^^^[0m
+  [1m[94m|[0m
+  [1m[94m= [0m[1mnote[0m: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+[1m[33mwarning[0m[1m: unused import: `PartDraw`[0m
+ [1m[94m--> [0mcrates/rustudio-player/src/game_view.rs:8:51
+  [1m[94m|[0m
+[1m[94m8[0m [1m[94m|[0m use rustudio_render::{render::{Frame, LineVertex, PartDraw, vf::Request}, scene};
+  [1m[94m|[0m                                                   [1m[33m^^^^^^^^[0m
+
+[1m[33mwarning[0m: `rustudio-net` (lib) generated 1 warning (run `cargo fix --lib -p rustudio-net` to apply 1 suggestion)
+[1m[33mwarning[0m[1m: value assigned to `waiting` is never read[0m
+    [1m[94m--> [0mcrates/rustudio-player/src/game_view.rs:1047:17
+     [1m[94m|[0m
+[1m[94m1047[0m [1m[94m|[0m                 waiting = true;
+     [1m[94m|[0m                 [1m[33m^^^^^^^^^^^^^^[0m [1m[33mthis value is reassigned later and never used[0m
+[1m[94m...[0m
+[1m[94m1058[0m [1m[94m|[0m                     waiting = false;
+     [1m[94m|[0m                     [1m[94m---------------[0m [1m[94m`waiting` is overwritten here before the previous value is read[0m
+     [1m[94m|[0m
+     [1m[94m= [0m[1mnote[0m: `#[warn(unused_assignments)]` (part of `#[warn(unused)]`) on by default
+
+[1m[92m   Compiling[0m rustudio-addons v0.10.2 (/Users/runner/work/rustudio/rustudio/crates/rustudio-addons)
+[1m[92m   Compiling[0m glob v0.3.4
+[1m[33mwarning[0m[1m: fields `landed_for`, `hum_mode_left`, `wall`, `forced`, `forced_for`, and `last_move_speed` are never read[0m
+   [1m[94m--> [0mcrates/rustudio-player/src/play.rs:122:5
+    [1m[94m|[0m
+[1m[94m 93[0m [1m[94m|[0m pub struct Character {
+    [1m[94m|[0m            [1m[94m---------[0m [1m[94mfields in this struct[0m
+[1m[94m...[0m
+[1m[94m122[0m [1m[94m|[0m     landed_for: f32,
+    [1m[94m|[0m     [1m[33m^^^^^^^^^^[0m
+[1m[94m...[0m
+[1m[94m143[0m [1m[94m|[0m     hum_mode_left: bool,
+    [1m[94m|[0m     [1m[33m^^^^^^^^^^^^^[0m
+[1m[94m...[0m
+[1m[94m146[0m [1m[94m|[0m     wall: Option<Vec3>,
+    [1m[94m|[0m     [1m[33m^^^^[0m
+[1m[94m...[0m
+[1m[94m153[0m [1m[94m|[0m     forced: Option<State>,
+    [1m[94m|[0m     [1m[33m^^^^^^[0m
+[1m[94m154[0m [1m[94m|[0m     /// Time in the forced state.
+[1m[94m155[0m [1m[94m|[0m     forced_for: f32,
+    [1m[94m|[0m     [1m[33m^^^^^^^^^^[0m
+[1m[94m156[0m [1m[94m|[0m     /// Climbing / Swimming speed last reported (their events fire on change).
+[1m[94m157[0m [1m[94m|[0m     last_move_speed: f32,
+    [1m[94m|[0m     [1m[33m^^^^^^^^^^^^^^^[0m
+    [1m[94m|[0m
+    [1m[94m= [0m[1mnote[0m: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+[1m[33mwarning[0m[1m: field `local_input_edge` is never read[0m
+   [1m[94m--> [0mcrates/rustudio-player/src/play.rs:287:5
+    [1m[94m|[0m
+[1m[94m280[0m [1m[94m|[0m struct PlayFrameInput {
+    [1m[94m|[0m        [1m[94m--------------[0m [1m[94mfield in this struct[0m
+[1m[94m...[0m
+[1m[94m287[0m [1m[94m|[0m     local_input_edge: bool,
+    [1m[94m|[0m     [1m[33m^^^^^^^^^^^^^^^^[0m
+
+[1m[33mwarning[0m[1m: method `hum_apply_controller_manager` is never used[0m
+    [1m[94m--> [0mcrates/rustudio-player/src/play_humanoid.rs:1300:19
+     [1m[94m|[0m
+[1m[94m 159[0m [1m[94m|[0m impl Game {
+     [1m[94m|[0m [1m[94m---------[0m [1m[94mmethod in this implementation[0m
+[1m[94m...[0m
+[1m[94m1300[0m [1m[94m|[0m     pub(super) fn hum_apply_controller_manager(&mut self, dt: f32) {
+     [1m[94m|[0m                   [1m[33m^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+
+[1m[33mwarning[0m[1m: unused import: `TICK_FREQUENCY`[0m
+  [1m[94m--> [0msrc/anim_editor/ui_dopesheet.rs:15:51
+   [1m[94m|[0m
+[1m[94m15[0m [1m[94m|[0m     SUMMARY_KEYFRAME_WIDTH, SUMMARY_TRACK_HEIGHT, TICK_FREQUENCY, TRACK_HEIGHT,
+   [1m[94m|[0m                                                   [1m[33m^^^^^^^^^^^^^^[0m
+   [1m[94m|[0m
+   [1m[94m= [0m[1mnote[0m: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+[1m[33mwarning[0m[1m: unused import: `nearest_tick`[0m
+  [1m[94m--> [0msrc/anim_editor/ui_dopesheet.rs:18:20
+   [1m[94m|[0m
+[1m[94m18[0m [1m[94m|[0m     nearest_frame, nearest_tick, EasingStyle, KeyInterpolationMode, Keyframe, KeyframePatch,
+   [1m[94m|[0m                    [1m[33m^^^^^^^^^^^^[0m
+
+[1m[33mwarning[0m[1m: use of deprecated type alias `mlua::String`: use `mlua::LuaString` instead[0m
+    [1m[94m--> [0msrc/plugin_host/mod.rs:1445:59
+     [1m[94m|[0m
+[1m[94m1445[0m [1m[94m|[0m     let f = lua.create_function(|lua, (src, name): (mlua::String, Option<String>)| {
+     [1m[94m|[0m                                                           [1m[33m^^^^^^[0m
+     [1m[94m|[0m
+     [1m[94m= [0m[1mnote[0m: `#[warn(deprecated)]` on by default
+
+[1m[33mwarning[0m[1m: use of deprecated method `egui::Panel::show_inside`: Renamed to `show`[0m
+  [1m[94m--> [0msrc/anim_editor/ui_ik.rs:48:10
+   [1m[94m|[0m
+[1m[94m48[0m [1m[94m|[0m         .show_inside(ui, |ui| {
+   [1m[94m|[0m          [1m[33m^^^^^^^^^^^[0m
+
+[1m[33mwarning[0m[1m: use of deprecated method `egui::CentralPanel::show_inside`: Renamed to `show`[0m
+  [1m[94m--> [0msrc/anim_editor/ui_ik.rs:88:10
+   [1m[94m|[0m
+[1m[94m88[0m [1m[94m|[0m         .show_inside(ui, |ui| {
+   [1m[94m|[0m          [1m[33m^^^^^^^^^^^[0m
+
+[1m[33mwarning[0m[1m: variable does not need to be mutable[0m
+   [1m[94m--> [0msrc/anim_editor/ui_main.rs:238:9
+    [1m[94m|[0m
+[1m[94m238[0m [1m[94m|[0m     let mut apply_tracklist_action =
+    [1m[94m|[0m         [1m[94m----[0m[1m[33m^^^^^^^^^^^^^^^^^^^^^^[0m
+    [1m[94m|[0m         [1m[94m|[0m
+    [1m[94m|[0m         [1m[94mhelp: remove this `mut`[0m
+    [1m[94m|[0m
+    [1m[94m= [0m[1mnote[0m: `#[warn(unused_mut)]` (part of `#[warn(unused)]`) on by default
+
+[1m[33mwarning[0m[1m: unused variable: `frame_seq`[0m
+  [1m[94m--> [0msrc/frame_watchdog.rs:69:50
+   [1m[94m|[0m
+[1m[94m69[0m [1m[94m|[0m                     let (base_stalled, in_frame, frame_seq, elapsed_s, stage, pending) = {
+   [1m[94m|[0m                                                  [1m[33m^^^^^^^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_frame_seq`[0m
+   [1m[94m|[0m
+   [1m[94m= [0m[1mnote[0m: `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default
+
+[1m[33mwarning[0m[1m: variable does not need to be mutable[0m
+  [1m[94m--> [0msrc/selftest/gui_modal.rs:55:13
+   [1m[94m|[0m
+[1m[94m55[0m [1m[94m|[0m         let mut run = |this: &mut Self, ed: &mut Editor, src: &str| {
+   [1m[94m|[0m             [1m[94m----[0m[1m[33m^^^[0m
+   [1m[94m|[0m             [1m[94m|[0m
+   [1m[94m|[0m             [1m[94mhelp: remove this `mut`[0m
+
+[1m[33mwarning[0m[1m: function `evaluate_thumbstick` is never used[0m
+   [1m[94m--> [0msrc/mobile_ui.rs:483:15
+    [1m[94m|[0m
+[1m[94m483[0m [1m[94m|[0m pub(crate) fn evaluate_thumbstick(offset: Vec2, pad_r: f32) -> ThumbstickSample {
+    [1m[94m|[0m               [1m[33m^^^^^^^^^^^^^^^^^^^[0m
+    [1m[94m|[0m
+    [1m[94m= [0m[1mnote[0m: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+[1m[33mwarning[0m[1m: function `step_thumbstick_spring` is never used[0m
+    [1m[94m--> [0msrc/mobile_ui.rs:1343:15
+     [1m[94m|[0m
+[1m[94m1343[0m [1m[94m|[0m pub(crate) fn step_thumbstick_spring(current: Vec2, target: Vec2, dt: f32) -> (Vec2, bool) {
+     [1m[94m|[0m               [1m[33m^^^^^^^^^^^^^^^^^^^^^^[0m
+
+[1m[33mwarning[0m[1m: field `sha256` is never read[0m
+  [1m[94m--> [0msrc/update.rs:36:5
+   [1m[94m|[0m
+[1m[94m26[0m [1m[94m|[0m pub struct Release {
+   [1m[94m|[0m            [1m[94m-------[0m [1m[94mfield in this struct[0m
+[1m[94m...[0m
+[1m[94m36[0m [1m[94m|[0m     sha256: Option<String>,
+   [1m[94m|[0m     [1m[33m^^^^^^[0m
+   [1m[94m|[0m
+   [1m[94m= [0m[1mnote[0m: `Release` has a derived impl for the trait `Clone`, but this is intentionally ignored during dead code analysis
+
+[1m[33mwarning[0m[1m: variant `HostedCookieOnly` is never constructed[0m
+  [1m[94m--> [0msrc/account_ui.rs:29:5
+   [1m[94m|[0m
+[1m[94m24[0m [1m[94m|[0m enum AuthHostMode {
+   [1m[94m|[0m      [1m[94m------------[0m [1m[94mvariant in this enum[0m
+[1m[94m...[0m
+[1m[94m29[0m [1m[94m|[0m     HostedCookieOnly,
+   [1m[94m|[0m     [1m[33m^^^^^^^^^^^^^^^^[0m
+   [1m[94m|[0m
+   [1m[94m= [0m[1mnote[0m: `AuthHostMode` has a derived impl for the trait `Clone`, but this is intentionally ignored during dead code analysis
+
+[1m[33mwarning[0m[1m: methods `surface` and `target` are never used[0m
+   [1m[94m--> [0msrc/part_drag.rs:723:12
+    [1m[94m|[0m
+[1m[94m697[0m [1m[94m|[0m impl FreeDrag {
+    [1m[94m|[0m [1m[94m-------------[0m [1m[94mmethods in this implementation[0m
+[1m[94m...[0m
+[1m[94m723[0m [1m[94m|[0m     pub fn surface(&self, ray: &Ray, hit: Option<(Vec3, Vec3, Solid)>) -> Option<Surf> {
+    [1m[94m|[0m            [1m[33m^^^^^^^[0m
+[1m[94m...[0m
+[1m[94m776[0m [1m[94m|[0m     pub fn target(&mut self, surface: Surf, opts: DragOpts) -> Xform {
+    [1m[94m|[0m            [1m[33m^^^^^^[0m
+
+[1m[33mwarning[0m[1m: function `joint_between` is never used[0m
+   [1m[94m--> [0msrc/part_drag.rs:935:15
+    [1m[94m|[0m
+[1m[94m935[0m [1m[94m|[0m pub(crate) fn joint_between(moved: &Solid, other: &Solid) -> Option<(Xform, Xform)> {
+    [1m[94m|[0m               [1m[33m^^^^^^^^^^^^^[0m
+
+[1m[33mwarning[0m[1m: function `ray_terrain_surface` is never used[0m
+    [1m[94m--> [0msrc/part_drag.rs:1122:15
+     [1m[94m|[0m
+[1m[94m1122[0m [1m[94m|[0m pub(crate) fn ray_terrain_surface(
+     [1m[94m|[0m               [1m[33m^^^^^^^^^^^^^^^^^^^[0m
+
+[1m[33mwarning[0m[1m: method `draw_outline` is never used[0m
+    [1m[94m--> [0msrc/viewport.rs:4393:19
+     [1m[94m|[0m
+[1m[94m 397[0m [1m[94m|[0m impl Editor {
+     [1m[94m|[0m [1m[94m-----------[0m [1m[94mmethod in this implementation[0m
+[1m[94m...[0m
+[1m[94m4393[0m [1m[94m|[0m     pub(crate) fn draw_outline(&self, painter: &egui::Painter, rect: Rect, sp: &ScenePart, stroke: Stroke) {
+     [1m[94m|[0m                   [1m[33m^^^^^^^^^^^^[0m
+
+[1m[33mwarning[0m: `rustudio-player` (lib) generated 6 warnings (run `cargo fix --lib -p rustudio-player` to apply 2 suggestions)
+[1m[33mwarning[0m: `rustudio-engine` (lib) generated 33 warnings (run `cargo fix --lib -p rustudio-engine` to apply 13 suggestions)
+[1m[33mwarning[0m: `rustudio` (lib) generated 16 warnings (run `cargo fix --lib -p rustudio` to apply 5 suggestions)
+[1m[92m   Compiling[0m rustudio-ios v0.10.2 (/Users/runner/work/rustudio/rustudio/crates/rustudio-ios)
+[1m[92m    Finished[0m `release` profile [optimized] target(s) in 24m 10s
+⚙️  Generating plists...
+⚙️  Generating project...
+⚙️  Writing project...
+Created project at /Users/runner/work/rustudio/rustudio/target/ios/stage/Rustudio.xcodeproj
+Command line invocation:
+    /Applications/Xcode_16.4.app/Contents/Developer/usr/bin/xcodebuild -project /Users/runner/work/rustudio/rustudio/target/ios/stage/Rustudio.xcodeproj -scheme Rustudio -configuration Release -sdk iphoneos -arch arm64 -derivedDataPath /Users/runner/work/rustudio/rustudio/target/ios/derived MARKETING_VERSION=0.10.2 CURRENT_PROJECT_VERSION=2 PRODUCT_BUNDLE_IDENTIFIER=io.github.rippelz.rustudio CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY= build
+
+Build settings from command line:
+    ARCHS = arm64
+    CODE_SIGN_IDENTITY = 
+    CODE_SIGNING_ALLOWED = NO
+    CODE_SIGNING_REQUIRED = NO
+    CURRENT_PROJECT_VERSION = 2
+    MARKETING_VERSION = 0.10.2
+    PRODUCT_BUNDLE_IDENTIFIER = io.github.rippelz.rustudio
+    SDKROOT = iphoneos18.5
+
+--- xcodebuild: WARNING: Using the first of multiple matching destinations:
+{ platform:iOS, id:dvtdevice-DVTiPhonePlaceholder-iphoneos:placeholder, name:Any iOS Device }
+{ platform:iOS Simulator, id:dvtdevice-DVTiOSDeviceSimulatorPlaceholder-iphonesimulator:placeholder, name:Any iOS Simulator Device }
+note: Using codesigning identity override: 
+ComputePackagePrebuildTargetDependencyGraph
+
+Prepare packages
+
+CreateBuildRequest
+
+SendProjectDescription
+
+CreateBuildOperation
+
+ComputeTargetDependencyGraph
+note: Building targets in dependency order
+note: Target dependency graph (1 target)
+    Target 'Rustudio' in project 'Rustudio' (no dependencies)
+
+GatherProvisioningInputs
+
+CreateBuildDescription
+
+ExecuteExternalTool /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -v -E -dM -arch arm64 -isysroot /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.5.sdk -x objective-c -c /dev/null
+
+ExecuteExternalTool /Applications/Xcode_16.4.app/Contents/Developer/usr/bin/ibtool --version --output-format xml1
+
+ExecuteExternalTool /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -v -E -dM -isysroot /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.5.sdk -x c -c /dev/null
+
+ExecuteExternalTool /Applications/Xcode_16.4.app/Contents/Developer/usr/bin/actool --print-asset-tag-combinations --output-format xml1 /Users/runner/work/rustudio/rustudio/target/ios/stage/Assets.xcassets
+
+ExecuteExternalTool /Applications/Xcode_16.4.app/Contents/Developer/usr/bin/actool --version --output-format xml1
+
+ExecuteExternalTool /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc --version
+
+ExecuteExternalTool /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld -version_details
+
+ExecuteExternalTool /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -v -E -dM -arch arm64 -isysroot /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.5.sdk -x c -c /dev/null
+
+Build description signature: 47bb63e7089d8c774ee6c5240bac8e08
+Build description path: /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/XCBuildData/47bb63e7089d8c774ee6c5240bac8e08.xcbuilddata
+CreateBuildDirectory /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Products
+    cd /Users/runner/work/rustudio/rustudio/target/ios/stage/Rustudio.xcodeproj
+    builtin-create-build-directory /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Products
+
+ClangStatCache /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.5.sdk /Users/runner/work/rustudio/rustudio/target/ios/derived/SDKStatCaches.noindex/iphoneos18.5-22F76-a529daf784b3616c7c04a36aeb7f5c05.sdkstatcache
+    cd /Users/runner/work/rustudio/rustudio/target/ios/stage/Rustudio.xcodeproj
+    /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.5.sdk -o /Users/runner/work/rustudio/rustudio/target/ios/derived/SDKStatCaches.noindex/iphoneos18.5-22F76-a529daf784b3616c7c04a36aeb7f5c05.sdkstatcache
+
+CreateBuildDirectory /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex
+    cd /Users/runner/work/rustudio/rustudio/target/ios/stage/Rustudio.xcodeproj
+    builtin-create-build-directory /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex
+
+CreateBuildDirectory /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Products/Release-iphoneos
+    cd /Users/runner/work/rustudio/rustudio/target/ios/stage/Rustudio.xcodeproj
+    builtin-create-build-directory /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Products/Release-iphoneos
+
+CreateBuildDirectory /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/EagerLinkingTBDs/Release-iphoneos
+    cd /Users/runner/work/rustudio/rustudio/target/ios/stage/Rustudio.xcodeproj
+    builtin-create-build-directory /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/EagerLinkingTBDs/Release-iphoneos
+
+WriteAuxiliaryFile /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/Rustudio.build/Release-iphoneos/Rustudio-66b50bf5c1549092b45bd13b6e15632f-VFS-iphoneos/all-product-headers.yaml
+    cd /Users/runner/work/rustudio/rustudio/target/ios/stage/Rustudio.xcodeproj
+    write-file /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/Rustudio.build/Release-iphoneos/Rustudio-66b50bf5c1549092b45bd13b6e15632f-VFS-iphoneos/all-product-headers.yaml
+
+WriteAuxiliaryFile /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/Rustudio.build/Release-iphoneos/Rustudio.build/Rustudio.hmap (in target 'Rustudio' from project 'Rustudio')
+    cd /Users/runner/work/rustudio/rustudio/target/ios/stage
+    write-file /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/Rustudio.build/Release-iphoneos/Rustudio.build/Rustudio.hmap
+
+WriteAuxiliaryFile /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/Rustudio.build/Release-iphoneos/Rustudio.build/Rustudio.DependencyStaticMetadataFileList (in target 'Rustudio' from project 'Rustudio')
+    cd /Users/runner/work/rustudio/rustudio/target/ios/stage
+    write-file /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/Rustudio.build/Release-iphoneos/Rustudio.build/Rustudio.DependencyStaticMetadataFileList
+
+WriteAuxiliaryFile /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/Rustudio.build/Release-iphoneos/Rustudio.build/Rustudio.DependencyMetadataFileList (in target 'Rustudio' from project 'Rustudio')
+    cd /Users/runner/work/rustudio/rustudio/target/ios/stage
+    write-file /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/Rustudio.build/Release-iphoneos/Rustudio.build/Rustudio.DependencyMetadataFileList
+
+WriteAuxiliaryFile /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/Rustudio.build/Release-iphoneos/Rustudio.build/Rustudio-project-headers.hmap (in target 'Rustudio' from project 'Rustudio')
+    cd /Users/runner/work/rustudio/rustudio/target/ios/stage
+    write-file /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/Rustudio.build/Release-iphoneos/Rustudio.build/Rustudio-project-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/Rustudio.build/Release-iphoneos/Rustudio.build/Rustudio-own-target-headers.hmap (in target 'Rustudio' from project 'Rustudio')
+    cd /Users/runner/work/rustudio/rustudio/target/ios/stage
+    write-file /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/Rustudio.build/Release-iphoneos/Rustudio.build/Rustudio-own-target-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/Rustudio.build/Release-iphoneos/Rustudio.build/Rustudio-generated-files.hmap (in target 'Rustudio' from project 'Rustudio')
+    cd /Users/runner/work/rustudio/rustudio/target/ios/stage
+    write-file /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/Rustudio.build/Release-iphoneos/Rustudio.build/Rustudio-generated-files.hmap
+
+WriteAuxiliaryFile /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/Rustudio.build/Release-iphoneos/Rustudio.build/Rustudio-all-target-headers.hmap (in target 'Rustudio' from project 'Rustudio')
+    cd /Users/runner/work/rustudio/rustudio/target/ios/stage
+    write-file /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/Rustudio.build/Release-iphoneos/Rustudio.build/Rustudio-all-target-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/Rustudio.build/Release-iphoneos/Rustudio.build/Rustudio-all-non-framework-target-headers.hmap (in target 'Rustudio' from project 'Rustudio')
+    cd /Users/runner/work/rustudio/rustudio/target/ios/stage
+    write-file /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/Rustudio.build/Release-iphoneos/Rustudio.build/Rustudio-all-non-framework-target-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/Rustudio.build/Release-iphoneos/Rustudio.build/Objects-normal/arm64/e6072d4f65d7061329687fe24e3d63a7-common-args.resp (in target 'Rustudio' from project 'Rustudio')
+    cd /Users/runner/work/rustudio/rustudio/target/ios/stage
+    write-file /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/Rustudio.build/Release-iphoneos/Rustudio.build/Objects-normal/arm64/e6072d4f65d7061329687fe24e3d63a7-common-args.resp
+-target arm64-apple-ios16.0 '-std=gnu11' -fobjc-arc -fobjc-weak -fmodules -gmodules '-fmodules-cache-path=/Users/runner/work/rustudio/rustudio/target/ios/derived/ModuleCache.noindex' -fpascal-strings -Os -fno-common '-DNS_BLOCK_ASSERTIONS=1' '-DOBJC_OLD_DISPATCH_PROTOTYPES=0' -isysroot /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.5.sdk -g '-fvisibility=hidden' -iquote /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/Rustudio.build/Release-iphoneos/Rustudio.build/Rustudio-generated-files.hmap -I/Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/Rustudio.build/Release-iphoneos/Rustudio.build/Rustudio-own-target-headers.hmap -I/Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/Rustudio.build/Release-iphoneos/Rustudio.build/Rustudio-all-target-headers.hmap -iquote /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/Rustudio.build/Release-iphoneos/Rustudio.build/Rustudio-project-headers.hmap -I/Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Products/Release-iphoneos/include -I/Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/Rustudio.build/Release-iphoneos/Rustudio.build/DerivedSources-normal/arm64 -I/Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/Rustudio.build/Release-iphoneos/Rustudio.build/DerivedSources/arm64 -I/Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/Rustudio.build/Release-iphoneos/Rustudio.build/DerivedSources -F/Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Products/Release-iphoneos
+
+WriteAuxiliaryFile /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/Rustudio.build/Release-iphoneos/Rustudio.build/Objects-normal/arm64/Rustudio_const_extract_protocols.json (in target 'Rustudio' from project 'Rustudio')
+    cd /Users/runner/work/rustudio/rustudio/target/ios/stage
+    write-file /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/Rustudio.build/Release-iphoneos/Rustudio.build/Objects-normal/arm64/Rustudio_const_extract_protocols.json
+
+WriteAuxiliaryFile /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/Rustudio.build/Release-iphoneos/Rustudio.build/Objects-normal/arm64/Rustudio.SwiftFileList (in target 'Rustudio' from project 'Rustudio')
+    cd /Users/runner/work/rustudio/rustudio/target/ios/stage
+    write-file /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/Rustudio.build/Release-iphoneos/Rustudio.build/Objects-normal/arm64/Rustudio.SwiftFileList
+
+WriteAuxiliaryFile /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/Rustudio.build/Release-iphoneos/Rustudio.build/Objects-normal/arm64/Rustudio.SwiftConstValuesFileList (in target 'Rustudio' from project 'Rustudio')
+    cd /Users/runner/work/rustudio/rustudio/target/ios/stage
+    write-file /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/Rustudio.build/Release-iphoneos/Rustudio.build/Objects-normal/arm64/Rustudio.SwiftConstValuesFileList
+
+WriteAuxiliaryFile /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/Rustudio.build/Release-iphoneos/Rustudio.build/Objects-normal/arm64/Rustudio.LinkFileList (in target 'Rustudio' from project 'Rustudio')
+    cd /Users/runner/work/rustudio/rustudio/target/ios/stage
+    write-file /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/Rustudio.build/Release-iphoneos/Rustudio.build/Objects-normal/arm64/Rustudio.LinkFileList
+
+WriteAuxiliaryFile /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/Rustudio.build/Release-iphoneos/Rustudio.build/Objects-normal/arm64/Rustudio-OutputFileMap.json (in target 'Rustudio' from project 'Rustudio')
+    cd /Users/runner/work/rustudio/rustudio/target/ios/stage
+    write-file /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/Rustudio.build/Release-iphoneos/Rustudio.build/Objects-normal/arm64/Rustudio-OutputFileMap.json
+
+MkDir /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Products/Release-iphoneos/Rustudio.app (in target 'Rustudio' from project 'Rustudio')
+    cd /Users/runner/work/rustudio/rustudio/target/ios/stage
+    /bin/mkdir -p /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Products/Release-iphoneos/Rustudio.app
+
+MkDir /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/Rustudio.build/Release-iphoneos/Rustudio.build/assetcatalog_output/unthinned (in target 'Rustudio' from project 'Rustudio')
+    cd /Users/runner/work/rustudio/rustudio/target/ios/stage
+    /bin/mkdir -p /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/Rustudio.build/Release-iphoneos/Rustudio.build/assetcatalog_output/unthinned
+
+MkDir /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/Rustudio.build/Release-iphoneos/Rustudio.build/assetcatalog_output/thinned (in target 'Rustudio' from project 'Rustudio')
+    cd /Users/runner/work/rustudio/rustudio/target/ios/stage
+    /bin/mkdir -p /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/Rustudio.build/Release-iphoneos/Rustudio.build/assetcatalog_output/thinned
+
+CpResource /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Products/Release-iphoneos/Rustudio.app/plugins /Users/runner/work/rustudio/rustudio/target/ios/stage/resources/plugins (in target 'Rustudio' from project 'Rustudio')
+    cd /Users/runner/work/rustudio/rustudio/target/ios/stage
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks /Users/runner/work/rustudio/rustudio/target/ios/stage/resources/plugins /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Products/Release-iphoneos/Rustudio.app
+
+GenerateAssetSymbols /Users/runner/work/rustudio/rustudio/target/ios/stage/Assets.xcassets (in target 'Rustudio' from project 'Rustudio')
+    cd /Users/runner/work/rustudio/rustudio/target/ios/stage
+    /Applications/Xcode_16.4.app/Contents/Developer/usr/bin/actool /Users/runner/work/rustudio/rustudio/target/ios/stage/Assets.xcassets --compile /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Products/Release-iphoneos/Rustudio.app --output-format human-readable-text --notices --warnings --export-dependency-info /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/Rustudio.build/Release-iphoneos/Rustudio.build/assetcatalog_dependencies --output-partial-info-plist /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/Rustudio.build/Release-iphoneos/Rustudio.build/assetcatalog_generated_info.plist --app-icon AppIcon --compress-pngs --enable-on-demand-resources YES --development-region en --target-device iphone --target-device ipad --minimum-deployment-target 16.0 --platform iphoneos --bundle-identifier io.github.rippelz.rustudio --generate-swift-asset-symbol-extensions NO --generate-swift-asset-symbols /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/Rustudio.build/Release-iphoneos/Rustudio.build/DerivedSources/GeneratedAssetSymbols.swift --generate-objc-asset-symbols /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/Rustudio.build/Release-iphoneos/Rustudio.build/DerivedSources/GeneratedAssetSymbols.h --generate-asset-symbol-index /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/Rustudio.build/Release-iphoneos/Rustudio.build/DerivedSources/GeneratedAssetSymbols-Index.plist
+/* com.apple.actool.compilation-results */
+/Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/Rustudio.build/Release-iphoneos/Rustudio.build/DerivedSources/GeneratedAssetSymbols-Index.plist
+/Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/Rustudio.build/Release-iphoneos/Rustudio.build/DerivedSources/GeneratedAssetSymbols.h
+/Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/Rustudio.build/Release-iphoneos/Rustudio.build/DerivedSources/GeneratedAssetSymbols.swift
+
+
+CpResource /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Products/Release-iphoneos/Rustudio.app/api-dump.json /Users/runner/work/rustudio/rustudio/target/ios/stage/resources/api-dump.json (in target 'Rustudio' from project 'Rustudio')
+    cd /Users/runner/work/rustudio/rustudio/target/ios/stage
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks /Users/runner/work/rustudio/rustudio/target/ios/stage/resources/api-dump.json /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Products/Release-iphoneos/Rustudio.app
+
+CompileStoryboard /Users/runner/work/rustudio/rustudio/target/ios/stage/LaunchScreen.storyboard (in target 'Rustudio' from project 'Rustudio')
+    cd /Users/runner/work/rustudio/rustudio/target/ios/stage
+    /Applications/Xcode_16.4.app/Contents/Developer/usr/bin/ibtool --errors --warnings --notices --module Rustudio --output-partial-info-plist /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/Rustudio.build/Release-iphoneos/Rustudio.build/LaunchScreen-SBPartialInfo.plist --auto-activate-custom-fonts --target-device iphone --target-device ipad --minimum-deployment-target 16.0 --output-format human-readable-text /Users/runner/work/rustudio/rustudio/target/ios/stage/LaunchScreen.storyboard --compilation-directory /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/Rustudio.build/Release-iphoneos/Rustudio.build
+
+CompileAssetCatalogVariant thinned /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Products/Release-iphoneos/Rustudio.app /Users/runner/work/rustudio/rustudio/target/ios/stage/Assets.xcassets (in target 'Rustudio' from project 'Rustudio')
+    cd /Users/runner/work/rustudio/rustudio/target/ios/stage
+    /Applications/Xcode_16.4.app/Contents/Developer/usr/bin/actool /Users/runner/work/rustudio/rustudio/target/ios/stage/Assets.xcassets --compile /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/Rustudio.build/Release-iphoneos/Rustudio.build/assetcatalog_output/thinned --output-format human-readable-text --notices --warnings --export-dependency-info /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/Rustudio.build/Release-iphoneos/Rustudio.build/assetcatalog_dependencies_thinned --output-partial-info-plist /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/Rustudio.build/Release-iphoneos/Rustudio.build/assetcatalog_generated_info.plist_thinned --app-icon AppIcon --compress-pngs --enable-on-demand-resources YES --development-region en --target-device iphone --target-device ipad --minimum-deployment-target 16.0 --platform iphoneos
+/* com.apple.actool.compilation-results */
+/Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/Rustudio.build/Release-iphoneos/Rustudio.build/assetcatalog_generated_info.plist_thinned
+/Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/Rustudio.build/Release-iphoneos/Rustudio.build/assetcatalog_output/thinned/AppIcon60x60@2x.png
+/Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/Rustudio.build/Release-iphoneos/Rustudio.build/assetcatalog_output/thinned/AppIcon76x76@2x~ipad.png
+/Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/Rustudio.build/Release-iphoneos/Rustudio.build/assetcatalog_output/thinned/Assets.car
+
+
+SwiftDriver Rustudio normal arm64 com.apple.xcode.tools.swift.compiler (in target 'Rustudio' from project 'Rustudio')
+    cd /Users/runner/work/rustudio/rustudio/target/ios/stage
+    builtin-SwiftDriver -- /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name Rustudio -O -whole-module-optimization -enforce-exclusivity\=checked @/Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/Rustudio.build/Release-iphoneos/Rustudio.build/Objects-normal/arm64/Rustudio.SwiftFileList -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.5.sdk -target arm64-apple-ios16.0 -g -module-cache-path /Users/runner/work/rustudio/rustudio/target/ios/derived/ModuleCache.noindex -Xfrontend -serialize-debugging-options -swift-version 5 -I /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Products/Release-iphoneos -F /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Products/Release-iphoneos -c -num-threads 4 -Xcc -ivfsstatcache -Xcc /Users/runner/work/rustudio/rustudio/target/ios/derived/SDKStatCaches.noindex/iphoneos18.5-22F76-a529daf784b3616c7c04a36aeb7f5c05.sdkstatcache -output-file-map /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/Rustudio.build/Release-iphoneos/Rustudio.build/Objects-normal/arm64/Rustudio-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/Rustudio.build/Release-iphoneos/Rustudio.build/Objects-normal/arm64/Rustudio.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/rustudio/rustudio/target/ios/derived/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/Rustudio.build/Release-iphoneos/Rustudio.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/Rustudio.build/Release-iphoneos/Rustudio.build/Objects-normal/arm64/Rustudio_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/Rustudio.build/Release-iphoneos/Rustudio.build/Rustudio-generated-files.hmap -Xcc -I/Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/Rustudio.build/Release-iphoneos/Rustudio.build/Rustudio-own-target-headers.hmap -Xcc -I/Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/Rustudio.build/Release-iphoneos/Rustudio.build/Rustudio-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/Rustudio.build/Release-iphoneos/Rustudio.build/Rustudio-project-headers.hmap -Xcc -I/Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Products/Release-iphoneos/include -Xcc -I/Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/Rustudio.build/Release-iphoneos/Rustudio.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/Rustudio.build/Release-iphoneos/Rustudio.build/DerivedSources/arm64 -Xcc -I/Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/Rustudio.build/Release-iphoneos/Rustudio.build/DerivedSources -emit-objc-header -emit-objc-header-path /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/Rustudio.build/Release-iphoneos/Rustudio.build/Objects-normal/arm64/Rustudio-Swift.h -working-directory /Users/runner/work/rustudio/rustudio/target/ios/stage -no-emit-module-separately-wmo
+
+SwiftCompile normal arm64 Compiling\ IosBridge.swift,\ GeneratedAssetSymbols.swift /Users/runner/work/rustudio/rustudio/target/ios/stage/Sources/IosBridge.swift /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/Rustudio.build/Release-iphoneos/Rustudio.build/DerivedSources/GeneratedAssetSymbols.swift (in target 'Rustudio' from project 'Rustudio')
+
+CompileSwift normal arm64 (in target 'Rustudio' from project 'Rustudio')
+    cd /Users/runner/work/rustudio/rustudio/target/ios/stage
+    
+/Users/runner/work/rustudio/rustudio/target/ios/stage/Sources/IosBridge.swift:726:34: warning: use '#selector' instead of explicitly constructing a 'Selector'
+        class_replaceMethod(cls, Selector(("autocapitalizationType")), noneImp, "q@:")
+                                 ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+                                 #selector(getter: RustudioIosTextInputView.autocapitalizationType)
+/Users/runner/work/rustudio/rustudio/target/ios/stage/Sources/IosBridge.swift:727:34: warning: use '#selector' instead of explicitly constructing a 'Selector'
+        class_replaceMethod(cls, Selector(("autocorrectionType")), noImp, "q@:")
+                                 ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+                                 #selector(getter: RustudioIosTextInputView.autocorrectionType)
+/Users/runner/work/rustudio/rustudio/target/ios/stage/Sources/IosBridge.swift:728:34: warning: use '#selector' instead of explicitly constructing a 'Selector'
+        class_replaceMethod(cls, Selector(("spellCheckingType")), noImp, "q@:")
+                                 ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+                                 #selector(getter: RustudioIosTextInputView.spellCheckingType)
+/Users/runner/work/rustudio/rustudio/target/ios/stage/Sources/IosBridge.swift:729:34: warning: use '#selector' instead of explicitly constructing a 'Selector'
+        class_replaceMethod(cls, Selector(("smartQuotesType")), noImp, "q@:")
+                                 ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+                                 #selector(getter: RustudioIosTextInputView.smartQuotesType)
+/Users/runner/work/rustudio/rustudio/target/ios/stage/Sources/IosBridge.swift:730:34: warning: use '#selector' instead of explicitly constructing a 'Selector'
+        class_replaceMethod(cls, Selector(("smartDashesType")), noImp, "q@:")
+                                 ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+                                 #selector(getter: RustudioIosTextInputView.smartDashesType)
+/Users/runner/work/rustudio/rustudio/target/ios/stage/Sources/IosBridge.swift:731:34: warning: use '#selector' instead of explicitly constructing a 'Selector'
+        class_replaceMethod(cls, Selector(("smartInsertDeleteType")), noImp, "q@:")
+                                 ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+                                 #selector(getter: RustudioIosTextInputView.smartInsertDeleteType)
+/Users/runner/work/rustudio/rustudio/target/ios/stage/Sources/IosBridge.swift:869:23: warning: result of call to 'resignFirstResponder()' is unused
+            inputView.resignFirstResponder()
+                      ^                   ~~
+
+SwiftDriver\ Compilation Rustudio normal arm64 com.apple.xcode.tools.swift.compiler (in target 'Rustudio' from project 'Rustudio')
+    cd /Users/runner/work/rustudio/rustudio/target/ios/stage
+    builtin-Swift-Compilation -- /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name Rustudio -O -whole-module-optimization -enforce-exclusivity\=checked @/Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/Rustudio.build/Release-iphoneos/Rustudio.build/Objects-normal/arm64/Rustudio.SwiftFileList -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.5.sdk -target arm64-apple-ios16.0 -g -module-cache-path /Users/runner/work/rustudio/rustudio/target/ios/derived/ModuleCache.noindex -Xfrontend -serialize-debugging-options -swift-version 5 -I /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Products/Release-iphoneos -F /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Products/Release-iphoneos -c -num-threads 4 -Xcc -ivfsstatcache -Xcc /Users/runner/work/rustudio/rustudio/target/ios/derived/SDKStatCaches.noindex/iphoneos18.5-22F76-a529daf784b3616c7c04a36aeb7f5c05.sdkstatcache -output-file-map /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/Rustudio.build/Release-iphoneos/Rustudio.build/Objects-normal/arm64/Rustudio-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/Rustudio.build/Release-iphoneos/Rustudio.build/Objects-normal/arm64/Rustudio.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/rustudio/rustudio/target/ios/derived/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/Rustudio.build/Release-iphoneos/Rustudio.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/Rustudio.build/Release-iphoneos/Rustudio.build/Objects-normal/arm64/Rustudio_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/Rustudio.build/Release-iphoneos/Rustudio.build/Rustudio-generated-files.hmap -Xcc -I/Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/Rustudio.build/Release-iphoneos/Rustudio.build/Rustudio-own-target-headers.hmap -Xcc -I/Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/Rustudio.build/Release-iphoneos/Rustudio.build/Rustudio-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/Rustudio.build/Release-iphoneos/Rustudio.build/Rustudio-project-headers.hmap -Xcc -I/Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Products/Release-iphoneos/include -Xcc -I/Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/Rustudio.build/Release-iphoneos/Rustudio.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/Rustudio.build/Release-iphoneos/Rustudio.build/DerivedSources/arm64 -Xcc -I/Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/Rustudio.build/Release-iphoneos/Rustudio.build/DerivedSources -emit-objc-header -emit-objc-header-path /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/Rustudio.build/Release-iphoneos/Rustudio.build/Objects-normal/arm64/Rustudio-Swift.h -working-directory /Users/runner/work/rustudio/rustudio/target/ios/stage -no-emit-module-separately-wmo
+
+LinkStoryboards (in target 'Rustudio' from project 'Rustudio')
+    cd /Users/runner/work/rustudio/rustudio/target/ios/stage
+    /Applications/Xcode_16.4.app/Contents/Developer/usr/bin/ibtool --errors --warnings --notices --module Rustudio --target-device iphone --target-device ipad --minimum-deployment-target 16.0 --output-format human-readable-text --link /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Products/Release-iphoneos/Rustudio.app /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/Rustudio.build/Release-iphoneos/Rustudio.build/LaunchScreen.storyboardc
+
+SwiftDriverJobDiscovery normal arm64 Compiling IosBridge.swift, GeneratedAssetSymbols.swift (in target 'Rustudio' from project 'Rustudio')
+
+SwiftDriver\ Compilation\ Requirements Rustudio normal arm64 com.apple.xcode.tools.swift.compiler (in target 'Rustudio' from project 'Rustudio')
+    cd /Users/runner/work/rustudio/rustudio/target/ios/stage
+    builtin-Swift-Compilation-Requirements -- /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name Rustudio -O -whole-module-optimization -enforce-exclusivity\=checked @/Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/Rustudio.build/Release-iphoneos/Rustudio.build/Objects-normal/arm64/Rustudio.SwiftFileList -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.5.sdk -target arm64-apple-ios16.0 -g -module-cache-path /Users/runner/work/rustudio/rustudio/target/ios/derived/ModuleCache.noindex -Xfrontend -serialize-debugging-options -swift-version 5 -I /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Products/Release-iphoneos -F /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Products/Release-iphoneos -c -num-threads 4 -Xcc -ivfsstatcache -Xcc /Users/runner/work/rustudio/rustudio/target/ios/derived/SDKStatCaches.noindex/iphoneos18.5-22F76-a529daf784b3616c7c04a36aeb7f5c05.sdkstatcache -output-file-map /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/Rustudio.build/Release-iphoneos/Rustudio.build/Objects-normal/arm64/Rustudio-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/Rustudio.build/Release-iphoneos/Rustudio.build/Objects-normal/arm64/Rustudio.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/rustudio/rustudio/target/ios/derived/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/Rustudio.build/Release-iphoneos/Rustudio.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/Rustudio.build/Release-iphoneos/Rustudio.build/Objects-normal/arm64/Rustudio_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/Rustudio.build/Release-iphoneos/Rustudio.build/Rustudio-generated-files.hmap -Xcc -I/Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/Rustudio.build/Release-iphoneos/Rustudio.build/Rustudio-own-target-headers.hmap -Xcc -I/Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/Rustudio.build/Release-iphoneos/Rustudio.build/Rustudio-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/Rustudio.build/Release-iphoneos/Rustudio.build/Rustudio-project-headers.hmap -Xcc -I/Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Products/Release-iphoneos/include -Xcc -I/Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/Rustudio.build/Release-iphoneos/Rustudio.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/Rustudio.build/Release-iphoneos/Rustudio.build/DerivedSources/arm64 -Xcc -I/Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/Rustudio.build/Release-iphoneos/Rustudio.build/DerivedSources -emit-objc-header -emit-objc-header-path /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/Rustudio.build/Release-iphoneos/Rustudio.build/Objects-normal/arm64/Rustudio-Swift.h -working-directory /Users/runner/work/rustudio/rustudio/target/ios/stage -no-emit-module-separately-wmo
+
+SwiftMergeGeneratedHeaders /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/Rustudio.build/Release-iphoneos/Rustudio.build/DerivedSources/Rustudio-Swift.h /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/Rustudio.build/Release-iphoneos/Rustudio.build/Objects-normal/arm64/Rustudio-Swift.h (in target 'Rustudio' from project 'Rustudio')
+    cd /Users/runner/work/rustudio/rustudio/target/ios/stage
+    builtin-swiftHeaderTool -arch arm64 /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/Rustudio.build/Release-iphoneos/Rustudio.build/Objects-normal/arm64/Rustudio-Swift.h -o /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/Rustudio.build/Release-iphoneos/Rustudio.build/DerivedSources/Rustudio-Swift.h
+
+Copy /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Products/Release-iphoneos/Rustudio.swiftmodule/arm64-apple-ios.swiftdoc /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/Rustudio.build/Release-iphoneos/Rustudio.build/Objects-normal/arm64/Rustudio.swiftdoc (in target 'Rustudio' from project 'Rustudio')
+    cd /Users/runner/work/rustudio/rustudio/target/ios/stage
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/Rustudio.build/Release-iphoneos/Rustudio.build/Objects-normal/arm64/Rustudio.swiftdoc /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Products/Release-iphoneos/Rustudio.swiftmodule/arm64-apple-ios.swiftdoc
+
+Copy /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Products/Release-iphoneos/Rustudio.swiftmodule/arm64-apple-ios.swiftmodule /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/Rustudio.build/Release-iphoneos/Rustudio.build/Objects-normal/arm64/Rustudio.swiftmodule (in target 'Rustudio' from project 'Rustudio')
+    cd /Users/runner/work/rustudio/rustudio/target/ios/stage
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/Rustudio.build/Release-iphoneos/Rustudio.build/Objects-normal/arm64/Rustudio.swiftmodule /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Products/Release-iphoneos/Rustudio.swiftmodule/arm64-apple-ios.swiftmodule
+
+Copy /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Products/Release-iphoneos/Rustudio.swiftmodule/arm64-apple-ios.abi.json /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/Rustudio.build/Release-iphoneos/Rustudio.build/Objects-normal/arm64/Rustudio.abi.json (in target 'Rustudio' from project 'Rustudio')
+    cd /Users/runner/work/rustudio/rustudio/target/ios/stage
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/Rustudio.build/Release-iphoneos/Rustudio.build/Objects-normal/arm64/Rustudio.abi.json /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Products/Release-iphoneos/Rustudio.swiftmodule/arm64-apple-ios.abi.json
+
+Copy /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Products/Release-iphoneos/Rustudio.swiftmodule/Project/arm64-apple-ios.swiftsourceinfo /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/Rustudio.build/Release-iphoneos/Rustudio.build/Objects-normal/arm64/Rustudio.swiftsourceinfo (in target 'Rustudio' from project 'Rustudio')
+    cd /Users/runner/work/rustudio/rustudio/target/ios/stage
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/Rustudio.build/Release-iphoneos/Rustudio.build/Objects-normal/arm64/Rustudio.swiftsourceinfo /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Products/Release-iphoneos/Rustudio.swiftmodule/Project/arm64-apple-ios.swiftsourceinfo
+
+ScanDependencies /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/Rustudio.build/Release-iphoneos/Rustudio.build/Objects-normal/arm64/main.o /Users/runner/work/rustudio/rustudio/target/ios/stage/Sources/main.m normal arm64 objective-c com.apple.compilers.llvm.clang.1_0.compiler (in target 'Rustudio' from project 'Rustudio')
+    cd /Users/runner/work/rustudio/rustudio/target/ios/stage
+    
+    Using response file: /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/Rustudio.build/Release-iphoneos/Rustudio.build/Objects-normal/arm64/e6072d4f65d7061329687fe24e3d63a7-common-args.resp
+    
+    builtin-ScanDependencies -o /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/Rustudio.build/Release-iphoneos/Rustudio.build/Objects-normal/arm64/main.o.scan -- /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -x objective-c -ivfsstatcache /Users/runner/work/rustudio/rustudio/target/ios/derived/SDKStatCaches.noindex/iphoneos18.5-22F76-a529daf784b3616c7c04a36aeb7f5c05.sdkstatcache -fmessage-length\=0 -fdiagnostics-show-note-include-stack -fmacro-backtrace-limit\=0 -fno-color-diagnostics -fmodules-prune-interval\=86400 -fmodules-prune-after\=345600 -fbuild-session-file\=/Users/runner/work/rustudio/rustudio/target/ios/derived/ModuleCache.noindex/Session.modulevalidation -fmodules-validate-once-per-build-session -Wnon-modular-include-in-framework-module -Werror\=non-modular-include-in-framework-module -Wno-trigraphs -Wno-missing-field-initializers -Wno-missing-prototypes -Werror\=return-type -Wdocumentation -Wunreachable-code -Wquoted-include-in-framework-header -Wno-implicit-atomic-properties -Werror\=deprecated-objc-isa-usage -Wno-objc-interface-ivars -Werror\=objc-root-class -Wno-arc-repeated-use-of-weak -Wimplicit-retain-self -Wduplicate-method-match -Wno-missing-braces -Wparentheses -Wswitch -Wunused-function -Wno-unused-label -Wno-unused-parameter -Wunused-variable -Wunused-value -Wempty-body -Wuninitialized -Wconditional-uninitialized -Wno-unknown-pragmas -Wno-shadow -Wno-four-char-constants -Wno-conversion -Wconstant-conversion -Wint-conversion -Wbool-conversion -Wenum-conversion -Wno-float-conversion -Wnon-literal-null-conversion -Wobjc-literal-conversion -Wshorten-64-to-32 -Wpointer-sign -Wno-newline-eof -Wno-selector -Wno-strict-selector-match -Wundeclared-selector -Wdeprecated-implementations -Wno-implicit-fallthrough -fstrict-aliasing -Wprotocol -Wdeprecated-declarations -Wno-sign-conversion -Winfinite-recursion -Wcomma -Wblock-capture-autoreleasing -Wstrict-prototypes -Wno-semicolon-before-method-body -Wunguarded-availability @/Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/Rustudio.build/Release-iphoneos/Rustudio.build/Objects-normal/arm64/e6072d4f65d7061329687fe24e3d63a7-common-args.resp -MMD -MT dependencies -MF /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/Rustudio.build/Release-iphoneos/Rustudio.build/Objects-normal/arm64/main.d --serialize-diagnostics /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/Rustudio.build/Release-iphoneos/Rustudio.build/Objects-normal/arm64/main.dia -c /Users/runner/work/rustudio/rustudio/target/ios/stage/Sources/main.m -o /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/Rustudio.build/Release-iphoneos/Rustudio.build/Objects-normal/arm64/main.o
+
+PrecompileModule /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/ExplicitPrecompiledModules/_Builtin_stdbool-71P5636ZHH2LXDMWMYKZZ0LHI.scan
+    cd /Users/runner/work/rustudio/rustudio/target/ios/stage
+    builtin-precompileModule /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/ExplicitPrecompiledModules/_Builtin_stdbool-71P5636ZHH2LXDMWMYKZZ0LHI.scan
+
+PrecompileModule /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/ExplicitPrecompiledModules/_Builtin_stddef-RPXR47GASR49YNYIBRA8IUL6.scan
+    cd /Users/runner/work/rustudio/rustudio/target/ios/stage
+    builtin-precompileModule /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/ExplicitPrecompiledModules/_Builtin_stddef-RPXR47GASR49YNYIBRA8IUL6.scan
+
+PrecompileModule /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/ExplicitPrecompiledModules/TargetConditionals-9SJJXUJWDJ94BBSHHO0OMAOUT.scan
+    cd /Users/runner/work/rustudio/rustudio/target/ios/stage
+    builtin-precompileModule /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/ExplicitPrecompiledModules/TargetConditionals-9SJJXUJWDJ94BBSHHO0OMAOUT.scan
+
+PrecompileModule /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/ExplicitPrecompiledModules/_float-5Y2EOWYKJSOSWAEXUXF9GRT7O.scan
+    cd /Users/runner/work/rustudio/rustudio/target/ios/stage
+    builtin-precompileModule /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/ExplicitPrecompiledModules/_float-5Y2EOWYKJSOSWAEXUXF9GRT7O.scan
+
+PrecompileModule /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/ExplicitPrecompiledModules/_Builtin_stdarg-3WD188B380QLZTP1XUTUM1FPZ.scan
+    cd /Users/runner/work/rustudio/rustudio/target/ios/stage
+    builtin-precompileModule /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/ExplicitPrecompiledModules/_Builtin_stdarg-3WD188B380QLZTP1XUTUM1FPZ.scan
+
+PrecompileModule /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/ExplicitPrecompiledModules/_fenv-44WGIGZBAHMZN99XJFZ6B8OFD.scan
+    cd /Users/runner/work/rustudio/rustudio/target/ios/stage
+    builtin-precompileModule /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/ExplicitPrecompiledModules/_fenv-44WGIGZBAHMZN99XJFZ6B8OFD.scan
+
+PrecompileModule /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/ExplicitPrecompiledModules/_Builtin_iso646-3RV694ZWVMO4ZJ3VK5TZJ4Z43.scan
+    cd /Users/runner/work/rustudio/rustudio/target/ios/stage
+    builtin-precompileModule /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/ExplicitPrecompiledModules/_Builtin_iso646-3RV694ZWVMO4ZJ3VK5TZJ4Z43.scan
+
+PrecompileModule /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/ExplicitPrecompiledModules/ptrcheck-8PIT9VQLR1DBQ7NBSOOHQ6OKN.scan
+    cd /Users/runner/work/rustudio/rustudio/target/ios/stage
+    builtin-precompileModule /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/ExplicitPrecompiledModules/ptrcheck-8PIT9VQLR1DBQ7NBSOOHQ6OKN.scan
+
+PrecompileModule /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/ExplicitPrecompiledModules/os_availability_internal-318253M75QCT8C57WRNM3D44D.scan
+    cd /Users/runner/work/rustudio/rustudio/target/ios/stage
+    builtin-precompileModule /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/ExplicitPrecompiledModules/os_availability_internal-318253M75QCT8C57WRNM3D44D.scan
+
+PrecompileModule /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/ExplicitPrecompiledModules/_Builtin_float-7MBLA8XI4KSK1WQJFNAAJPIEM.scan
+    cd /Users/runner/work/rustudio/rustudio/target/ios/stage
+    builtin-precompileModule /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/ExplicitPrecompiledModules/_Builtin_float-7MBLA8XI4KSK1WQJFNAAJPIEM.scan
+
+PrecompileModule /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/ExplicitPrecompiledModules/ptrauth-TJMQ6IMRDT9LTPQXNDINASJX.scan
+    cd /Users/runner/work/rustudio/rustudio/target/ios/stage
+    builtin-precompileModule /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/ExplicitPrecompiledModules/ptrauth-TJMQ6IMRDT9LTPQXNDINASJX.scan
+
+PrecompileModule /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/ExplicitPrecompiledModules/os_availability-64IZTH5WXG5N74KIGE899W4SO.scan
+    cd /Users/runner/work/rustudio/rustudio/target/ios/stage
+    builtin-precompileModule /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/ExplicitPrecompiledModules/os_availability-64IZTH5WXG5N74KIGE899W4SO.scan
+
+PrecompileModule /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/ExplicitPrecompiledModules/AvailabilityMacros-7L0QNWQNGWD7TX2CZCIBS6SFL.scan
+    cd /Users/runner/work/rustudio/rustudio/target/ios/stage
+    builtin-precompileModule /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/ExplicitPrecompiledModules/AvailabilityMacros-7L0QNWQNGWD7TX2CZCIBS6SFL.scan
+
+PrecompileModule /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/ExplicitPrecompiledModules/DarwinFoundation-BAY0CO99AI5LRJFR7O6WX4BWX.scan
+    cd /Users/runner/work/rustudio/rustudio/target/ios/stage
+    builtin-precompileModule /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/ExplicitPrecompiledModules/DarwinFoundation-BAY0CO99AI5LRJFR7O6WX4BWX.scan
+
+PrecompileModule /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/ExplicitPrecompiledModules/_assert-2WDAXKI8403DDPK4Y7ECRM3HJ.scan
+    cd /Users/runner/work/rustudio/rustudio/target/ios/stage
+    builtin-precompileModule /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/ExplicitPrecompiledModules/_assert-2WDAXKI8403DDPK4Y7ECRM3HJ.scan
+
+PrecompileModule /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/ExplicitPrecompiledModules/_limits-5VYNODZADOQ6YO74TBOZLI7T8.scan
+    cd /Users/runner/work/rustudio/rustudio/target/ios/stage
+    builtin-precompileModule /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/ExplicitPrecompiledModules/_limits-5VYNODZADOQ6YO74TBOZLI7T8.scan
+
+PrecompileModule /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/ExplicitPrecompiledModules/uuid-4P61H274GH5RPUGKNBSI8DIHY.scan
+    cd /Users/runner/work/rustudio/rustudio/target/ios/stage
+    builtin-precompileModule /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/ExplicitPrecompiledModules/uuid-4P61H274GH5RPUGKNBSI8DIHY.scan
+
+PrecompileModule /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/ExplicitPrecompiledModules/_stdint-3UOEUDQIYC04ZZSKMWS9S4B7V.scan
+    cd /Users/runner/work/rustudio/rustudio/target/ios/stage
+    builtin-precompileModule /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/ExplicitPrecompiledModules/_stdint-3UOEUDQIYC04ZZSKMWS9S4B7V.scan
+
+PrecompileModule /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/ExplicitPrecompiledModules/_setjmp-2XWYA6QIPXLELONCJPTLUNRQA.scan
+    cd /Users/runner/work/rustudio/rustudio/target/ios/stage
+    builtin-precompileModule /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/ExplicitPrecompiledModules/_setjmp-2XWYA6QIPXLELONCJPTLUNRQA.scan
+
+PrecompileModule /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/ExplicitPrecompiledModules/_errno-33OV4D7ZCUZW6CAZIS0DCYQOS.scan
+    cd /Users/runner/work/rustudio/rustudio/target/ios/stage
+    builtin-precompileModule /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/ExplicitPrecompiledModules/_errno-33OV4D7ZCUZW6CAZIS0DCYQOS.scan
+
+PrecompileModule /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/ExplicitPrecompiledModules/_sys_select-56WTNWRSD4L4YBK0FIKCRIOEO.scan
+    cd /Users/runner/work/rustudio/rustudio/target/ios/stage
+    builtin-precompileModule /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/ExplicitPrecompiledModules/_sys_select-56WTNWRSD4L4YBK0FIKCRIOEO.scan
+
+PrecompileModule /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/ExplicitPrecompiledModules/runetype-1FMCKALH08I7IH5L005KQNWID.scan
+    cd /Users/runner/work/rustudio/rustudio/target/ios/stage
+    builtin-precompileModule /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/ExplicitPrecompiledModules/runetype-1FMCKALH08I7IH5L005KQNWID.scan
+
+PrecompileModule /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/ExplicitPrecompiledModules/sys_time-1CQRJT29S6UGGZXLSJ6Y5B16X.scan
+    cd /Users/runner/work/rustudio/rustudio/target/ios/stage
+    builtin-precompileModule /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/ExplicitPrecompiledModules/sys_time-1CQRJT29S6UGGZXLSJ6Y5B16X.scan
+
+PrecompileModule /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/ExplicitPrecompiledModules/_math-9HULIN9SXIUTZLZQOF0S4JF0.scan
+    cd /Users/runner/work/rustudio/rustudio/target/ios/stage
+    builtin-precompileModule /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/ExplicitPrecompiledModules/_math-9HULIN9SXIUTZLZQOF0S4JF0.scan
+
+PrecompileModule /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/ExplicitPrecompiledModules/_Builtin_stdint-1QMEDE60WHW0H3P3SH82Q1BTZ.scan
+    cd /Users/runner/work/rustudio/rustudio/target/ios/stage
+    builtin-precompileModule /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/ExplicitPrecompiledModules/_Builtin_stdint-1QMEDE60WHW0H3P3SH82Q1BTZ.scan
+
+PrecompileModule /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/ExplicitPrecompiledModules/mach-84E8M84RIO5FUMQ9NWGLLX8PK.scan
+    cd /Users/runner/work/rustudio/rustudio/target/ios/stage
+    builtin-precompileModule /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/ExplicitPrecompiledModules/mach-84E8M84RIO5FUMQ9NWGLLX8PK.scan
+
+PrecompileModule /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/ExplicitPrecompiledModules/_ctype-C69JIUENQ4DC912KB20F4DY0Z.scan
+    cd /Users/runner/work/rustudio/rustudio/target/ios/stage
+    builtin-precompileModule /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/ExplicitPrecompiledModules/_ctype-C69JIUENQ4DC912KB20F4DY0Z.scan
+
+PrecompileModule /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/ExplicitPrecompiledModules/alloca-BQW6ED65IF3BZPFWSMVQUC223.scan
+    cd /Users/runner/work/rustudio/rustudio/target/ios/stage
+    builtin-precompileModule /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/ExplicitPrecompiledModules/alloca-BQW6ED65IF3BZPFWSMVQUC223.scan
+
+PrecompileModule /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/ExplicitPrecompiledModules/_Builtin_limits-CZ7S1YFDTPZFC140VP57LDI77.scan
+    cd /Users/runner/work/rustudio/rustudio/target/ios/stage
+    builtin-precompileModule /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/ExplicitPrecompiledModules/_Builtin_limits-CZ7S1YFDTPZFC140VP57LDI77.scan
+
+PrecompileModule /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/ExplicitPrecompiledModules/_strings-DCBQRJ4MVYGXJW1EKQG64HK2R.scan
+    cd /Users/runner/work/rustudio/rustudio/target/ios/stage
+    builtin-precompileModule /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/ExplicitPrecompiledModules/_strings-DCBQRJ4MVYGXJW1EKQG64HK2R.scan
+
+PrecompileModule /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/ExplicitPrecompiledModules/__wctype-4FTWEGYBOD1XRIZNKFG8VWMC0.scan
+    cd /Users/runner/work/rustudio/rustudio/target/ios/stage
+    builtin-precompileModule /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/ExplicitPrecompiledModules/__wctype-4FTWEGYBOD1XRIZNKFG8VWMC0.scan
+
+PrecompileModule /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/ExplicitPrecompiledModules/_complex-CCTYAC0WGMSKJF4UCDG636VBQ.scan
+    cd /Users/runner/work/rustudio/rustudio/target/ios/stage
+    builtin-precompileModule /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/ExplicitPrecompiledModules/_complex-CCTYAC0WGMSKJF4UCDG636VBQ.scan
+
+PrecompileModule /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/ExplicitPrecompiledModules/_Builtin_stdatomic-7YJFV1GMSCNB4IHJRRN0FZYB8.scan
+    cd /Users/runner/work/rustudio/rustudio/target/ios/stage
+    builtin-precompileModule /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/ExplicitPrecompiledModules/_Builtin_stdatomic-7YJFV1GMSCNB4IHJRRN0FZYB8.scan
+
+PrecompileModule /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/ExplicitPrecompiledModules/_inttypes-D1RYYRXCXRC0LYTRIPXZJPGX3.scan
+    cd /Users/runner/work/rustudio/rustudio/target/ios/stage
+    builtin-precompileModule /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/ExplicitPrecompiledModules/_inttypes-D1RYYRXCXRC0LYTRIPXZJPGX3.scan
+
+PrecompileModule /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/ExplicitPrecompiledModules/_locale-5FK7HV7P405WF9CUV22DFEE2Z.scan
+    cd /Users/runner/work/rustudio/rustudio/target/ios/stage
+    builtin-precompileModule /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/ExplicitPrecompiledModules/_locale-5FK7HV7P405WF9CUV22DFEE2Z.scan
+
+PrecompileModule /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/ExplicitPrecompiledModules/_useconds_t-84RRMOT6U4WWNG2676DLFEGIB.scan
+    cd /Users/runner/work/rustudio/rustudio/target/ios/stage
+    builtin-precompileModule /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/ExplicitPrecompiledModules/_useconds_t-84RRMOT6U4WWNG2676DLFEGIB.scan
+
+PrecompileModule /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/ExplicitPrecompiledModules/_tgmath-8ZIRLX6ZFSE84J0AYF72VPQE2.scan
+    cd /Users/runner/work/rustudio/rustudio/target/ios/stage
+    builtin-precompileModule /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/ExplicitPrecompiledModules/_tgmath-8ZIRLX6ZFSE84J0AYF72VPQE2.scan
+
+PrecompileModule /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/ExplicitPrecompiledModules/_Builtin_inttypes-14C18O67H3RDKIPODUOIDQHTI.scan
+    cd /Users/runner/work/rustudio/rustudio/target/ios/stage
+    builtin-precompileModule /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/ExplicitPrecompiledModules/_Builtin_inttypes-14C18O67H3RDKIPODUOIDQHTI.scan
+
+PrecompileModule /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/ExplicitPrecompiledModules/xlocale-C57CNB3XFM4JIBMGQSP294W25.scan
+    cd /Users/runner/work/rustudio/rustudio/target/ios/stage
+    builtin-precompileModule /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/ExplicitPrecompiledModules/xlocale-C57CNB3XFM4JIBMGQSP294W25.scan
+
+PrecompileModule /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/ExplicitPrecompiledModules/_wctype-C0NH3LKRURSKUMMQYNQ0LSR9K.scan
+    cd /Users/runner/work/rustudio/rustudio/target/ios/stage
+    builtin-precompileModule /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/ExplicitPrecompiledModules/_wctype-C0NH3LKRURSKUMMQYNQ0LSR9K.scan
+
+PrecompileModule /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/ExplicitPrecompiledModules/netinet_in-D72JS9IE8QR80UAZ93XOPAFYI.scan
+    cd /Users/runner/work/rustudio/rustudio/target/ios/stage
+    builtin-precompileModule /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/ExplicitPrecompiledModules/netinet_in-D72JS9IE8QR80UAZ93XOPAFYI.scan
+
+PrecompileModule /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/ExplicitPrecompiledModules/sys_types-DE0SRH63AI4EWVXE0WTM83SUS.scan
+    cd /Users/runner/work/rustudio/rustudio/target/ios/stage
+    builtin-precompileModule /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/ExplicitPrecompiledModules/sys_types-DE0SRH63AI4EWVXE0WTM83SUS.scan
+
+PrecompileModule /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/ExplicitPrecompiledModules/_Builtin_tgmath-457MKLLG9DDT4P95G9CTWCTHS.scan
+    cd /Users/runner/work/rustudio/rustudio/target/ios/stage
+    builtin-precompileModule /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/ExplicitPrecompiledModules/_Builtin_tgmath-457MKLLG9DDT4P95G9CTWCTHS.scan
+
+PrecompileModule /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/ExplicitPrecompiledModules/_stdio-5AT0NTPYWVI787F5PTTJSF6TN.scan
+    cd /Users/runner/work/rustudio/rustudio/target/ios/stage
+    builtin-precompileModule /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/ExplicitPrecompiledModules/_stdio-5AT0NTPYWVI787F5PTTJSF6TN.scan
+
+PrecompileModule /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/ExplicitPrecompiledModules/sys_resource-24TOTNPJ9JVRPXB53VEHZOCA6.scan
+    cd /Users/runner/work/rustudio/rustudio/target/ios/stage
+    builtin-precompileModule /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/ExplicitPrecompiledModules/sys_resource-24TOTNPJ9JVRPXB53VEHZOCA6.scan
+
+PrecompileModule /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/ExplicitPrecompiledModules/_time-7RLN6G24NHPYNYG0VDW0384IN.scan
+    cd /Users/runner/work/rustudio/rustudio/target/ios/stage
+    builtin-precompileModule /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/ExplicitPrecompiledModules/_time-7RLN6G24NHPYNYG0VDW0384IN.scan
+
+PrecompileModule /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/ExplicitPrecompiledModules/_signal-2HTBWHIMZGTL7R0OGT9AEHS5Q.scan
+    cd /Users/runner/work/rustudio/rustudio/target/ios/stage
+    builtin-precompileModule /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/ExplicitPrecompiledModules/_signal-2HTBWHIMZGTL7R0OGT9AEHS5Q.scan
+
+PrecompileModule /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/ExplicitPrecompiledModules/_string-6S3XVPAH13GIGD6WNAF7RZDRN.scan
+    cd /Users/runner/work/rustudio/rustudio/target/ios/stage
+    builtin-precompileModule /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/ExplicitPrecompiledModules/_string-6S3XVPAH13GIGD6WNAF7RZDRN.scan
+
+PrecompileModule /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/ExplicitPrecompiledModules/nl_types-NOYJZVZNUTVUBA8A41CLT44Z.scan
+    cd /Users/runner/work/rustudio/rustudio/target/ios/stage
+    builtin-precompileModule /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/ExplicitPrecompiledModules/nl_types-NOYJZVZNUTVUBA8A41CLT44Z.scan
+
+PrecompileModule /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/ExplicitPrecompiledModules/_wchar-EEU8KWQKK8V94ILGS3QV6RUQH.scan
+    cd /Users/runner/work/rustudio/rustudio/target/ios/stage
+    builtin-precompileModule /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/ExplicitPrecompiledModules/_wchar-EEU8KWQKK8V94ILGS3QV6RUQH.scan
+
+PrecompileModule /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/ExplicitPrecompiledModules/gethostuuid-9G0TSEONIT52RT3O1M7RH3DX5.scan
+    cd /Users/runner/work/rustudio/rustudio/target/ios/stage
+    builtin-precompileModule /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/ExplicitPrecompiledModules/gethostuuid-9G0TSEONIT52RT3O1M7RH3DX5.scan
+
+PrecompileModule /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/ExplicitPrecompiledModules/sys_select-1MX2THBTOHN2U8H4029MGEHSC.scan
+    cd /Users/runner/work/rustudio/rustudio/target/ios/stage
+    builtin-precompileModule /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/ExplicitPrecompiledModules/sys_select-1MX2THBTOHN2U8H4029MGEHSC.scan
+
+PrecompileModule /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/ExplicitPrecompiledModules/pthread-DXVU4YQOOB56CCRLXWWPWUCW1.scan
+    cd /Users/runner/work/rustudio/rustudio/target/ios/stage
+    builtin-precompileModule /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/ExplicitPrecompiledModules/pthread-DXVU4YQOOB56CCRLXWWPWUCW1.scan
+
+PrecompileModule /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/ExplicitPrecompiledModules/sys_wait-8T955P02H57F6Y57EYRCORFR2.scan
+    cd /Users/runner/work/rustudio/rustudio/target/ios/stage
+    builtin-precompileModule /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/ExplicitPrecompiledModules/sys_wait-8T955P02H57F6Y57EYRCORFR2.scan
+
+PrecompileModule /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/ExplicitPrecompiledModules/unistd-C3AS17NVND4OOJF51G0JLFFOD.scan
+    cd /Users/runner/work/rustudio/rustudio/target/ios/stage
+    builtin-precompileModule /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/ExplicitPrecompiledModules/unistd-C3AS17NVND4OOJF51G0JLFFOD.scan
+
+PrecompileModule /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/ExplicitPrecompiledModules/_stdlib-6CHNX9J1SM9EPBDFE8H4TEZR4.scan
+    cd /Users/runner/work/rustudio/rustudio/target/ios/stage
+    builtin-precompileModule /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/ExplicitPrecompiledModules/_stdlib-6CHNX9J1SM9EPBDFE8H4TEZR4.scan
+
+PrecompileModule /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/ExplicitPrecompiledModules/Darwin-34BE0B6QI4JFG1FGZS5TXBB8C.scan
+    cd /Users/runner/work/rustudio/rustudio/target/ios/stage
+    builtin-precompileModule /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/ExplicitPrecompiledModules/Darwin-34BE0B6QI4JFG1FGZS5TXBB8C.scan
+
+PrecompileModule /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/ExplicitPrecompiledModules/ObjectiveC-45G1Q93AIRHUOR7ESZ1NBRUYR.scan
+    cd /Users/runner/work/rustudio/rustudio/target/ios/stage
+    builtin-precompileModule /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/ExplicitPrecompiledModules/ObjectiveC-45G1Q93AIRHUOR7ESZ1NBRUYR.scan
+
+PrecompileModule /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/ExplicitPrecompiledModules/os_object-J9IMT5U74DXETHUXJIRNLGOT.scan
+    cd /Users/runner/work/rustudio/rustudio/target/ios/stage
+    builtin-precompileModule /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/ExplicitPrecompiledModules/os_object-J9IMT5U74DXETHUXJIRNLGOT.scan
+
+PrecompileModule /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/ExplicitPrecompiledModules/os_workgroup-5LCJY6TSPYFIB167MY74JVC68.scan
+    cd /Users/runner/work/rustudio/rustudio/target/ios/stage
+    builtin-precompileModule /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/ExplicitPrecompiledModules/os_workgroup-5LCJY6TSPYFIB167MY74JVC68.scan
+
+PrecompileModule /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/ExplicitPrecompiledModules/Dispatch-3GRP9OMCE2E8DOPADCYIAWYJ6.scan
+    cd /Users/runner/work/rustudio/rustudio/target/ios/stage
+    builtin-precompileModule /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/ExplicitPrecompiledModules/Dispatch-3GRP9OMCE2E8DOPADCYIAWYJ6.scan
+
+PrecompileModule /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/ExplicitPrecompiledModules/CoreFoundation-9CF1BJELP77O9NVYWOQ6KSK33.scan
+    cd /Users/runner/work/rustudio/rustudio/target/ios/stage
+    builtin-precompileModule /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/ExplicitPrecompiledModules/CoreFoundation-9CF1BJELP77O9NVYWOQ6KSK33.scan
+
+PrecompileModule /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/ExplicitPrecompiledModules/XPC-2QYCKZE2C5BL5ALLC40THBJV6.scan
+    cd /Users/runner/work/rustudio/rustudio/target/ios/stage
+    builtin-precompileModule /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/ExplicitPrecompiledModules/XPC-2QYCKZE2C5BL5ALLC40THBJV6.scan
+
+PrecompileModule /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/ExplicitPrecompiledModules/Security-DCFCIV3ZXVTEY4ZSOE64CT0RR.scan
+    cd /Users/runner/work/rustudio/rustudio/target/ios/stage
+    builtin-precompileModule /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/ExplicitPrecompiledModules/Security-DCFCIV3ZXVTEY4ZSOE64CT0RR.scan
+
+PrecompileModule /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/ExplicitPrecompiledModules/CFNetwork-AY6HEYS7KKOM0GDYI9O43ZH1A.scan
+    cd /Users/runner/work/rustudio/rustudio/target/ios/stage
+    builtin-precompileModule /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/ExplicitPrecompiledModules/CFNetwork-AY6HEYS7KKOM0GDYI9O43ZH1A.scan
+
+PrecompileModule /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/ExplicitPrecompiledModules/Foundation-3NWB7LBF300GM9FUS1ORBAVVB.scan
+    cd /Users/runner/work/rustudio/rustudio/target/ios/stage
+    builtin-precompileModule /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/ExplicitPrecompiledModules/Foundation-3NWB7LBF300GM9FUS1ORBAVVB.scan
+
+CompileC /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/Rustudio.build/Release-iphoneos/Rustudio.build/Objects-normal/arm64/main.o /Users/runner/work/rustudio/rustudio/target/ios/stage/Sources/main.m normal arm64 objective-c com.apple.compilers.llvm.clang.1_0.compiler (in target 'Rustudio' from project 'Rustudio')
+    cd /Users/runner/work/rustudio/rustudio/target/ios/stage
+    
+    Using response file: /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/Rustudio.build/Release-iphoneos/Rustudio.build/Objects-normal/arm64/e6072d4f65d7061329687fe24e3d63a7-common-args.resp
+    
+    /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -x objective-c -ivfsstatcache /Users/runner/work/rustudio/rustudio/target/ios/derived/SDKStatCaches.noindex/iphoneos18.5-22F76-a529daf784b3616c7c04a36aeb7f5c05.sdkstatcache -fmessage-length\=0 -fdiagnostics-show-note-include-stack -fmacro-backtrace-limit\=0 -fno-color-diagnostics -fmodules-prune-interval\=86400 -fmodules-prune-after\=345600 -fbuild-session-file\=/Users/runner/work/rustudio/rustudio/target/ios/derived/ModuleCache.noindex/Session.modulevalidation -fmodules-validate-once-per-build-session -Wnon-modular-include-in-framework-module -Werror\=non-modular-include-in-framework-module -Wno-trigraphs -Wno-missing-field-initializers -Wno-missing-prototypes -Werror\=return-type -Wdocumentation -Wunreachable-code -Wquoted-include-in-framework-header -Wno-implicit-atomic-properties -Werror\=deprecated-objc-isa-usage -Wno-objc-interface-ivars -Werror\=objc-root-class -Wno-arc-repeated-use-of-weak -Wimplicit-retain-self -Wduplicate-method-match -Wno-missing-braces -Wparentheses -Wswitch -Wunused-function -Wno-unused-label -Wno-unused-parameter -Wunused-variable -Wunused-value -Wempty-body -Wuninitialized -Wconditional-uninitialized -Wno-unknown-pragmas -Wno-shadow -Wno-four-char-constants -Wno-conversion -Wconstant-conversion -Wint-conversion -Wbool-conversion -Wenum-conversion -Wno-float-conversion -Wnon-literal-null-conversion -Wobjc-literal-conversion -Wshorten-64-to-32 -Wpointer-sign -Wno-newline-eof -Wno-selector -Wno-strict-selector-match -Wundeclared-selector -Wdeprecated-implementations -Wno-implicit-fallthrough -fstrict-aliasing -Wprotocol -Wdeprecated-declarations -Wno-sign-conversion -Winfinite-recursion -Wcomma -Wblock-capture-autoreleasing -Wstrict-prototypes -Wno-semicolon-before-method-body -Wunguarded-availability @/Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/Rustudio.build/Release-iphoneos/Rustudio.build/Objects-normal/arm64/e6072d4f65d7061329687fe24e3d63a7-common-args.resp -MMD -MT dependencies -MF /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/Rustudio.build/Release-iphoneos/Rustudio.build/Objects-normal/arm64/main.d --serialize-diagnostics /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/Rustudio.build/Release-iphoneos/Rustudio.build/Objects-normal/arm64/main.dia -c /Users/runner/work/rustudio/rustudio/target/ios/stage/Sources/main.m -o /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/Rustudio.build/Release-iphoneos/Rustudio.build/Objects-normal/arm64/main.o
+
+Ld /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Products/Release-iphoneos/Rustudio.app/Rustudio normal (in target 'Rustudio' from project 'Rustudio')
+    cd /Users/runner/work/rustudio/rustudio/target/ios/stage
+    /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target arm64-apple-ios16.0 -isysroot /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.5.sdk -Os -L/Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/EagerLinkingTBDs/Release-iphoneos -L/Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Products/Release-iphoneos -L/Users/runner/work/rustudio/rustudio/target/ios/stage/lib -F/Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/EagerLinkingTBDs/Release-iphoneos -F/Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Products/Release-iphoneos -filelist /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/Rustudio.build/Release-iphoneos/Rustudio.build/Objects-normal/arm64/Rustudio.LinkFileList -Xlinker -rpath -Xlinker @executable_path/Frameworks -dead_strip -Xlinker -object_path_lto -Xlinker /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/Rustudio.build/Release-iphoneos/Rustudio.build/Objects-normal/arm64/Rustudio_lto.o -Xlinker -dependency_info -Xlinker /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/Rustudio.build/Release-iphoneos/Rustudio.build/Objects-normal/arm64/Rustudio_dependency_info.dat -fobjc-arc -fobjc-link-runtime -L/Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos -L/usr/lib/swift -Xlinker -add_ast_path -Xlinker /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/Rustudio.build/Release-iphoneos/Rustudio.build/Objects-normal/arm64/Rustudio.swiftmodule -lrustudio_ios -lc++ -lz -framework AVFoundation -framework AudioToolbox -framework CFNetwork -framework CoreAudio -framework CoreFoundation -framework CoreGraphics -framework CoreHaptics -framework CoreText -framework Foundation -framework GameController -framework IOSurface -framework Metal -framework QuartzCore -framework Security -framework SystemConfiguration -framework UIKit -framework UniformTypeIdentifiers -o /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Products/Release-iphoneos/Rustudio.app/Rustudio
+
+LinkAssetCatalog /Users/runner/work/rustudio/rustudio/target/ios/stage/Assets.xcassets (in target 'Rustudio' from project 'Rustudio')
+    cd /Users/runner/work/rustudio/rustudio/target/ios/stage
+    builtin-linkAssetCatalog --thinned /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/Rustudio.build/Release-iphoneos/Rustudio.build/assetcatalog_output/thinned --thinned-dependencies /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/Rustudio.build/Release-iphoneos/Rustudio.build/assetcatalog_dependencies_thinned --thinned-info-plist-content /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/Rustudio.build/Release-iphoneos/Rustudio.build/assetcatalog_generated_info.plist_thinned --unthinned /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/Rustudio.build/Release-iphoneos/Rustudio.build/assetcatalog_output/unthinned --unthinned-dependencies /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/Rustudio.build/Release-iphoneos/Rustudio.build/assetcatalog_dependencies_unthinned --unthinned-info-plist-content /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/Rustudio.build/Release-iphoneos/Rustudio.build/assetcatalog_generated_info.plist_unthinned --output /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Products/Release-iphoneos/Rustudio.app --plist-output /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/Rustudio.build/Release-iphoneos/Rustudio.build/assetcatalog_generated_info.plist
+note: Emplaced /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Products/Release-iphoneos/Rustudio.app/Assets.car (in target 'Rustudio' from project 'Rustudio')
+note: Emplaced /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Products/Release-iphoneos/Rustudio.app/AppIcon76x76@2x~ipad.png (in target 'Rustudio' from project 'Rustudio')
+note: Emplaced /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Products/Release-iphoneos/Rustudio.app/AppIcon60x60@2x.png (in target 'Rustudio' from project 'Rustudio')
+
+ProcessInfoPlistFile /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Products/Release-iphoneos/Rustudio.app/Info.plist /Users/runner/work/rustudio/rustudio/target/ios/stage/Info.plist (in target 'Rustudio' from project 'Rustudio')
+    cd /Users/runner/work/rustudio/rustudio/target/ios/stage
+    builtin-infoPlistUtility /Users/runner/work/rustudio/rustudio/target/ios/stage/Info.plist -producttype com.apple.product-type.application -genpkginfo /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Products/Release-iphoneos/Rustudio.app/PkgInfo -expandbuildsettings -format binary -platform iphoneos -additionalcontentfile /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/Rustudio.build/Release-iphoneos/Rustudio.build/LaunchScreen-SBPartialInfo.plist -additionalcontentfile /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/Rustudio.build/Release-iphoneos/Rustudio.build/assetcatalog_generated_info.plist -requiredArchitecture arm64 -o /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Products/Release-iphoneos/Rustudio.app/Info.plist
+
+ExtractAppIntentsMetadata (in target 'Rustudio' from project 'Rustudio')
+    cd /Users/runner/work/rustudio/rustudio/target/ios/stage
+    /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsmetadataprocessor --toolchain-dir /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain --module-name Rustudio --sdk-root /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.5.sdk --xcode-version 16F6 --platform-family iOS --deployment-target 16.0 --bundle-identifier io.github.rippelz.rustudio --output /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Products/Release-iphoneos/Rustudio.app --target-triple arm64-apple-ios16.0 --binary-file /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Products/Release-iphoneos/Rustudio.app/Rustudio --dependency-file /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/Rustudio.build/Release-iphoneos/Rustudio.build/Objects-normal/arm64/Rustudio_dependency_info.dat --stringsdata-file /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/Rustudio.build/Release-iphoneos/Rustudio.build/Objects-normal/arm64/ExtractedAppShortcutsMetadata.stringsdata --source-file-list /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/Rustudio.build/Release-iphoneos/Rustudio.build/Objects-normal/arm64/Rustudio.SwiftFileList --metadata-file-list /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/Rustudio.build/Release-iphoneos/Rustudio.build/Rustudio.DependencyMetadataFileList --static-metadata-file-list /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/Rustudio.build/Release-iphoneos/Rustudio.build/Rustudio.DependencyStaticMetadataFileList --swift-const-vals-list /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/Rustudio.build/Release-iphoneos/Rustudio.build/Objects-normal/arm64/Rustudio.SwiftConstValuesFileList --compile-time-extraction --deployment-aware-processing --validate-assistant-intents --no-app-shortcuts-localization
+2026-12-09 23:36:34.135 appintentsmetadataprocessor[30406:85756] Starting appintentsmetadataprocessor export
+2026-12-09 23:36:34.150 appintentsmetadataprocessor[30406:85756] warning: Metadata extraction skipped. No AppIntents.framework dependency found.
+
+CopySwiftLibs /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Products/Release-iphoneos/Rustudio.app (in target 'Rustudio' from project 'Rustudio')
+    cd /Users/runner/work/rustudio/rustudio/target/ios/stage
+    builtin-swiftStdLibTool --copy --verbose --scan-executable /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Products/Release-iphoneos/Rustudio.app/Rustudio --scan-folder /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Products/Release-iphoneos/Rustudio.app/Frameworks --scan-folder /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Products/Release-iphoneos/Rustudio.app/PlugIns --scan-folder /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Products/Release-iphoneos/Rustudio.app/SystemExtensions --scan-folder /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Products/Release-iphoneos/Rustudio.app/Extensions --scan-folder /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.5.sdk/System/Library/Frameworks/AVFoundation.framework --scan-folder /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.5.sdk/System/Library/Frameworks/AudioToolbox.framework --scan-folder /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.5.sdk/System/Library/Frameworks/CFNetwork.framework --scan-folder /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.5.sdk/System/Library/Frameworks/CoreAudio.framework --scan-folder /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.5.sdk/System/Library/Frameworks/CoreFoundation.framework --scan-folder /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.5.sdk/System/Library/Frameworks/CoreGraphics.framework --scan-folder /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.5.sdk/System/Library/Frameworks/CoreHaptics.framework --scan-folder /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.5.sdk/System/Library/Frameworks/CoreText.framework --scan-folder /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.5.sdk/System/Library/Frameworks/Foundation.framework --scan-folder /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.5.sdk/System/Library/Frameworks/GameController.framework --scan-folder /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.5.sdk/System/Library/Frameworks/IOSurface.framework --scan-folder /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.5.sdk/System/Library/Frameworks/Metal.framework --scan-folder /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.5.sdk/System/Library/Frameworks/QuartzCore.framework --scan-folder /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.5.sdk/System/Library/Frameworks/Security.framework --scan-folder /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.5.sdk/System/Library/Frameworks/SystemConfiguration.framework --scan-folder /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.5.sdk/System/Library/Frameworks/UIKit.framework --scan-folder /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.5.sdk/System/Library/Frameworks/UniformTypeIdentifiers.framework --platform iphoneos --toolchain /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain --destination /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Products/Release-iphoneos/Rustudio.app/Frameworks --strip-bitcode --strip-bitcode-tool /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/bitcode_strip --emit-dependency-info /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/Rustudio.build/Release-iphoneos/Rustudio.build/SwiftStdLibToolInputDependencies.dep --filter-for-swift-os
+Ignoring --strip-bitcode because --sign was not passed
+
+GenerateDSYMFile /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Products/Release-iphoneos/Rustudio.app.dSYM /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Products/Release-iphoneos/Rustudio.app/Rustudio (in target 'Rustudio' from project 'Rustudio')
+    cd /Users/runner/work/rustudio/rustudio/target/ios/stage
+    /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/dsymutil /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Products/Release-iphoneos/Rustudio.app/Rustudio -o /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Products/Release-iphoneos/Rustudio.app.dSYM
+
+AppIntentsSSUTraining (in target 'Rustudio' from project 'Rustudio')
+    cd /Users/runner/work/rustudio/rustudio/target/ios/stage
+    /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsnltrainingprocessor --infoplist-path /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Products/Release-iphoneos/Rustudio.app/Info.plist --temp-dir-path /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/Rustudio.build/Release-iphoneos/Rustudio.build/ssu --bundle-id io.github.rippelz.rustudio --product-path /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Products/Release-iphoneos/Rustudio.app --extracted-metadata-path /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Products/Release-iphoneos/Rustudio.app/Metadata.appintents --metadata-file-list /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Intermediates.noindex/Rustudio.build/Release-iphoneos/Rustudio.build/Rustudio.DependencyMetadataFileList --archive-ssu-assets
+2026-12-09 23:36:34.414 appintentsnltrainingprocessor[30413:85770] Parsing options for appintentsnltrainingprocessor
+2026-12-09 23:36:34.417 appintentsnltrainingprocessor[30413:85770] No AppShortcuts found - Skipping.
+
+RegisterExecutionPolicyException /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Products/Release-iphoneos/Rustudio.app (in target 'Rustudio' from project 'Rustudio')
+    cd /Users/runner/work/rustudio/rustudio/target/ios/stage
+    builtin-RegisterExecutionPolicyException /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Products/Release-iphoneos/Rustudio.app
+
+Validate /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Products/Release-iphoneos/Rustudio.app (in target 'Rustudio' from project 'Rustudio')
+    cd /Users/runner/work/rustudio/rustudio/target/ios/stage
+    builtin-validationUtility /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Products/Release-iphoneos/Rustudio.app -infoplist-subpath Info.plist
+
+Touch /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Products/Release-iphoneos/Rustudio.app (in target 'Rustudio' from project 'Rustudio')
+    cd /Users/runner/work/rustudio/rustudio/target/ios/stage
+    /usr/bin/touch -c /Users/runner/work/rustudio/rustudio/target/ios/derived/Build/Products/Release-iphoneos/Rustudio.app
+
+note: Disabling previews because SWIFT_VERSION is set and SWIFT_OPTIMIZATION_LEVEL=-O, expected -Onone (in target 'Rustudio' from project 'Rustudio')
+** BUILD SUCCEEDED **
+
+/Users/runner/work/rustudio/rustudio/target/ios/rustudio-0.10.2-ios.ipa
