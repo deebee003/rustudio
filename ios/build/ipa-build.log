@@ -45,8 +45,8 @@ ExecuteExternalTool /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/X
 
 ExecuteExternalTool /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld -version_details
 
-Build description signature: 57a9f03c5fed4fe0db9ea897e2ef16df
-Build description path: /Users/runner/work/rustudio/rustudio/ios/build/XCBuildData/57a9f03c5fed4fe0db9ea897e2ef16df.xcbuilddata
+Build description signature: e02b4299630554b14d87e1cb5cce33eb
+Build description path: /Users/runner/work/rustudio/rustudio/ios/build/XCBuildData/e02b4299630554b14d87e1cb5cce33eb.xcbuilddata
 CreateBuildDirectory /Users/runner/work/rustudio/rustudio/ios/build
     cd /Users/runner/work/rustudio/rustudio/ios/Rustudio.xcodeproj
     builtin-create-build-directory /Users/runner/work/rustudio/rustudio/ios/build
@@ -170,9 +170,9 @@ CompileSwift normal arm64 (in target 'Rustudio' from project 'Rustudio')
 LinkAssetCatalog /Users/runner/work/rustudio/rustudio/ios/Resources/Assets.xcassets (in target 'Rustudio' from project 'Rustudio')
     cd /Users/runner/work/rustudio/rustudio/ios
     builtin-linkAssetCatalog --thinned /Users/runner/work/rustudio/rustudio/ios/build/Rustudio.build/Release-iphoneos/Rustudio.build/assetcatalog_output/thinned --thinned-dependencies /Users/runner/work/rustudio/rustudio/ios/build/Rustudio.build/Release-iphoneos/Rustudio.build/assetcatalog_dependencies_thinned --thinned-info-plist-content /Users/runner/work/rustudio/rustudio/ios/build/Rustudio.build/Release-iphoneos/Rustudio.build/assetcatalog_generated_info.plist_thinned --unthinned /Users/runner/work/rustudio/rustudio/ios/build/Rustudio.build/Release-iphoneos/Rustudio.build/assetcatalog_output/unthinned --unthinned-dependencies /Users/runner/work/rustudio/rustudio/ios/build/Rustudio.build/Release-iphoneos/Rustudio.build/assetcatalog_dependencies_unthinned --unthinned-info-plist-content /Users/runner/work/rustudio/rustudio/ios/build/Rustudio.build/Release-iphoneos/Rustudio.build/assetcatalog_generated_info.plist_unthinned --output /Users/runner/work/rustudio/rustudio/target/ios/Build/Products/Release-iphoneos/Rustudio.app --plist-output /Users/runner/work/rustudio/rustudio/ios/build/Rustudio.build/Release-iphoneos/Rustudio.build/assetcatalog_generated_info.plist
+note: Emplaced /Users/runner/work/rustudio/rustudio/target/ios/Build/Products/Release-iphoneos/Rustudio.app/AppIcon76x76@2x~ipad.png (in target 'Rustudio' from project 'Rustudio')
 note: Emplaced /Users/runner/work/rustudio/rustudio/target/ios/Build/Products/Release-iphoneos/Rustudio.app/AppIcon60x60@2x.png (in target 'Rustudio' from project 'Rustudio')
 note: Emplaced /Users/runner/work/rustudio/rustudio/target/ios/Build/Products/Release-iphoneos/Rustudio.app/Assets.car (in target 'Rustudio' from project 'Rustudio')
-note: Emplaced /Users/runner/work/rustudio/rustudio/target/ios/Build/Products/Release-iphoneos/Rustudio.app/AppIcon76x76@2x~ipad.png (in target 'Rustudio' from project 'Rustudio')
 
 ProcessInfoPlistFile /Users/runner/work/rustudio/rustudio/target/ios/Build/Products/Release-iphoneos/Rustudio.app/Info.plist /Users/runner/work/rustudio/rustudio/ios/Info.plist (in target 'Rustudio' from project 'Rustudio')
     cd /Users/runner/work/rustudio/rustudio/ios
@@ -188,10 +188,6 @@ SwiftMergeGeneratedHeaders /Users/runner/work/rustudio/rustudio/ios/build/Rustud
     cd /Users/runner/work/rustudio/rustudio/ios
     builtin-swiftHeaderTool -arch arm64 /Users/runner/work/rustudio/rustudio/ios/build/Rustudio.build/Release-iphoneos/Rustudio.build/Objects-normal/arm64/Rustudio-Swift.h -o /Users/runner/work/rustudio/rustudio/ios/build/Rustudio.build/Release-iphoneos/Rustudio.build/DerivedSources/Rustudio-Swift.h
 
-Copy /Users/runner/work/rustudio/rustudio/target/ios/Build/Products/Release-iphoneos/Rustudio.swiftmodule/arm64-apple-ios.swiftmodule /Users/runner/work/rustudio/rustudio/ios/build/Rustudio.build/Release-iphoneos/Rustudio.build/Objects-normal/arm64/Rustudio.swiftmodule (in target 'Rustudio' from project 'Rustudio')
-    cd /Users/runner/work/rustudio/rustudio/ios
-    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/rustudio/rustudio/ios/build/Rustudio.build/Release-iphoneos/Rustudio.build/Objects-normal/arm64/Rustudio.swiftmodule /Users/runner/work/rustudio/rustudio/target/ios/Build/Products/Release-iphoneos/Rustudio.swiftmodule/arm64-apple-ios.swiftmodule
-
 Copy /Users/runner/work/rustudio/rustudio/target/ios/Build/Products/Release-iphoneos/Rustudio.swiftmodule/arm64-apple-ios.swiftdoc /Users/runner/work/rustudio/rustudio/ios/build/Rustudio.build/Release-iphoneos/Rustudio.build/Objects-normal/arm64/Rustudio.swiftdoc (in target 'Rustudio' from project 'Rustudio')
     cd /Users/runner/work/rustudio/rustudio/ios
     builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/rustudio/rustudio/ios/build/Rustudio.build/Release-iphoneos/Rustudio.build/Objects-normal/arm64/Rustudio.swiftdoc /Users/runner/work/rustudio/rustudio/target/ios/Build/Products/Release-iphoneos/Rustudio.swiftmodule/arm64-apple-ios.swiftdoc
@@ -199,6 +195,10 @@ Copy /Users/runner/work/rustudio/rustudio/target/ios/Build/Products/Release-ipho
 Copy /Users/runner/work/rustudio/rustudio/target/ios/Build/Products/Release-iphoneos/Rustudio.swiftmodule/arm64-apple-ios.abi.json /Users/runner/work/rustudio/rustudio/ios/build/Rustudio.build/Release-iphoneos/Rustudio.build/Objects-normal/arm64/Rustudio.abi.json (in target 'Rustudio' from project 'Rustudio')
     cd /Users/runner/work/rustudio/rustudio/ios
     builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/rustudio/rustudio/ios/build/Rustudio.build/Release-iphoneos/Rustudio.build/Objects-normal/arm64/Rustudio.abi.json /Users/runner/work/rustudio/rustudio/target/ios/Build/Products/Release-iphoneos/Rustudio.swiftmodule/arm64-apple-ios.abi.json
+
+Copy /Users/runner/work/rustudio/rustudio/target/ios/Build/Products/Release-iphoneos/Rustudio.swiftmodule/arm64-apple-ios.swiftmodule /Users/runner/work/rustudio/rustudio/ios/build/Rustudio.build/Release-iphoneos/Rustudio.build/Objects-normal/arm64/Rustudio.swiftmodule (in target 'Rustudio' from project 'Rustudio')
+    cd /Users/runner/work/rustudio/rustudio/ios
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/rustudio/rustudio/ios/build/Rustudio.build/Release-iphoneos/Rustudio.build/Objects-normal/arm64/Rustudio.swiftmodule /Users/runner/work/rustudio/rustudio/target/ios/Build/Products/Release-iphoneos/Rustudio.swiftmodule/arm64-apple-ios.swiftmodule
 
 Copy /Users/runner/work/rustudio/rustudio/target/ios/Build/Products/Release-iphoneos/Rustudio.swiftmodule/Project/arm64-apple-ios.swiftsourceinfo /Users/runner/work/rustudio/rustudio/ios/build/Rustudio.build/Release-iphoneos/Rustudio.build/Objects-normal/arm64/Rustudio.swiftsourceinfo (in target 'Rustudio' from project 'Rustudio')
     cd /Users/runner/work/rustudio/rustudio/ios
@@ -216,8 +216,8 @@ Ignoring --strip-bitcode because --sign was not passed
 ExtractAppIntentsMetadata (in target 'Rustudio' from project 'Rustudio')
     cd /Users/runner/work/rustudio/rustudio/ios
     /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsmetadataprocessor --toolchain-dir /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain --module-name Rustudio --sdk-root /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.5.sdk --xcode-version 16F6 --platform-family iOS --deployment-target 16.0 --bundle-identifier org.rustudio.web --output /Users/runner/work/rustudio/rustudio/target/ios/Build/Products/Release-iphoneos/Rustudio.app --target-triple arm64-apple-ios16.0 --binary-file /Users/runner/work/rustudio/rustudio/target/ios/Build/Products/Release-iphoneos/Rustudio.app/Rustudio --dependency-file /Users/runner/work/rustudio/rustudio/ios/build/Rustudio.build/Release-iphoneos/Rustudio.build/Objects-normal/arm64/Rustudio_dependency_info.dat --stringsdata-file /Users/runner/work/rustudio/rustudio/ios/build/Rustudio.build/Release-iphoneos/Rustudio.build/Objects-normal/arm64/ExtractedAppShortcutsMetadata.stringsdata --source-file-list /Users/runner/work/rustudio/rustudio/ios/build/Rustudio.build/Release-iphoneos/Rustudio.build/Objects-normal/arm64/Rustudio.SwiftFileList --metadata-file-list /Users/runner/work/rustudio/rustudio/ios/build/Rustudio.build/Release-iphoneos/Rustudio.build/Rustudio.DependencyMetadataFileList --static-metadata-file-list /Users/runner/work/rustudio/rustudio/ios/build/Rustudio.build/Release-iphoneos/Rustudio.build/Rustudio.DependencyStaticMetadataFileList --swift-const-vals-list /Users/runner/work/rustudio/rustudio/ios/build/Rustudio.build/Release-iphoneos/Rustudio.build/Objects-normal/arm64/Rustudio.SwiftConstValuesFileList --compile-time-extraction --deployment-aware-processing --validate-assistant-intents --no-app-shortcuts-localization
-2026-12-09 14:29:06.983 appintentsmetadataprocessor[4996:17827] Starting appintentsmetadataprocessor export
-2026-12-09 14:29:06.995 appintentsmetadataprocessor[4996:17827] warning: Metadata extraction skipped. No AppIntents.framework dependency found.
+2026-12-09 21:21:50.962 appintentsmetadataprocessor[3743:15237] Starting appintentsmetadataprocessor export
+2026-12-09 21:21:50.969 appintentsmetadataprocessor[3743:15237] warning: Metadata extraction skipped. No AppIntents.framework dependency found.
 
 GenerateDSYMFile /Users/runner/work/rustudio/rustudio/target/ios/Build/Products/Release-iphoneos/Rustudio.app.dSYM /Users/runner/work/rustudio/rustudio/target/ios/Build/Products/Release-iphoneos/Rustudio.app/Rustudio (in target 'Rustudio' from project 'Rustudio')
     cd /Users/runner/work/rustudio/rustudio/ios
@@ -226,8 +226,8 @@ GenerateDSYMFile /Users/runner/work/rustudio/rustudio/target/ios/Build/Products/
 AppIntentsSSUTraining (in target 'Rustudio' from project 'Rustudio')
     cd /Users/runner/work/rustudio/rustudio/ios
     /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsnltrainingprocessor --infoplist-path /Users/runner/work/rustudio/rustudio/target/ios/Build/Products/Release-iphoneos/Rustudio.app/Info.plist --temp-dir-path /Users/runner/work/rustudio/rustudio/ios/build/Rustudio.build/Release-iphoneos/Rustudio.build/ssu --bundle-id org.rustudio.web --product-path /Users/runner/work/rustudio/rustudio/target/ios/Build/Products/Release-iphoneos/Rustudio.app --extracted-metadata-path /Users/runner/work/rustudio/rustudio/target/ios/Build/Products/Release-iphoneos/Rustudio.app/Metadata.appintents --metadata-file-list /Users/runner/work/rustudio/rustudio/ios/build/Rustudio.build/Release-iphoneos/Rustudio.build/Rustudio.DependencyMetadataFileList --archive-ssu-assets
-2026-12-09 14:29:07.063 appintentsnltrainingprocessor[5005:17843] Parsing options for appintentsnltrainingprocessor
-2026-12-09 14:29:07.065 appintentsnltrainingprocessor[5005:17843] No AppShortcuts found - Skipping.
+2026-12-09 21:21:51.027 appintentsnltrainingprocessor[3745:15239] Parsing options for appintentsnltrainingprocessor
+2026-12-09 21:21:51.028 appintentsnltrainingprocessor[3745:15239] No AppShortcuts found - Skipping.
 
 RegisterExecutionPolicyException /Users/runner/work/rustudio/rustudio/target/ios/Build/Products/Release-iphoneos/Rustudio.app (in target 'Rustudio' from project 'Rustudio')
     cd /Users/runner/work/rustudio/rustudio/ios

@@ -1,2 +1,2 @@
-local server ok on 127.0.0.1:49172
-./ios/test-local-server.sh: line 10:  3568 Terminated: 15          "$TMP/server" "$TMP/web" "$TMP/staging" "$PREFERRED_PORT" > "$TMP/server.log" 2>&1
+local server ok on 127.0.0.1:49173
+./ios/test-local-server.sh: line 10:  3281 Terminated: 15          "$TMP/server" "$TMP/web" "$TMP/staging" "$PREFERRED_PORT" > "$TMP/server.log" 2>&1
