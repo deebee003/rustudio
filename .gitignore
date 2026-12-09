@@ -3,6 +3,10 @@ dist/
 
 # iOS wrapper: XcodeGen output
 ios/Rustudio.xcodeproj/
+# Xcode build output; keep only the published IPA and its log
+ios/build/*
+!ios/build/ipa-build.log
+!ios/build/*.ipa
 shots/
 __pycache__/
 web/studio-boot.pack.gz

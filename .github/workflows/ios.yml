@@ -3,7 +3,6 @@ name: iOS IPA
 on:
   workflow_dispatch:
   push:
-    branches: ['freebuff/**']
     tags: ['v*']
 
 permissions:
@@ -36,7 +35,8 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git checkout -B "$GITHUB_REF_NAME"
-          git add -f ios/build
+          git add -f ios/build/ipa-build.log
+          git add -f ios/build/*.ipa 2>/dev/null || true
           if git diff --cached --quiet; then
             echo "nothing to publish"
             exit 0
