@@ -734,22 +734,61 @@ pub fn load_mobile_layout() -> rustudio_core::mobile_layout::MobileLayoutConfig 
     }
 }
 
+#[cfg(target_arch = "wasm32")]
+fn call_js_bool(win: &web_sys::Window, name: &str) -> Option<bool> {
+    let fn_val = js_sys::Reflect::get(win, &name.into()).ok()?;
+    let func = wasm_bindgen::JsCast::dyn_into::<js_sys::Function>(fn_val).ok()?;
+    func.call0(&wasm_bindgen::JsValue::NULL).ok()?.as_bool()
+}
+
 /// Detects whether the current browser is a touch-primary phone/tablet with no
 /// fine mouse pointer (ignores `?mobile=0` UI layout overrides).
+///
+/// On iPadOS and other tablets a connected mouse, trackpad or hardware
+/// keyboard sets `__rswIndirectInput` in the page. From then on this returns
+/// `false`, so the editor uses mouse-sized rows, hover tooltips and desktop
+/// shortcuts. `__rswIsMobile` stays true, so the memory and DPR limits stay
+/// conservative, and phones keep their touch UI.
 pub fn is_touch_browser() -> bool {
     #[cfg(target_arch = "wasm32")]
     {
+        static BASE: AtomicU8 = AtomicU8::new(0); // 0=unknown, 1=false, 2=true
         if let Some(win) = web_sys::window() {
-            if let Ok(fn_val) = js_sys::Reflect::get(&win, &"__rswIsMobile".into()) {
-                if let Ok(func) = wasm_bindgen::JsCast::dyn_into::<js_sys::Function>(fn_val) {
-                    if let Ok(v) = func.call0(&wasm_bindgen::JsValue::NULL) {
-                        return v.as_bool().unwrap_or(false);
-                    }
+            let base = match BASE.load(Ordering::Relaxed) {
+                1 => false,
+                2 => true,
+                _ => {
+                    let b = call_js_bool(&win, "__rswIsTouchPrimary")
+                        .or_else(|| call_js_bool(&win, "__rswIsMobile"))
+                        .unwrap_or(false);
+                    BASE.store(if b { 2 } else { 1 }, Ordering::Relaxed);
+                    b
                 }
+            };
+            if !base {
+                return false;
             }
+            // The page keeps phones touch-primary and flips tablets to
+            // desktop UI when a mouse, trackpad or hardware keyboard appears.
+            return call_js_bool(&win, "__rswIsTouchPrimary").unwrap_or(base);
         }
     }
     false
+}
+
+/// Re-reads the browser input mode once per frame. A mouse, trackpad or
+/// hardware keyboard on iPadOS flips the editor from touch-sized UI to
+/// desktop UI without a restart.
+pub fn refresh_touch_device() {
+    #[cfg(target_arch = "wasm32")]
+    {
+        static LAST: AtomicU8 = AtomicU8::new(0); // 0=unknown, 1=false, 2=true
+        let touch = is_touch_browser();
+        let next = if touch { 2 } else { 1 };
+        if LAST.swap(next, Ordering::Relaxed) != next {
+            rustudio_core::rustudio_settings::set_touch_device(touch);
+        }
+    }
 }
 
 /// Detects whether the current browser should default to Mobile UI (a touch

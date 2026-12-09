@@ -55,7 +55,10 @@ website; Team Create still has no WebSocket relay. `.rbxl`/`.rbxlx` and
 The server uses `LocalWebServer.stablePort` (8088). WebKit keys storage by
 origin, so do not use a random port: a new port loses the Studio asset cache,
 signed-in accounts and settings. If 8088 is busy, fail with a clear error
-instead of silently switching ports. The
+instead of silently switching ports. An external keyboard, mouse or trackpad
+on iPad is supported: the web view is the first responder, the canvas takes
+DOM focus on launch and when the app becomes active, and the page switches the
+editor from touch-sized UI to desktop UI when it sees indirect input. The
 `.github/workflows/ios.yml` workflow builds the site on Ubuntu and the
 unsigned `.ipa` on a macOS runner. It cannot run on Linux.
 

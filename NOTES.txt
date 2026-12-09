@@ -130,3 +130,22 @@ TASK 5 (2026-12-09): keep Studio assets and accounts on the iPad.
 - NOT device-tested: no iPad here. Persistence across launches, sign-in and
   asset reuse remain unverified on device.
 - Temporary freebuff/** push trigger removed again.
+
+TASK 6 (2026-12-09): external keyboard, mouse and trackpad on iPad.
+- web/index.html: __rswIndirectInput / __rswIsTouchPrimary. A mouse pointer,
+  wheel, hardware modifier/special key or physical key code marks indirect
+  input. Tablets then use desktop-sized UI; phones keep touch UI. The canvas
+  has tabindex=0 and is focused on load, window focus, pageshow, visibility
+  and pointerup (not while a text field is focused). Tab stays in the app.
+- src/android_bridge.rs: is_touch_browser() reads __rswIsTouchPrimary (cached
+  base) and refresh_touch_device() updates rustudio_settings::touch_device()
+  once per frame from raw_input_hook. This hides the touch fly pad and uses
+  mouse-sized rows, hover tooltips and desktop shortcuts without a restart.
+- RustudioViewController: WKUserScript sets window.__rswNativeApp; the web
+  view becomes first responder on viewDidAppear, didFinish, app activation,
+  picker completion and alert dismissal; the canvas gets DOM focus. Cmd+N/W/T
+  are prevented in the app so Studio's New/Close/New Tab shortcuts reach egui.
+- Pointer Lock: if it is unavailable or fails, the system pointer stays
+  visible so a mouse can still reach menus.
+- Checks: inline script parses with node; git diff --check clean. No Rust
+  toolchain here, so CI is the compile check. Not device-tested.

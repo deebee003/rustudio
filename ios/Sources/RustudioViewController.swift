@@ -43,6 +43,15 @@ final class RustudioViewController: UIViewController, WKNavigationDelegate, WKUI
         configuration.mediaTypesRequiringUserActionForPlayback = []
         configuration.preferences.javaScriptCanOpenWindowsAutomatically = true
         configuration.defaultWebpagePreferences.allowsContentJavaScript = true
+        // Tells the page it is the iOS app: there is no browser tab or window
+        // to open, so Cmd+N / Cmd+W / Cmd+T belong to Studio's shortcuts.
+        configuration.userContentController.addUserScript(
+            WKUserScript(
+                source: "window.__rswNativeApp = true;",
+                injectionTime: .atDocumentStart,
+                forMainFrameOnly: true
+            )
+        )
 
         bridge.controller = self
         configuration.userContentController.add(bridge, name: "rustudioSave")
@@ -65,6 +74,9 @@ final class RustudioViewController: UIViewController, WKNavigationDelegate, WKUI
         let scrollView = webView.scrollView
         scrollView.backgroundColor = background
         scrollView.bounces = false
+        // Keep the page fixed. WebKit 16 still dispatches wheel events to the
+        // page with scrolling disabled, so a mouse wheel and trackpad scroll
+        // reach egui.
         scrollView.isScrollEnabled = false
         scrollView.delaysContentTouches = false
         scrollView.contentInsetAdjustmentBehavior = .never
@@ -79,12 +91,43 @@ final class RustudioViewController: UIViewController, WKNavigationDelegate, WKUI
         ])
 
         self.webView = webView
+        NotificationCenter.default.addObserver(
+            self,
+            selector: #selector(applicationDidBecomeActive),
+            name: UIApplication.didBecomeActiveNotification,
+            object: nil
+        )
         startBundledWeb(webView)
+    }
+
+    deinit {
+        NotificationCenter.default.removeObserver(self)
     }
 
     override var prefersStatusBarHidden: Bool { true }
 
     override var prefersHomeIndicatorAutoHidden: Bool { true }
+
+    override func viewDidAppear(_ animated: Bool) {
+        super.viewDidAppear(animated)
+        focusWebInput()
+    }
+
+    @objc private func applicationDidBecomeActive() {
+        focusWebInput()
+    }
+
+    /// Makes the web view the first responder so a hardware keyboard reaches
+    /// the page, and gives the canvas DOM focus so eframe accepts key events.
+    /// A connected mouse or trackpad then uses the page's pointer events.
+    private func focusWebInput() {
+        guard webView != nil else { return }
+        _ = webView.becomeFirstResponder()
+        webView.evaluateJavaScript(
+            "window.__rswFocusCanvas && window.__rswFocusCanvas();",
+            completionHandler: nil
+        )
+    }
 
     private func startBundledWeb(_ webView: WKWebView) {
         guard let root = Bundle.main.url(forResource: "web", withExtension: nil) else {
@@ -233,7 +276,9 @@ final class RustudioViewController: UIViewController, WKNavigationDelegate, WKUI
     private func showMessage(_ text: String) {
         guard presentedViewController == nil else { return }
         let alert = UIAlertController(title: "Rustudio", message: text, preferredStyle: .alert)
-        alert.addAction(UIAlertAction(title: "OK", style: .default))
+        alert.addAction(UIAlertAction(title: "OK", style: .default) { [weak self] _ in
+            self?.focusWebInput()
+        })
         present(alert, animated: true)
     }
 
@@ -241,6 +286,7 @@ final class RustudioViewController: UIViewController, WKNavigationDelegate, WKUI
         _ controller: UIDocumentPickerViewController,
         didPickDocumentsAt urls: [URL]
     ) {
+        focusWebInput()
         guard controller === openPicker else { return }
         openPicker = nil
         guard let url = urls.first else { return }
@@ -251,6 +297,7 @@ final class RustudioViewController: UIViewController, WKNavigationDelegate, WKUI
         if controller === openPicker {
             openPicker = nil
         }
+        focusWebInput()
     }
 
     // MARK: - Navigation
@@ -262,6 +309,7 @@ final class RustudioViewController: UIViewController, WKNavigationDelegate, WKUI
     func webView(_ webView: WKWebView, didFinish navigation: WKNavigation!) {
         retries = 0
         pageReady = true
+        focusWebInput()
         deliverPendingOpenIfReady()
     }
 

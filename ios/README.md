@@ -15,6 +15,17 @@ Open and Save use the iOS Files app. The app declares `.rbxl`/`.rbxlx` and
 `.rbxm`/`.rbxmx` document types, and `application(_:open:options:)` opens a
 place sent from Files or another app.
 
+## Keyboard and mouse
+
+An external keyboard, mouse or trackpad works on iPad. The app makes the web
+view the first responder and focuses the canvas on launch and when the app
+becomes active again, so hardware key events reach the editor. Pointer events,
+hover, right-click, the wheel and trackpad scrolling use the normal web APIs.
+The page detects indirect input and switches the editor from touch-sized rows
+to desktop rows; a phone keeps its touch UI. If iPadOS does not provide
+Pointer Lock, the system pointer stays visible so the mouse can still reach
+menus.
+
 ## Build
 
 Needs macOS with Xcode 15 or newer and XcodeGen, plus the website build
@@ -80,4 +91,6 @@ proxy.
   device can install it.
 - The app is still a thin wrapper around the web build. Apple may reject it
   from the App Store under guideline 4.2. Sideloading is not affected.
+- External keyboard, mouse and trackpad support is implemented but not tested
+  on a physical iPad here.
 - No iOS build runs on Linux; it needs the Apple SDK and `xcodebuild`.

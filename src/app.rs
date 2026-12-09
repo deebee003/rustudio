@@ -4491,6 +4491,9 @@ impl eframe::App for RustudioApp {
         }
     }
     fn raw_input_hook(&mut self, ctx: &egui::Context, raw: &mut egui::RawInput) {
+        // A mouse, trackpad or hardware keyboard on iPadOS switches the editor
+        // from touch-sized UI to desktop UI without a restart.
+        crate::android_bridge::refresh_touch_device();
         // Firefox / LibreWolf with `privacy.resistFingerprinting` spoofs
         // `window.devicePixelRatio` (typically 2.0) while ResizeObserver's
         // `devicePixelContentBoxSize` sizes the canvas in real physical pixels.

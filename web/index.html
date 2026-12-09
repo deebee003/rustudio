@@ -414,10 +414,17 @@
       let justLocked = false;
 
       const getCanvas = () => document.getElementById("rustudio_canvas");
+      const lockActive = () => {
+        const cv = getCanvas();
+        return !!(cv && document.pointerLockElement === cv);
+      };
       const applyCursor = () => {
         const cv = getCanvas();
         if (!cv) return;
-        cv.style.cursor = cursorVisible ? "" : "none";
+        // Hide the cursor only while Pointer Lock is actually active. If the
+        // browser has no Pointer Lock (iPadOS WKWebView) or the request
+        // failed, keep the system pointer visible so a mouse can reach menus.
+        cv.style.cursor = (cursorVisible || (wantLock && !lockActive())) ? "" : "none";
       };
       const tryRequestLock = () => {
         if (!wantLock) return;
@@ -445,6 +452,7 @@
 
       window.__rswSetPointerLock = (on) => {
         wantLock = !!on;
+        applyCursor();
         if (wantLock) {
           tryRequestLock();
         } else {
@@ -473,6 +481,7 @@
         justLocked = !!(cv && document.pointerLockElement === cv);
         applyCursor();
       });
+      document.addEventListener("pointerlockerror", applyCursor);
       // Capture phase is required: eframe installs a bubble-phase `mousemove`
       // listener on `document` that calls `event.stopPropagation()`, which
       // would otherwise prevent a bubble-phase `window` listener from ever
@@ -2205,6 +2214,109 @@
       return false;
     };
 
+    // External keyboard, mouse and trackpad on iPadOS. iPadOS keeps reporting
+    // a coarse pointer and maxTouchPoints > 1 with a Magic Keyboard or
+    // trackpad attached, so __rswIsMobile() stays true: the memory and DPR
+    // limits must stay conservative. This separate flag switches the editor
+    // from touch-sized UI to mouse-sized UI as soon as indirect input is seen.
+    (() => {
+      let indirect = false;
+      window.__rswIndirectInput = false;
+      const mark = () => {
+        if (indirect) return;
+        indirect = true;
+        window.__rswIndirectInput = true;
+      };
+      window.__rswHasIndirectInput = () => indirect;
+      const mobile = typeof window.__rswIsMobile === "function" && window.__rswIsMobile();
+      const ua = navigator.userAgent || "";
+      const sw = (window.screen && screen.width) || 0;
+      const sh = (window.screen && screen.height) || 0;
+      const tablet = /iPad/i.test(ua)
+        || (/Macintosh/i.test(ua) && (navigator.maxTouchPoints || 0) > 1)
+        || (/Android/i.test(ua) && !/Mobile/i.test(ua))
+        || Math.min(sw, sh) >= 600;
+      // Phones keep their touch-sized UI even with a Bluetooth keyboard; a
+      // tablet with indirect input gets the desktop mouse/keyboard UI.
+      window.__rswIsTouchPrimary = () => mobile && !(indirect && tablet);
+
+      const isMousePointer = (e) => !!e && e.pointerType === "mouse";
+      window.addEventListener("pointermove", (e) => {
+        if (isMousePointer(e)) mark();
+      }, { capture: true, passive: true });
+      window.addEventListener("pointerdown", (e) => {
+        if (isMousePointer(e)) mark();
+      }, { capture: true, passive: true });
+      // A touch screen cannot produce a wheel event; a mouse wheel or a
+      // two-finger trackpad scroll can.
+      window.addEventListener("wheel", mark, { capture: true, passive: true });
+      window.addEventListener("keydown", (e) => {
+        // The on-screen keyboard has no modifier keys and no Escape, Tab,
+        // arrow, Delete or function keys. Any of those means a real keyboard.
+        if (e.metaKey || e.ctrlKey || e.altKey) {
+          mark();
+          return;
+        }
+        const k = e.key || "";
+        // A hardware keyboard reports a physical `code`; the iPad on-screen
+        // keyboard usually leaves it empty. `isComposing` and 229 mean an IME
+        // owns the key, so they are not a hardware keyboard signal. Ignore
+        // text fields here: the on-screen keyboard only types into those.
+        const t = e.target;
+        const inTextField = !!t && (t.tagName === "INPUT" || t.tagName === "TEXTAREA" || t.tagName === "SELECT" || t.isContentEditable);
+        if (!inTextField && !e.isComposing && e.keyCode !== 229 && e.code && e.code !== "Unidentified") {
+          mark();
+          return;
+        }
+        if (!inTextField && /^(Shift|Control|Alt|Meta|CapsLock|Escape|Tab|ArrowUp|ArrowDown|ArrowLeft|ArrowRight|Home|End|PageUp|PageDown|Delete|Insert|F([1-9]|1[0-2]))$/.test(k)) {
+          mark();
+        }
+      }, { capture: true });
+
+      // eframe ignores keyboard events unless the canvas has focus. Focus it
+      // on load and when the page becomes active again (for example after the
+      // native Files picker), but never steal focus from a text field.
+      const focusCanvas = () => {
+        const cv = document.getElementById("rustudio_canvas");
+        if (!cv) return;
+        const ae = document.activeElement;
+        // Keep focus in a text field (eframe's hidden text agent or the copy
+        // sheet). Any other focused element, such as a debug button, gives it
+        // back to the canvas so hardware keys reach egui.
+        if (ae && (ae.tagName === "INPUT" || ae.tagName === "TEXTAREA" || ae.tagName === "SELECT" || ae.isContentEditable)) return;
+        try {
+          cv.focus({ preventScroll: true });
+        } catch {
+          try { cv.focus(); } catch {}
+        }
+      };
+      window.__rswFocusCanvas = focusCanvas;
+      // A click on a DOM button (debug pill, copy sheet) would otherwise leave
+      // that button focused and hardware keys would stop reaching egui.
+      window.addEventListener("pointerup", (e) => {
+        const t = e.target;
+        if (t && (t.tagName === "INPUT" || t.tagName === "TEXTAREA" || t.tagName === "SELECT" || t.isContentEditable)) return;
+        focusCanvas();
+      }, { capture: true, passive: true });
+      window.addEventListener("focus", focusCanvas);
+      window.addEventListener("pageshow", focusCanvas);
+      document.addEventListener("visibilitychange", () => {
+        if (!document.hidden) focusCanvas();
+      });
+      if (document.readyState === "loading") {
+        document.addEventListener("DOMContentLoaded", focusCanvas, { once: true });
+      } else {
+        focusCanvas();
+      }
+      // egui uses Tab for focus navigation and the script editor uses it to
+      // indent. Keep it in the app instead of letting Safari move focus out.
+      window.addEventListener("keydown", (e) => {
+        if (e.key === "Tab" && !e.metaKey && !e.ctrlKey && !e.altKey) {
+          e.preventDefault();
+        }
+      }, { capture: true });
+    })();
+
     // Start downloading the ~5 MB Studio boot bundle in parallel with WASM,
     // then immediately prefetch DataModelPatch.rbxm on desktop so real Roblox
     // CoreScripts are ready before the user taps Play. Mobile skips the 17 MB
@@ -2277,7 +2389,11 @@
         return;
       }
       if (!hasCtrl) return;
-      if (k === "c" || k === "v" || k === "x" || k === "t" || k === "w" || k === "n") return;
+      // Clipboard stays native. In the iOS app there is no browser tab or
+      // window to open or close, so Studio's New / Close / New Tab shortcuts
+      // reach egui instead of the system.
+      if (k === "c" || k === "v" || k === "x") return;
+      if (!window.__rswNativeApp && (k === "t" || k === "w" || k === "n")) return;
       // Block plain Ctrl+R so Rotate Selection works, while keeping Ctrl+Shift+R for hard reload.
       if (k === "r") {
         if (!e.shiftKey && !e.altKey) {
@@ -2288,6 +2404,7 @@
       if (
         k === "d" || k === "g" || k === "u" || k === "f" || k === "h" ||
         k === "i" || k === "l" || k === "o" || k === "p" || k === "s" ||
+        k === "[" || k === "]" ||
         k === "1" || k === "2" || k === "3" || k === "4" || k === "9"
       ) {
         e.preventDefault();
@@ -2989,7 +3106,7 @@
   </style>
 </head>
 <body>
-  <canvas id="rustudio_canvas"></canvas>
+  <canvas id="rustudio_canvas" tabindex="0"></canvas>
   <div id="loading_overlay">
     <div class="spinner"></div>
     <div><strong>Loading Rustudio Web…</strong></div>
