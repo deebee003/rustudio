@@ -1,0 +1,72 @@
+name: iOS IPA (chat rebuild)
+
+# The .ipa needs macOS with Xcode, which this branch's build machine does not
+# have. This runs the same steps as ci.yml's ios-release job on a macOS runner
+# for this one branch, and commits the finished .ipa back so it can be pulled.
+on:
+  push:
+    branches: ['freebuff/318f499907c795e81a5ad13b']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+env:
+  CARGO_INCREMENTAL: 0
+
+jobs:
+  ipa:
+    timeout-minutes: 90
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: aarch64-apple-ios
+
+      - uses: Swatinem/rust-cache@v2
+
+      - name: Install XcodeGen
+        run: brew install xcodegen
+
+      - name: Build iOS .ipa
+        env:
+          IOS_BUILD_NUMBER: ${{ github.run_number }}
+        run: |
+          set -o pipefail
+          mkdir -p ios/build
+          tools/ios/bundle.sh 2>&1 | tee ios/build/ipa-build.log
+
+      - name: Verify iOS bundle
+        run: |
+          IPA=$(ls target/ios/rustudio-*-ios.ipa | head -n 1)
+          test -f "$IPA"
+          unzip -l "$IPA" | grep -q 'Payload/Rustudio.app/Rustudio'
+          unzip -l "$IPA" | grep -q 'Payload/Rustudio.app/api-dump.json'
+          unzip -l "$IPA" | grep -q 'Payload/Rustudio.app/Info.plist'
+          PLIST=$(unzip -p "$IPA" Payload/Rustudio.app/Info.plist | plutil -p -)
+          echo "$PLIST" | grep -q 'UILaunchStoryboardName'
+          echo "$PLIST" | grep -q 'UIFileSharingEnabled'
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: rustudio-ios-ipa
+          path: target/ios/rustudio-*-ios.ipa
+
+      # Artifact downloads need a token; a commit on the branch does not.
+      - name: Publish IPA and build log to the branch
+        if: always()
+        run: |
+          mkdir -p ios/build
+          cp target/ios/*.ipa ios/build/ 2>/dev/null || true
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -f ios/build/ipa-build.log
+          git add -f ios/build/*.ipa 2>/dev/null || true
+          if git diff --cached --quiet; then
+            echo "nothing to publish"
+            exit 0
+          fi
+          git commit -m "build: unsigned iOS IPA"
+          git push origin "HEAD:$GITHUB_REF_NAME"
