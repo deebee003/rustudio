@@ -17,7 +17,10 @@ env:
 jobs:
   ipa:
     timeout-minutes: 90
-    runs-on: macos-latest
+    # The arm64 macOS pool can keep a job queued for 15 minutes and then
+    # cancel it when no runner is free. The Intel pool builds the same arm64
+    # iOS target and is less congested.
+    runs-on: macos-15-intel
     steps:
       - uses: actions/checkout@v5
 
