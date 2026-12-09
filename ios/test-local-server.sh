@@ -15,7 +15,7 @@ cleanup() {
 }
 trap cleanup EXIT
 
-mkdir -p "$TMP/web"
+mkdir -p "$TMP/web" "$TMP/staging"
 printf '<!doctype html><meta charset="utf-8"><title>ok</title>' > "$TMP/web/index.html"
 printf '\0asm' > "$TMP/web/test.wasm"
 printf 'secret\n' > "$TMP/secret.txt"
@@ -24,14 +24,15 @@ cat > "$TMP/main.swift" <<'SWIFT'
 import Foundation
 
 let root = URL(fileURLWithPath: CommandLine.arguments[1], isDirectory: true)
-let server = LocalWebServer(root: root)
+let staging = URL(fileURLWithPath: CommandLine.arguments[2], isDirectory: true)
+let server = LocalWebServer(root: root, stagingRoot: staging)
 let port = try server.start()
 FileHandle.standardOutput.write(Data("PORT \(port)\n".utf8))
 RunLoop.main.run()
 SWIFT
 
-swiftc -O "$ROOT/ios/Sources/LocalWebServer.swift" "$TMP/main.swift" -o "$TMP/server"
-"$TMP/server" "$TMP/web" > "$TMP/server.log" 2>&1 &
+swiftc -O "$ROOT/ios/Sources/LocalWebServer.swift" "$ROOT/ios/Sources/RobloxProxy.swift" "$TMP/main.swift" -o "$TMP/server"
+"$TMP/server" "$TMP/web" "$TMP/staging" > "$TMP/server.log" 2>&1 &
 PID=$!
 
 for _ in $(seq 1 50); do
@@ -52,5 +53,20 @@ test "$(curl -s -o /dev/null -w '%{http_code}' "http://127.0.0.1:$PORT/index.htm
 test "$(curl -s -o /dev/null -w '%{http_code}' --path-as-is "http://127.0.0.1:$PORT/../secret.txt")" = "404"
 test "$(curl -s -o /dev/null -w '%{http_code}' --path-as-is "http://127.0.0.1:$PORT/%2e%2e/secret.txt")" = "404"
 test "$(curl -s -o /dev/null -w '%{content_type}' "http://127.0.0.1:$PORT/test.wasm")" = "application/wasm"
+
+test "$(curl -s "http://127.0.0.1:$PORT/__rbx_health")" = "ok"
+test "$(curl -s -o /dev/null -w '%{http_code}' -X OPTIONS "http://127.0.0.1:$PORT/__rbx/users.roblox.com/v1/users/1")" = "204"
+test "$(curl -s -o /dev/null -w '%{http_code}' "http://127.0.0.1:$PORT/__rbx/evil.example.com/x")" = "403"
+test "$(curl -s -o /dev/null -w '%{http_code}' "http://127.0.0.1:$PORT/__rbx_ws/realtime-signalr.roblox.com/userhub")" = "501"
+TOKEN="$(curl -fsS -X POST --data-binary 'rbxl-test' "http://127.0.0.1:$PORT/__ios/stage?name=unit.rbxl")"
+test -n "$TOKEN"
+test -f "$TMP/staging/$TOKEN/unit.rbxl"
+test "$(cat "$TMP/staging/$TOKEN/unit.rbxl")" = "rbxl-test"
+
+# Optional live check of the proxy. The macOS runner has network access;
+# keep it opt-in so the job does not depend on Roblox being reachable.
+if [ "${RUSTUDIO_TEST_PROXY:-}" = "1" ]; then
+  curl -fsS "http://127.0.0.1:$PORT/__rbx/users.roblox.com/v1/users/1" | grep -q '"name"'
+fi
 
 echo "local server ok on 127.0.0.1:$PORT"

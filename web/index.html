@@ -2547,6 +2547,47 @@
       window.__rswCopyText(text);
       return false;
     };
+    // iOS app bridge (WKWebView). The app serves this page from 127.0.0.1
+    // and installs the `rustudioOpen` / `rustudioSave` message handlers, so
+    // Open and Save use the native Files pickers. A normal browser has no
+    // handlers and keeps the <input type=file> picker and blob download.
+    window.__rswNativePickOpen = () => {
+      try {
+        if (window.webkit && window.webkit.messageHandlers && window.webkit.messageHandlers.rustudioOpen) {
+          window.webkit.messageHandlers.rustudioOpen.postMessage({});
+          return true;
+        }
+      } catch {}
+      return false;
+    };
+    window.__rswSaveBytes = (filename, bytes) => {
+      try {
+        if (!window.webkit || !window.webkit.messageHandlers || !window.webkit.messageHandlers.rustudioSave) {
+          return false;
+        }
+        const raw = String(filename || "file.bin");
+        const name = raw.replace(/[\\\/:*?"<>|\u0000-\u001f]/g, "_") || "file.bin";
+        const copy = new Uint8Array(bytes.length);
+        copy.set(bytes);
+        fetch("./__ios/stage?name=" + encodeURIComponent(name), { method: "POST", body: copy })
+          .then((r) => (r.ok ? r.text() : Promise.reject(new Error("stage failed"))))
+          .then((token) => {
+            window.webkit.messageHandlers.rustudioSave.postMessage({ name, token: token.trim() });
+          })
+          .catch(() => {});
+        return true;
+      } catch {
+        return false;
+      }
+    };
+    window.__rswOpenFileBase64 = (name, data) => {
+      try {
+        const bin = atob(String(data || ""));
+        const bytes = new Uint8Array(bin.length);
+        for (let i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+        window.__rswPendingOpenFile = { name: String(name || "place.rbxl"), bytes };
+      } catch {}
+    };
     // Detect hosting capabilities for the Roblox Sign-in UI:
     //   0 = static (no /__rbx proxy reachable -> sign-in unavailable)
     //   1 = hosted (remote web host with /__rbx proxy -> cookie sign-in only)

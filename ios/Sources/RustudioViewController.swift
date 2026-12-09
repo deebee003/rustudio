@@ -1,7 +1,21 @@
 import UIKit
+import UniformTypeIdentifiers
 import WebKit
 
-final class RustudioViewController: UIViewController, WKNavigationDelegate, WKUIDelegate {
+final class RustudioViewController: UIViewController, WKNavigationDelegate, WKUIDelegate,
+    UIDocumentPickerDelegate
+{
+    private final class ScriptBridge: NSObject, WKScriptMessageHandler {
+        weak var controller: RustudioViewController?
+
+        func userContentController(
+            _ userContentController: WKUserContentController,
+            didReceive message: WKScriptMessage
+        ) {
+            controller?.handleScriptMessage(message)
+        }
+    }
+
     private let background = UIColor(red: 25.0 / 255.0,
                                      green: 26.0 / 255.0,
                                      blue: 31.0 / 255.0,
@@ -11,6 +25,10 @@ final class RustudioViewController: UIViewController, WKNavigationDelegate, WKUI
     private var server: LocalWebServer?
     private var homeURL: URL?
     private var retries = 0
+    private var pageReady = false
+    private var pendingOpen: (name: String, data: Data)?
+    private var openPicker: UIDocumentPickerViewController?
+    private let bridge = ScriptBridge()
 
     override func viewDidLoad() {
         super.viewDidLoad()
@@ -21,6 +39,10 @@ final class RustudioViewController: UIViewController, WKNavigationDelegate, WKUI
         configuration.mediaTypesRequiringUserActionForPlayback = []
         configuration.preferences.javaScriptCanOpenWindowsAutomatically = true
         configuration.defaultWebpagePreferences.allowsContentJavaScript = true
+
+        bridge.controller = self
+        configuration.userContentController.add(bridge, name: "rustudioSave")
+        configuration.userContentController.add(bridge, name: "rustudioOpen")
 
         let webView = WKWebView(frame: .zero, configuration: configuration)
         webView.navigationDelegate = self
@@ -98,8 +120,138 @@ final class RustudioViewController: UIViewController, WKNavigationDelegate, WKUI
         ])
     }
 
+    // MARK: - Files app
+
+    /// A `.rbxl` and friends opened from the Files app or another app.
+    func openExternalFile(_ url: URL) {
+        loadViewIfNeeded()
+        readPickedFile(url)
+    }
+
+    private func handleScriptMessage(_ message: WKScriptMessage) {
+        if !Thread.isMainThread {
+            DispatchQueue.main.async { [weak self] in
+                self?.handleScriptMessage(message)
+            }
+            return
+        }
+
+        switch message.name {
+        case "rustudioSave":
+            guard let body = message.body as? [String: Any],
+                  let name = body["name"] as? String,
+                  let token = body["token"] as? String else {
+                return
+            }
+            presentSavePicker(name: name, token: token)
+        case "rustudioOpen":
+            presentOpenPicker()
+        default:
+            break
+        }
+    }
+
+    private func presentSavePicker(name: String, token: String) {
+        guard presentedViewController == nil else { return }
+        guard let file = LocalWebServer.stagedFile(token: token, name: name),
+              FileManager.default.fileExists(atPath: file.path) else {
+            showMessage("The file could not be prepared.")
+            return
+        }
+        let picker = UIDocumentPickerViewController(forExporting: [file], asCopy: true)
+        picker.delegate = self
+        present(picker, animated: true)
+    }
+
+    private func presentOpenPicker() {
+        guard presentedViewController == nil else { return }
+        let extensions = ["rbxl", "rbxlx", "rbxm", "rbxmx"]
+        let types = extensions.compactMap { UTType(filenameExtension: $0) }
+        let picker = UIDocumentPickerViewController(
+            forOpeningContentTypes: types.isEmpty ? [.data] : types,
+            asCopy: true
+        )
+        picker.delegate = self
+        picker.allowsMultipleSelection = false
+        openPicker = picker
+        present(picker, animated: true)
+    }
+
+    private func readPickedFile(_ url: URL) {
+        let scoped = url.startAccessingSecurityScopedResource()
+        DispatchQueue.global(qos: .userInitiated).async {
+            let data = try? Data(contentsOf: url)
+            if scoped {
+                url.stopAccessingSecurityScopedResource()
+            }
+            DispatchQueue.main.async { [weak self] in
+                guard let self else { return }
+                guard let data else {
+                    self.showMessage("Rustudio could not read that file.")
+                    return
+                }
+                self.pendingOpen = (url.lastPathComponent, data)
+                self.deliverPendingOpenIfReady()
+            }
+        }
+    }
+
+    private func deliverPendingOpenIfReady() {
+        guard pageReady, let (name, data) = pendingOpen else { return }
+        pendingOpen = nil
+
+        let script = "window.__rswOpenFileBase64(\(Self.javaScriptString(name)), "
+            + "\(Self.javaScriptString(data.base64EncodedString())));"
+        webView.evaluateJavaScript(script) { [weak self] _, error in
+            guard error != nil, let self else { return }
+            self.pendingOpen = (name, data)
+            self.showMessage("Rustudio could not open that file. Try again.")
+        }
+    }
+
+    private static func javaScriptString(_ value: String) -> String {
+        guard let data = try? JSONSerialization.data(
+            withJSONObject: value,
+            options: .fragmentsAllowed
+        ), let text = String(data: data, encoding: .utf8) else {
+            return "\"\""
+        }
+        return text
+    }
+
+    private func showMessage(_ text: String) {
+        guard presentedViewController == nil else { return }
+        let alert = UIAlertController(title: "Rustudio", message: text, preferredStyle: .alert)
+        alert.addAction(UIAlertAction(title: "OK", style: .default))
+        present(alert, animated: true)
+    }
+
+    func documentPicker(
+        _ controller: UIDocumentPickerViewController,
+        didPickDocumentsAt urls: [URL]
+    ) {
+        guard controller === openPicker else { return }
+        openPicker = nil
+        guard let url = urls.first else { return }
+        readPickedFile(url)
+    }
+
+    func documentPickerWasCancelled(_ controller: UIDocumentPickerViewController) {
+        if controller === openPicker {
+            openPicker = nil
+        }
+    }
+
+    // MARK: - Navigation
+
+    func webView(_ webView: WKWebView, didStartProvisionalNavigation navigation: WKNavigation!) {
+        pageReady = false
+    }
+
     func webView(_ webView: WKWebView, didFinish navigation: WKNavigation!) {
         retries = 0
+        pageReady = true
+        deliverPendingOpenIfReady()
     }
 
     func webView(

@@ -1691,6 +1691,11 @@ impl Editor {
     pub fn poll_file_dialogs(&mut self) {
         use crate::file_dialog::Purpose;
         #[cfg(target_arch = "wasm32")]
+        if let Some((name, bytes)) = crate::file_dialog::take_native_open_file() {
+            self.open_bytes(&name, &bytes);
+            return;
+        }
+        #[cfg(target_arch = "wasm32")]
         if self.dialogs.pending_multi_bytes_is(&Purpose::ImportLocalPlugins) {
             if let Some((_, files)) = self.dialogs.poll_multi_bytes() {
                 for (name, bytes) in files {
@@ -1937,6 +1942,10 @@ impl Editor {
     }
 
     pub fn open_dialog(&mut self) {
+        #[cfg(target_arch = "wasm32")]
+        if crate::file_dialog::pick_native_open() {
+            return;
+        }
         use crate::file_dialog::{Kind, Purpose};
         let d = rfd::AsyncFileDialog::new().add_filter("Roblox place or model", &["rbxl", "rbxlx", "rbxm", "rbxmx"]);
         self.dialogs.start(Purpose::OpenPlace, d, Kind::PickFile);

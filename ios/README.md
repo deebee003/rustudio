@@ -7,8 +7,13 @@ WebAssembly, fetch, ES modules and browser storage work as they do on the site.
 
 The app still uses Roblox's CDN for Studio's built-in content when the boot
 pack is not in the bundle. That is the same content source as the website; no
-Roblox content is shipped in the IPA. Sign-in, publishing and Team Create use
-the hosted `/__rbx` proxy, so they are off. Editing and local place files work.
+Roblox content is shipped in the IPA. The app's loopback server has its own
+`/__rbx` proxy, so Roblox sign-in and publishing work without the website.
+Team Create is off because the WebSocket relay is not in the app.
+
+Open and Save use the iOS Files app. The app declares `.rbxl`/`.rbxlx` and
+`.rbxm`/`.rbxmx` document types, and `application(_:open:options:)` opens a
+place sent from Files or another app.
 
 ## Build
 
@@ -45,14 +50,20 @@ tab, or create a `v*` tag.
 ./ios/test-local-server.sh
 ```
 
-This compiles `LocalWebServer.swift` on macOS, starts it on 127.0.0.1, and
-checks `/`, a missing path, path traversal and the WASM MIME type.
+This compiles `LocalWebServer.swift` and `RobloxProxy.swift` on macOS, starts
+the server on 127.0.0.1, and checks `/`, a missing path, path traversal, the
+WASM MIME type, `/__rbx_health`, a disallowed proxy host and a staged file.
+Set `RUSTUDIO_TEST_PROXY=1` to also fetch a public Roblox user through the
+proxy.
 
 ## Limits
 
 - Studio content comes from Roblox's CDN on first launch. The app needs a
   network connection for that content. It does not contact the website.
-- Roblox sign-in, publishing, Team Create and the hosted asset proxy are off.
+- Roblox sign-in and publishing go through the app's `/__rbx` proxy. Team
+  Create is off; `/__rbx_ws` returns 501.
+- The `.ipa` is unsigned. AltStore, Sideloadly or Xcode must sign it before a
+  device can install it.
 - The app is still a thin wrapper around the web build. Apple may reject it
   from the App Store under guideline 4.2. Sideloading is not affected.
 - No iOS build runs on Linux; it needs the Apple SDK and `xcodebuild`.

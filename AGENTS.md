@@ -47,8 +47,10 @@ brew install xcodegen
 # target/ios/rustudio-web-<version>-ios.ipa  (unsigned)
 ```
 
-Studio content comes from Roblox's CDN on first launch. Sign-in, publishing
-and Team Create need the hosted `/__rbx` proxy, so they are off. The
+Studio content comes from Roblox's CDN on first launch. The app's loopback
+server has its own `/__rbx` proxy, so sign-in and publishing work without the
+website; Team Create still has no WebSocket relay. `.rbxl`/`.rbxlx` and
+`.rbxm`/`.rbxmx` files open and save through the iOS Files app. The
 `.github/workflows/ios.yml` workflow builds the site on Ubuntu and the
 unsigned `.ipa` on a macOS runner. It cannot run on Linux.
 

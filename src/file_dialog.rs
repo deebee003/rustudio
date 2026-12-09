@@ -298,10 +298,93 @@ impl Dialogs {
     }
 }
 
+/// The iOS app opens a native Files picker (the app's script message
+/// handler). A normal browser has no handler, so this returns false and the
+/// usual `<input type=file>` picker runs.
+#[cfg(target_arch = "wasm32")]
+pub fn pick_native_open() -> bool {
+    use wasm_bindgen::JsCast;
+    let Some(window) = web_sys::window() else { return false };
+    let Ok(fn_val) = js_sys::Reflect::get(
+        &window,
+        &wasm_bindgen::JsValue::from_str("__rswNativePickOpen"),
+    ) else {
+        return false;
+    };
+    let Ok(func) = fn_val.dyn_into::<js_sys::Function>() else {
+        return false;
+    };
+    func.call0(&wasm_bindgen::JsValue::NULL)
+        .ok()
+        .and_then(|v| v.as_bool())
+        .unwrap_or(false)
+}
+
+/// A place the iOS app read from the Files app. The app stores it as
+/// `window.__rswPendingOpenFile = { name, bytes }`; this takes it once.
+#[cfg(target_arch = "wasm32")]
+pub fn take_native_open_file() -> Option<(String, Vec<u8>)> {
+    use wasm_bindgen::JsCast;
+    let window = web_sys::window()?;
+    let key = wasm_bindgen::JsValue::from_str("__rswPendingOpenFile");
+    let value = js_sys::Reflect::get(&window, &key).ok()?;
+    if !value.is_object() {
+        let _ = js_sys::Reflect::delete_property(&window, &key);
+        return None;
+    }
+
+    let name = js_sys::Reflect::get(&value, &wasm_bindgen::JsValue::from_str("name"))
+        .ok()
+        .and_then(|v| v.as_string())
+        .filter(|v| !v.is_empty())
+        .unwrap_or_else(|| "place.rbxl".to_string());
+    let bytes_value = js_sys::Reflect::get(
+        &value,
+        &wasm_bindgen::JsValue::from_str("bytes"),
+    )
+    .ok()?;
+    let bytes = bytes_value
+        .dyn_into::<js_sys::Uint8Array>()
+        .ok()
+        .map(|array| {
+            let mut copy = vec![0u8; array.length() as usize];
+            array.copy_to(&mut copy);
+            copy
+        });
+    let _ = js_sys::Reflect::delete_property(&window, &key);
+    let bytes = bytes?;
+    Some((name, bytes))
+}
+
 #[cfg(target_arch = "wasm32")]
 pub fn download_bytes(filename: &str, bytes: &[u8]) {
     use wasm_bindgen::JsCast;
     let Some(window) = web_sys::window() else { return };
+
+    // The iOS shell saves through the Files app. This is synchronous from
+    // Rust's point of view: the hook uploads the bytes to the loopback server
+    // and then asks the app to present the Files picker.
+    if let Ok(fn_val) = js_sys::Reflect::get(
+        &window,
+        &wasm_bindgen::JsValue::from_str("__rswSaveBytes"),
+    ) {
+        if let Ok(func) = fn_val.dyn_into::<js_sys::Function>() {
+            let array: wasm_bindgen::JsValue = js_sys::Uint8Array::from(bytes).into();
+            let handled = func
+                .call2(
+                    &wasm_bindgen::JsValue::NULL,
+                    &wasm_bindgen::JsValue::from_str(filename),
+                    &array,
+                )
+                .ok()
+                .and_then(|v| v.as_bool())
+                .unwrap_or(false);
+            if handled {
+                return;
+            }
+        }
+    }
+
     let Some(document) = window.document() else { return };
     let array = js_sys::Uint8Array::from(bytes);
     let parts = js_sys::Array::new();

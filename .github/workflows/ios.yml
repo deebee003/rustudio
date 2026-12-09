@@ -3,6 +3,7 @@ name: iOS IPA
 on:
   workflow_dispatch:
   push:
+    branches: ['freebuff/**']
     tags: ['v*']
 
 permissions:
@@ -65,6 +66,8 @@ jobs:
       - name: Install XcodeGen
         run: brew install xcodegen
       - name: Test local web server
+        env:
+          RUSTUDIO_TEST_PROXY: "1"
         run: ./ios/test-local-server.sh
       - name: Build unsigned IPA
         run: |

@@ -56,7 +56,11 @@ TASK 3 (2026-12-09): app must not load web.rustudio.org.
   downloads it, smoke-tests the server, builds the unsigned IPA.
 - Studio content: no Roblox assets in the IPA. studio_cdn_web.rs fetches
   setup.rbxcdn.com zips and caches them; CORS is `*` (tested 2026-12-09).
-- Sign-in, publishing and Team Create need /__rbx; auth mode is 0, so off.
+- Sign-in and publishing use the app's own /__rbx proxy (RobloxProxy.swift),
+  so auth mode is 2 (localhost + health ok). Team Create is still off:
+  /__rbx_ws returns 501.
+- .rbxl/.rbxlx/.rbxm/.rbxmx: Files app Save (stage + UIDocumentPicker) and
+  Open (native picker + __rswPendingOpenFile poll). Document types in plist.
 - The app is online for the first Studio content download, then cached.
 - DONE 2026-12-09: run 48225645219 passed. IPA 20 MB, contains
   web/index.html + 55 MB wasm. App binary has no web.rustudio.org URL.
