@@ -39,7 +39,6 @@ xcodebuild \
   -configuration Release \
   -sdk iphoneos \
   -arch arm64 \
-  -derivedDataPath "$DERIVED/DerivedData" \
   ONLY_ACTIVE_ARCH=NO \
   CONFIGURATION_BUILD_DIR="$BUILD_DIR" \
   CODE_SIGNING_ALLOWED=NO \
