@@ -27,12 +27,6 @@ zstd = "0.13"
 # hsr's per-mesh content hash (the packed look's cache key).
 blake3 = "1"
 
-[target.'cfg(not(target_arch = "wasm32"))'.dependencies]
-# matpack's KTX2 pack fetch asks assetdelivery as the editor's session does
-# (agent(), PLACE_CONTEXT), the same way assets does; core already depends on
-# account, so this adds no crate to the build.
-rustudio-account = { path = "../rustudio-account" }
-
 [target.'cfg(target_arch = "wasm32")'.dependencies]
 wasm-bindgen-futures = "0.4"
 

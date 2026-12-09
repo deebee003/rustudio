@@ -1,5 +1,8 @@
 # Rustudio Web — Architecture & Milestone Roadmap
 
+> **This repository now ships the website only.** The desktop, iOS and Android
+> builds were removed. The milestones below are kept as the browser history.
+
 > Fork of [`rippelz/rustudio`](https://github.com/rippelz/rustudio) targeting the browser via **Rust → WebAssembly (`wasm32-unknown-unknown`) + WebGPU / WebGL2 + `eframe`/`egui`**, with an optional lightweight backend proxy for Roblox APIs and CORS-restricted assets.
 
 ---

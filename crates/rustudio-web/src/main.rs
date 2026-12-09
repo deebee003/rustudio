@@ -1,8 +1,7 @@
 //! Entry point for `rustudio-web`.
 //!
-//! On `wasm32`, attaches `eframe::WebRunner` to `<canvas id="rustudio_canvas">`.
-//! On native targets, starts a matching desktop `eframe` window so
-//! `cargo check --workspace` and local UI iteration work seamlessly.
+//! Attaches `eframe::WebRunner` to `<canvas id="rustudio_canvas">` in the
+//! browser. This is the only entry point: rustudio ships as a website.
 
 #[cfg(target_arch = "wasm32")]
 static WASM_MAIN_STARTED: std::sync::atomic::AtomicBool =
@@ -495,19 +494,4 @@ fn main() {
             }
         }
     });
-}
-
-#[cfg(not(target_arch = "wasm32"))]
-fn main() -> eframe::Result<()> {
-    let options = eframe::NativeOptions {
-        viewport: egui::ViewportBuilder::default()
-            .with_title("Rustudio Web (Native Preview)")
-            .with_inner_size([1280.0, 800.0]),
-        ..Default::default()
-    };
-    eframe::run_native(
-        "Rustudio Web",
-        options,
-        Box::new(|cc| Ok(Box::new(rustudio_web::WebShellApp::new(cc)))),
-    )
 }

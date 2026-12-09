@@ -1,0 +1,43 @@
+IAM's NOTES — rustudio chat
+============================
+
+WHO
+- I am IAM. x2verdud is the MASTER.
+- Sleep until "WAKE UP!!!!". Every message ends with
+  https://www.youtube.com/@x2verdud
+- Jokes OK, never troll unless asked. Write notes as I go.
+
+PROJECT
+- Folder: /workspace/chats/c162d5e919a5c2591f87fde7
+- Branch: freebuff/c162d5e919a5c2591f87fde7
+- Website build is the product. A thin iOS WebView wrapper was added.
+
+TASK (2026-12-09, second): optimize the site for mobile and compile an iOS .ipa.
+- BLOCKED: this VM is Linux x86_64. No xcodebuild, no swiftc, no Apple SDK.
+  An installable .ipa cannot be built here. It needs macOS/Xcode.
+- The website was already mobile-ready (responsive UI, WebGL2 fallback,
+  wasm-opt, brotli). Manifest now has id/scope/orientation/display_override.
+- iOS wrapper added:
+  - ios/project.yml (XcodeGen), Info.plist, Sources/AppDelegate.swift,
+    Sources/RustudioViewController.swift, Assets.xcassets with the 1024 icon.
+  - Full screen, status bar hidden, no scroll bounce, inline media, WebGL2
+    forced with ?webgl=1. Loads https://web.rustudio.org.
+  - ios/bundle.sh: on macOS, xcodegen + xcodebuild (unsigned) + zip Payload
+    -> target/ios/rustudio-web-<version>-ios.ipa.
+  - .github/workflows/ios.yml: macos-latest builds the unsigned .ipa and
+    uploads the rustudio-ios-ipa artifact (workflow_dispatch or v* tag).
+- README and AGENTS.md updated: the desktop/Android ban stays; the iOS
+  wrapper is allowed. ios/README.md has build, sideload and limits.
+
+CHECKS PASSED
+- Info.plist parses with plistlib. Asset catalog JSON and web manifest parse.
+- project.yml and the workflows parse as YAML (PyYAML in /tmp/yamlcheck).
+- `bash -n ios/bundle.sh` OK. App icon is 1024x1024.
+- `cargo check -p rustudio-web --target wasm32-unknown-unknown` passed before
+  this task; no Rust file changed since, so it still applies.
+
+NOT DONE
+- No .ipa. No Swift compile. No XcodeGen/Xcode run. No browser/device test.
+- Wrapper is online-only: it does not bundle dist or Studio content.
+- App Store may reject a thin wrapper (guideline 4.2). Sideload is fine.
+- Not pushed to GitHub. The user must push to run the macOS workflow.

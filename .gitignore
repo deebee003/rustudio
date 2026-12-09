@@ -1,5 +1,8 @@
 target/
 dist/
+
+# iOS wrapper: XcodeGen output
+ios/Rustudio.xcodeproj/
 shots/
 __pycache__/
 web/studio-boot.pack.gz

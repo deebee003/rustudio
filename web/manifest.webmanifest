@@ -1,8 +1,12 @@
 {
+  "id": "./",
   "name": "Rustudio",
   "short_name": "Rustudio",
   "start_url": "./",
+  "scope": "./",
   "display": "standalone",
+  "display_override": ["standalone"],
+  "orientation": "any",
   "background_color": "#191a1f",
   "theme_color": "#191a1f",
   "icons": [
