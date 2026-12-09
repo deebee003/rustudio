@@ -28,6 +28,11 @@
 	<string>public.app-category.developer-tools</string>
 	<key>LSRequiresIPhoneOS</key>
 	<true/>
+	<key>NSAppTransportSecurity</key>
+	<dict>
+		<key>NSAllowsLocalNetworking</key>
+		<true/>
+	</dict>
 	<key>NSHumanReadableCopyright</key>
 	<string>GPL-3.0-only. Not affiliated with Roblox Corporation.</string>
 	<key>UIApplicationSupportsIndirectInputEvents</key>

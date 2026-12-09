@@ -50,12 +50,18 @@ site full screen, with no Safari bar.
 
 ## iOS app
 
-The iOS app is a full-screen WKWebView shell for the site. It is not a native
-build and needs a network connection.
+The iOS app bundles the website build and serves it from a loopback HTTP
+server inside the app. It does not load web.rustudio.org. On first launch it
+downloads Studio's built-in content from Roblox's CDN, the same content source
+the website uses. Sign-in, publishing and Team Create need the hosted `/__rbx`
+proxy, so they are off in the app.
 
-Build the unsigned `.ipa` on macOS with Xcode 15 or newer:
+Build the website, copy it into the app, then build the unsigned `.ipa` on
+macOS with Xcode 15 or newer:
 
 ```sh
+WASI_SDK_PATH="$HOME/.local/wasi-sdk" scripts/build-web-release.sh
+rm -rf ios/Resources/web && mkdir -p ios/Resources/web && cp -R dist/. ios/Resources/web/
 brew install xcodegen
 ./ios/bundle.sh
 # target/ios/rustudio-web-0.10.2-ios.ipa

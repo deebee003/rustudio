@@ -38,6 +38,24 @@ CHECKS PASSED
 
 NOT DONE
 - No .ipa. No Swift compile. No XcodeGen/Xcode run. No browser/device test.
-- Wrapper is online-only: it does not bundle dist or Studio content.
+- The old wrapper was online-only. Task 3 replaces it with a bundled app.
 - App Store may reject a thin wrapper (guideline 4.2). Sideload is fine.
 - Not pushed to GitHub. The user must push to run the macOS workflow.
+
+TASK 3 (2026-12-09): app must not load web.rustudio.org.
+- ios/Resources/web is the Trunk dist (gitignored). The app starts
+  LocalWebServer on 127.0.0.1:<ephemeral port> and loads
+  http://127.0.0.1:<port>/?webgl=1. A loopback HTTP origin gives normal
+  fetch, ES modules, WASM streaming, storage and a secure context.
+- LocalWebServer.swift: GET/HEAD, MIME (application/wasm), path-traversal
+  guard, 127.0.0.1 bind only, SO_NOSIGPIPE. Info.plist NSAllowsLocalNetworking.
+- project.yml: Resources/web is a folder reference copied into the app.
+- ios/test-local-server.sh compiles the server on macOS and checks /, 404,
+  traversal and the WASM MIME type.
+- iOS workflow: Ubuntu web job builds dist (no Studio packs); macOS job
+  downloads it, smoke-tests the server, builds the unsigned IPA.
+- Studio content: no Roblox assets in the IPA. studio_cdn_web.rs fetches
+  setup.rbxcdn.com zips and caches them; CORS is `*` (tested 2026-12-09).
+- Sign-in, publishing and Team Create need /__rbx; auth mode is 0, so off.
+- The app is online for the first Studio content download, then cached.
+- PENDING: run the workflow, pull the IPA, inspect web/ and test it.

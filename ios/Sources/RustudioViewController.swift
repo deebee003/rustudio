@@ -2,16 +2,14 @@ import UIKit
 import WebKit
 
 final class RustudioViewController: UIViewController, WKNavigationDelegate, WKUIDelegate {
-    // WebGL2 is the reliable renderer inside WKWebView. The site reads
-    // ?webgl=1 and skips the WebGPU path.
-    private static let homeURL = URL(string: "https://web.rustudio.org/?webgl=1")!
-
     private let background = UIColor(red: 25.0 / 255.0,
                                      green: 26.0 / 255.0,
                                      blue: 31.0 / 255.0,
                                      alpha: 1.0)
 
     private var webView: WKWebView!
+    private var server: LocalWebServer?
+    private var homeURL: URL?
     private var retries = 0
 
     override func viewDidLoad() {
@@ -55,12 +53,50 @@ final class RustudioViewController: UIViewController, WKNavigationDelegate, WKUI
         ])
 
         self.webView = webView
-        webView.load(URLRequest(url: Self.homeURL))
+        startBundledWeb(webView)
     }
 
     override var prefersStatusBarHidden: Bool { true }
 
     override var prefersHomeIndicatorAutoHidden: Bool { true }
+
+    private func startBundledWeb(_ webView: WKWebView) {
+        guard let root = Bundle.main.url(forResource: "web", withExtension: nil) else {
+            showFatal("The bundled web app is missing. Rebuild the app with ios/bundle.sh.")
+            return
+        }
+
+        let server = LocalWebServer(root: root)
+        do {
+            let port = try server.start()
+            self.server = server
+            guard let url = URL(string: "http://127.0.0.1:\(port)/?webgl=1") else {
+                showFatal("Could not make the local web address.")
+                return
+            }
+            homeURL = url
+            webView.load(URLRequest(url: url))
+        } catch {
+            showFatal("The local web server did not start: \(error.localizedDescription)")
+        }
+    }
+
+    private func showFatal(_ message: String) {
+        let label = UILabel()
+        label.text = "Rustudio could not start.\n\n\(message)"
+        label.numberOfLines = 0
+        label.textAlignment = .center
+        label.textColor = .white
+        label.font = .preferredFont(forTextStyle: .body)
+        label.translatesAutoresizingMaskIntoConstraints = false
+        view.addSubview(label)
+        NSLayoutConstraint.activate([
+            label.centerXAnchor.constraint(equalTo: view.centerXAnchor),
+            label.centerYAnchor.constraint(equalTo: view.centerYAnchor),
+            label.leadingAnchor.constraint(greaterThanOrEqualTo: view.leadingAnchor, constant: 24),
+            label.trailingAnchor.constraint(lessThanOrEqualTo: view.trailingAnchor, constant: -24),
+        ])
+    }
 
     func webView(_ webView: WKWebView, didFinish navigation: WKNavigation!) {
         retries = 0
@@ -83,23 +119,27 @@ final class RustudioViewController: UIViewController, WKNavigationDelegate, WKUI
     }
 
     private func retrySoon() {
-        guard retries < 3 else { return }
+        guard retries < 3, let homeURL else { return }
         retries += 1
         DispatchQueue.main.asyncAfter(deadline: .now() + 2.0) { [weak self] in
             guard let self else { return }
-            self.webView.load(URLRequest(url: Self.homeURL))
+            self.webView.load(URLRequest(url: homeURL))
         }
     }
 
-    // target="_blank" links and window.open() open in the same full-screen view.
+    // target="_blank" links and window.open() stay in the app for local pages.
     func webView(
         _ webView: WKWebView,
         createWebViewWith configuration: WKWebViewConfiguration,
         for navigationAction: WKNavigationAction,
         windowFeatures: WKWindowFeatures
     ) -> WKWebView? {
-        if navigationAction.targetFrame == nil {
-            webView.load(navigationAction.request)
+        if let url = navigationAction.request.url {
+            if url.host == "127.0.0.1" || url.host == "localhost" {
+                webView.load(navigationAction.request)
+            } else {
+                UIApplication.shared.open(url, options: [:], completionHandler: nil)
+            }
         }
         return nil
     }
@@ -113,9 +153,16 @@ final class RustudioViewController: UIViewController, WKNavigationDelegate, WKUI
             decisionHandler(.allow)
             return
         }
+
         let scheme = url.scheme?.lowercased() ?? ""
-        if scheme == "http" || scheme == "https" || scheme == "about"
-            || scheme == "data" || scheme == "blob" {
+        if scheme == "http" || scheme == "https" {
+            if url.host == "127.0.0.1" || url.host == "localhost" {
+                decisionHandler(.allow)
+            } else {
+                UIApplication.shared.open(url, options: [:], completionHandler: nil)
+                decisionHandler(.cancel)
+            }
+        } else if scheme == "about" || scheme == "data" || scheme == "blob" {
             decisionHandler(.allow)
         } else {
             UIApplication.shared.open(url, options: [:], completionHandler: nil)

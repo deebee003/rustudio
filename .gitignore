@@ -1,8 +1,9 @@
 target/
 dist/
 
-# iOS wrapper: XcodeGen output
+# iOS wrapper: XcodeGen output and the copied web build
 ios/Rustudio.xcodeproj/
+ios/Resources/web/
 # Xcode build output; keep only the published IPA and its log
 ios/build/*
 !ios/build/ipa-build.log

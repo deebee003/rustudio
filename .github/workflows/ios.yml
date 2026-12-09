@@ -3,19 +3,70 @@ name: iOS IPA
 on:
   workflow_dispatch:
   push:
+    branches: ['freebuff/**']
     tags: ['v*']
 
 permissions:
   contents: write
 
 jobs:
+  web:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v5
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: wasm32-unknown-unknown
+      - uses: Swatinem/rust-cache@v2
+      - name: Cache wasi-sdk 34.0
+        id: wasi-sdk
+        uses: actions/cache@v4
+        with:
+          path: ~/.local/wasi-sdk
+          key: wasi-sdk-34.0-x86_64-linux-ios
+      - name: Install wasi-sdk 34.0
+        if: steps.wasi-sdk.outputs.cache-hit != 'true'
+        run: |
+          mkdir -p ~/.local
+          curl -fsSL https://github.com/WebAssembly/wasi-sdk/releases/download/wasi-sdk-34/wasi-sdk-34.0-x86_64-linux.tar.gz | tar -xz -C ~/.local
+          mv ~/.local/wasi-sdk-34.0-x86_64-linux ~/.local/wasi-sdk
+      - name: Install brotli and trunk
+        run: |
+          sudo apt-get update && sudo apt-get install -y brotli
+          curl -fsSL https://github.com/trunk-rs/trunk/releases/download/v0.22.2/trunk-x86_64-unknown-linux-gnu.tar.gz | tar -xz -C /usr/local/bin
+      - name: Build website
+        run: WASI_SDK_PATH="$HOME/.local/wasi-sdk" scripts/build-web-release.sh
+      - name: Trim web bundle
+        run: |
+          find dist -maxdepth 1 -type f \( -name '*.br' -o -name '*.gz' \) -delete
+          test -f dist/index.html
+          ls dist/*.wasm
+          du -sh dist
+      - uses: actions/upload-artifact@v4
+        with:
+          name: rustudio-web-dist
+          path: dist
+          if-no-files-found: error
+
   ipa:
+    needs: web
     runs-on: macos-latest
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v5
+      - uses: actions/download-artifact@v4
+        with:
+          name: rustudio-web-dist
+          path: ios/Resources/web
+      - name: Check web bundle
+        run: |
+          test -f ios/Resources/web/index.html
+          du -sh ios/Resources/web
       - name: Install XcodeGen
         run: brew install xcodegen
+      - name: Test local web server
+        run: ./ios/test-local-server.sh
       - name: Build unsigned IPA
         run: |
           set -o pipefail

@@ -18,6 +18,15 @@ command -v xcodebuild >/dev/null 2>&1 || {
 VERSION="$(awk '/^version = / { gsub(/"/, "", $3); print $3; exit }' "$ROOT/Cargo.toml")"
 VERSION="${VERSION:-0.10.2}"
 
+WEB="$ROOT/ios/Resources/web"
+if [ ! -f "$WEB/index.html" ]; then
+  echo "error: $WEB/index.html is missing." >&2
+  echo "Build the website, then copy dist/ into the app:" >&2
+  echo "  WASI_SDK_PATH=\$HOME/.local/wasi-sdk scripts/build-web-release.sh" >&2
+  echo "  rm -rf ios/Resources/web && mkdir -p ios/Resources/web && cp -R dist/. ios/Resources/web/" >&2
+  exit 1
+fi
+
 xcodegen generate --spec project.yml
 
 DERIVED="$ROOT/target/ios"

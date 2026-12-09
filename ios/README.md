@@ -1,18 +1,30 @@
-# Rustudio iOS wrapper
+# Rustudio iOS app
 
-A small WKWebView shell around <https://web.rustudio.org>. It is not a native
-editor and it needs a network connection. The page runs full screen with no
-Safari bar, no rubber-band scrolling, hidden status bar and WebGL2 forced
-(`?webgl=1`), which is the reliable renderer in WKWebView.
+The app bundles the web build and serves it from a loopback HTTP server inside
+the app. It does not load <https://web.rustudio.org>. The page is a normal
+HTTP origin (`http://127.0.0.1:<port>`) on the loopback interface only, so
+WebAssembly, fetch, ES modules and browser storage work as they do on the site.
 
-This is the "website in an app" build. The old native iOS app (Rust linked
-into UIKit) was removed from the repository.
+The app still uses Roblox's CDN for Studio's built-in content when the boot
+pack is not in the bundle. That is the same content source as the website; no
+Roblox content is shipped in the IPA. Sign-in, publishing and Team Create use
+the hosted `/__rbx` proxy, so they are off. Editing and local place files work.
 
 ## Build
 
-Needs macOS with Xcode 15 or newer and XcodeGen:
+Needs macOS with Xcode 15 or newer and XcodeGen, plus the website build
+requirements from [../docs/WEB.md](../docs/WEB.md) for step 1.
 
 ```sh
+# 1. Build the website (wasi-sdk + trunk)
+WASI_SDK_PATH="$HOME/.local/wasi-sdk" scripts/build-web-release.sh
+
+# 2. Put the build inside the app
+rm -rf ios/Resources/web
+mkdir -p ios/Resources/web
+cp -R dist/. ios/Resources/web/
+
+# 3. Build the unsigned IPA
 brew install xcodegen
 ./ios/bundle.sh
 ```
@@ -23,14 +35,24 @@ The build is unsigned (`CODE_SIGNING_ALLOWED=NO`). Install it with AltStore,
 Sideloadly, or Xcode: the sideload tool signs it with your Apple ID. A free
 Apple ID signing lasts 7 days and needs a re-sign after that.
 
-The `iOS IPA` GitHub Actions workflow builds the same file on a macOS runner.
-Run it from the Actions tab, or create a `v*` tag.
+The `iOS IPA` GitHub Actions workflow builds the site on Ubuntu, downloads it
+on a macOS runner, and builds the same unsigned IPA. Run it from the Actions
+tab, or create a `v*` tag.
+
+## Test the local server
+
+```sh
+./ios/test-local-server.sh
+```
+
+This compiles `LocalWebServer.swift` on macOS, starts it on 127.0.0.1, and
+checks `/`, a missing path, path traversal and the WASM MIME type.
 
 ## Limits
 
-- The app loads the hosted site. It does not bundle the WASM or Studio content.
-- Roblox sign-in and publishing use the hosted proxy, so they need the site to
-  be reachable.
-- Apple may reject a thin web wrapper from the App Store under guideline 4.2.
-  Sideloading is not affected.
+- Studio content comes from Roblox's CDN on first launch. The app needs a
+  network connection for that content. It does not contact the website.
+- Roblox sign-in, publishing, Team Create and the hosted asset proxy are off.
+- The app is still a thin wrapper around the web build. Apple may reject it
+  from the App Store under guideline 4.2. Sideloading is not affected.
 - No iOS build runs on Linux; it needs the Apple SDK and `xcodebuild`.

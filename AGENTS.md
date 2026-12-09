@@ -35,18 +35,22 @@ run of the built site.
 
 ## iOS app
 
-`ios/` is a WKWebView shell around <https://web.rustudio.org>. It has no
-native editor code and needs a network connection. The build needs macOS with
-Xcode 15 or newer, and XcodeGen:
+`ios/` is a WKWebView shell around a bundled copy of the web build. It starts
+a loopback HTTP server on 127.0.0.1 and serves `ios/Resources/web`; it does not
+load web.rustudio.org. Build the website first and copy `dist/` there:
 
 ```sh
+WASI_SDK_PATH="$HOME/.local/wasi-sdk" scripts/build-web-release.sh
+rm -rf ios/Resources/web && mkdir -p ios/Resources/web && cp -R dist/. ios/Resources/web/
 brew install xcodegen
 ./ios/bundle.sh
 # target/ios/rustudio-web-<version>-ios.ipa  (unsigned)
 ```
 
-The `.github/workflows/ios.yml` workflow builds the same unsigned `.ipa` on a
-macOS runner. It cannot run on Linux.
+Studio content comes from Roblox's CDN on first launch. Sign-in, publishing
+and Team Create need the hosted `/__rbx` proxy, so they are off. The
+`.github/workflows/ios.yml` workflow builds the site on Ubuntu and the
+unsigned `.ipa` on a macOS runner. It cannot run on Linux.
 
 ## Seeing a change work
 
