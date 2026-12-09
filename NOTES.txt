@@ -21,7 +21,7 @@ TASK (2026-12-09, second): optimize the site for mobile and compile an iOS .ipa.
   - ios/project.yml (XcodeGen), Info.plist, Sources/AppDelegate.swift,
     Sources/RustudioViewController.swift, Assets.xcassets with the 1024 icon.
   - Full screen, status bar hidden, no scroll bounce, inline media, WebGL2
-    forced with ?webgl=1. Loads https://web.rustudio.org.
+    forced with ?webgl=1. This was the old online wrapper (superseded by task 3).
   - ios/bundle.sh: on macOS, xcodegen + xcodebuild (unsigned) + zip Payload
     -> target/ios/rustudio-web-<version>-ios.ipa.
   - .github/workflows/ios.yml: macos-latest builds the unsigned .ipa and
@@ -58,4 +58,9 @@ TASK 3 (2026-12-09): app must not load web.rustudio.org.
   setup.rbxcdn.com zips and caches them; CORS is `*` (tested 2026-12-09).
 - Sign-in, publishing and Team Create need /__rbx; auth mode is 0, so off.
 - The app is online for the first Studio content download, then cached.
-- PENDING: run the workflow, pull the IPA, inspect web/ and test it.
+- DONE 2026-12-09: run 48225645219 passed. IPA 20 MB, contains
+  web/index.html + 55 MB wasm. App binary has no web.rustudio.org URL.
+  Browser test of the extracted web/: canvas up, overlay gone, auth=0,
+  zero requests to web.rustudio.org; Studio zips came from setup.rbxcdn.com.
+  The wasm has one sign-in hint string mentioning the site (not a request).
+- The workflow no longer runs on branch pushes; use dispatch or a v* tag.

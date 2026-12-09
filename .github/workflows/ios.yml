@@ -3,7 +3,6 @@ name: iOS IPA
 on:
   workflow_dispatch:
   push:
-    branches: ['freebuff/**']
     tags: ['v*']
 
 permissions:
