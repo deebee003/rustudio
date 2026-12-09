@@ -55,7 +55,8 @@ server inside the app. It does not load web.rustudio.org. On first launch it
 downloads Studio's built-in content from Roblox's CDN, the same content source
 the website uses. The app has its own `/__rbx` proxy, so Roblox sign-in and
 publishing work without the website. Team Create is off. Open and Save use the
-iOS Files app.
+iOS Files app. Downloaded Studio content, accounts and settings stay in the
+app's storage on the iPad between launches.
 
 Build the website, copy it into the app, then build the unsigned `.ipa` on
 macOS with Xcode 15 or newer:

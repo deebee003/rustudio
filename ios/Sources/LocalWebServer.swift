@@ -59,11 +59,20 @@ final class LocalWebServer {
 
     private static let maxRequestBytes = 512 * 1024 * 1024
 
-    init(root: URL, stagingRoot: URL? = nil) {
+    /// The app always serves from this loopback port. WebKit keys
+    /// localStorage, IndexedDB and CacheStorage by origin (scheme, host and
+    /// port), so a fixed port keeps downloaded Studio content, accounts and
+    /// settings on the iPad between launches.
+    static let stablePort: UInt16 = 8088
+
+    private let preferredPort: UInt16?
+
+    init(root: URL, stagingRoot: URL? = nil, preferredPort: UInt16? = nil) {
         let standardized = root.standardizedFileURL
         self.root = standardized
         self.rootPath = standardized.path
         self.stagingRoot = (stagingRoot ?? Self.defaultStagingRoot()).standardizedFileURL
+        self.preferredPort = (preferredPort ?? 0) > 0 ? preferredPort : nil
     }
 
     deinit {
@@ -73,7 +82,12 @@ final class LocalWebServer {
     func start() throws -> UInt16 {
         if isRunning { return port }
         prepareStaging()
+        return try listen(on: preferredPort ?? 0)
+    }
 
+    /// Binds and listens. Requesting 0 lets the system pick a port; the app
+    /// passes `stablePort` so the page origin does not change.
+    private func listen(on requestedPort: UInt16) throws -> UInt16 {
         let fd = socket(AF_INET, SOCK_STREAM, 0)
         guard fd >= 0 else { throw ServerError.socket(errno) }
 
@@ -83,7 +97,7 @@ final class LocalWebServer {
         var addr = sockaddr_in()
         addr.sin_len = UInt8(MemoryLayout<sockaddr_in>.size)
         addr.sin_family = sa_family_t(AF_INET)
-        addr.sin_port = 0
+        addr.sin_port = requestedPort.bigEndian
         var loopback = in_addr()
         guard inet_pton(AF_INET, "127.0.0.1", &loopback) == 1 else {
             close(fd)

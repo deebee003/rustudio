@@ -2,7 +2,7 @@
 
 The app bundles the web build and serves it from a loopback HTTP server inside
 the app. It does not load <https://web.rustudio.org>. The page is a normal
-HTTP origin (`http://127.0.0.1:<port>`) on the loopback interface only, so
+HTTP origin (`http://127.0.0.1:8088`) on the loopback interface only, so
 WebAssembly, fetch, ES modules and browser storage work as they do on the site.
 
 The app still uses Roblox's CDN for Studio's built-in content when the boot
@@ -44,6 +44,18 @@ The `iOS IPA` GitHub Actions workflow builds the site on Ubuntu, downloads it
 on a macOS runner, and builds the same unsigned IPA. Run it from the Actions
 tab, or create a `v*` tag.
 
+## Storage
+
+The server always uses port 8088 (`LocalWebServer.stablePort`). WebKit stores
+data by page origin, and the port is part of the origin. A fixed port keeps
+the Studio asset cache (CacheStorage), accounts and settings (localStorage)
+and local plugins (IndexedDB) in the app's data container on the iPad between
+launches. If 8088 is busy, the app shows an error instead of starting on a new
+port, because a new port would hide that saved data.
+
+The first launch after this change starts on a new origin. Let the Studio
+assets download once, and sign in once. After that, the app reuses them.
+
 ## Test the local server
 
 ```sh
@@ -51,15 +63,17 @@ tab, or create a `v*` tag.
 ```
 
 This compiles `LocalWebServer.swift` and `RobloxProxy.swift` on macOS, starts
-the server on 127.0.0.1, and checks `/`, a missing path, path traversal, the
-WASM MIME type, `/__rbx_health`, a disallowed proxy host and a staged file.
+the server on 127.0.0.1, and checks the fixed port, `/`, a missing path, path
+traversal, the WASM MIME type, `/__rbx_health`, a disallowed proxy host and a
+staged file.
 Set `RUSTUDIO_TEST_PROXY=1` to also fetch a public Roblox user through the
 proxy.
 
 ## Limits
 
 - Studio content comes from Roblox's CDN on first launch. The app needs a
-  network connection for that content. It does not contact the website.
+  network connection for that content. It does not contact the website. The
+  download is kept in the app's storage for the next launch.
 - Roblox sign-in and publishing go through the app's `/__rbx` proxy. Team
   Create is off; `/__rbx_ws` returns 501.
 - The `.ipa` is unsigned. AltStore, Sideloadly or Xcode must sign it before a

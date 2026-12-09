@@ -35,6 +35,10 @@ final class RustudioViewController: UIViewController, WKNavigationDelegate, WKUI
         view.backgroundColor = background
 
         let configuration = WKWebViewConfiguration()
+        // Persistent store: the Studio asset cache, accounts and settings stay
+        // in the app's data container on the iPad. The fixed server port keeps
+        // their page origin the same on every launch.
+        configuration.websiteDataStore = WKWebsiteDataStore.default()
         configuration.allowsInlineMediaPlayback = true
         configuration.mediaTypesRequiringUserActionForPlayback = []
         configuration.preferences.javaScriptCanOpenWindowsAutomatically = true
@@ -88,7 +92,10 @@ final class RustudioViewController: UIViewController, WKNavigationDelegate, WKUI
             return
         }
 
-        let server = LocalWebServer(root: root)
+        let server = LocalWebServer(
+            root: root,
+            preferredPort: LocalWebServer.stablePort
+        )
         do {
             let port = try server.start()
             self.server = server
@@ -99,7 +106,11 @@ final class RustudioViewController: UIViewController, WKNavigationDelegate, WKUI
             homeURL = url
             webView.load(URLRequest(url: url))
         } catch {
-            showFatal("The local web server did not start: \(error.localizedDescription)")
+            showFatal(
+                "The local web server did not start: \(error.localizedDescription)\n\n"
+                    + "Port \(LocalWebServer.stablePort) is needed to keep your saved "
+                    + "assets and account. Close the app that uses it, then open Rustudio again."
+            )
         }
     }
 

@@ -50,7 +50,12 @@ brew install xcodegen
 Studio content comes from Roblox's CDN on first launch. The app's loopback
 server has its own `/__rbx` proxy, so sign-in and publishing work without the
 website; Team Create still has no WebSocket relay. `.rbxl`/`.rbxlx` and
-`.rbxm`/`.rbxmx` files open and save through the iOS Files app. The
+`.rbxm`/`.rbxmx` files open and save through the iOS Files app.
+
+The server uses `LocalWebServer.stablePort` (8088). WebKit keys storage by
+origin, so do not use a random port: a new port loses the Studio asset cache,
+signed-in accounts and settings. If 8088 is busy, fail with a clear error
+instead of silently switching ports. The
 `.github/workflows/ios.yml` workflow builds the site on Ubuntu and the
 unsigned `.ipa` on a macOS runner. It cannot run on Linux.
 

@@ -20,19 +20,32 @@ printf '<!doctype html><meta charset="utf-8"><title>ok</title>' > "$TMP/web/inde
 printf '\0asm' > "$TMP/web/test.wasm"
 printf 'secret\n' > "$TMP/secret.txt"
 
+# Find a free port. The server must bind the port it is given, because the app
+# uses a fixed port to keep WebKit storage (assets, accounts) on one origin.
+PREFERRED_PORT="$(python3 - <<'PY'
+import socket
+s = socket.socket()
+s.bind(("127.0.0.1", 0))
+print(s.getsockname()[1])
+s.close()
+PY
+)"
+test -n "$PREFERRED_PORT"
+
 cat > "$TMP/main.swift" <<'SWIFT'
 import Foundation
 
 let root = URL(fileURLWithPath: CommandLine.arguments[1], isDirectory: true)
 let staging = URL(fileURLWithPath: CommandLine.arguments[2], isDirectory: true)
-let server = LocalWebServer(root: root, stagingRoot: staging)
+let preferredPort = CommandLine.arguments.count > 3 ? UInt16(CommandLine.arguments[3]) : nil
+let server = LocalWebServer(root: root, stagingRoot: staging, preferredPort: preferredPort)
 let port = try server.start()
 FileHandle.standardOutput.write(Data("PORT \(port)\n".utf8))
 RunLoop.main.run()
 SWIFT
 
 swiftc -O "$ROOT/ios/Sources/LocalWebServer.swift" "$ROOT/ios/Sources/RobloxProxy.swift" "$TMP/main.swift" -o "$TMP/server"
-"$TMP/server" "$TMP/web" "$TMP/staging" > "$TMP/server.log" 2>&1 &
+"$TMP/server" "$TMP/web" "$TMP/staging" "$PREFERRED_PORT" > "$TMP/server.log" 2>&1 &
 PID=$!
 
 for _ in $(seq 1 50); do
@@ -45,6 +58,11 @@ PORT="$(awk '/^PORT / { print $2; exit }' "$TMP/server.log")"
 if [ -z "${PORT:-}" ]; then
   cat "$TMP/server.log"
   echo "error: server did not report a port" >&2
+  exit 1
+fi
+if [ "$PORT" != "$PREFERRED_PORT" ]; then
+  cat "$TMP/server.log"
+  echo "error: expected fixed port $PREFERRED_PORT, got $PORT" >&2
   exit 1
 fi
 
