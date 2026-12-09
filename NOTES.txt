@@ -94,3 +94,19 @@ TASK 4 (2026-12-09): save/open through Files + in-app Roblox proxy.
   web.rustudio.org and has the proxy response-header string.
 - NOT device-tested: no iPhone here. The Files pickers, WKWebView message
   handlers and sign-in/publish flows are unverified on a real device.
+
+TASK 5 (2026-12-09): keep Studio assets and accounts on the iPad.
+- Cause: LocalWebServer bound port 0 (ephemeral), so the page origin changed
+  every launch. WebKit keys localStorage, IndexedDB and CacheStorage by
+  scheme+host+port, so the Studio asset cache and the account localStorage
+  were new and empty each launch.
+- Fix: LocalWebServer.stablePort = 8088. The app passes it as preferredPort;
+  the server binds exactly that port (no fallback) and throws if busy. The
+  fatal screen tells the user to close the app that uses 8088.
+- RustudioViewController sets configuration.websiteDataStore =
+  WKWebsiteDataStore.default() explicitly (persistent app data container).
+- test-local-server.sh picks a free port, passes it, asserts PORT == it.
+- First launch after this change uses the new fixed origin: one asset
+  download and one sign-in are expected. After that, both persist.
+- Run 48301760206: web bundle built, but the macOS IPA job was cancelled
+  while queued (15 min, no steps ran). Retrying with run 2.
